@@ -32,9 +32,7 @@ BuildRequires:  pkgconfig(Qt5Sql)
 BuildRequires:  pkgconfig(Qt5Positioning)
 BuildRequires:  qt5-qttools-linguist
 BuildRequires:  desktop-file-utils
-BuildRequires:  git
 BuildRequires:  cmake
-BuildRequires:  ninja
 
 %description
 Conference schedule application for Sailfish OS
@@ -60,11 +58,13 @@ Links:
     cmake \
         -DCMAKE_INSTALL_PREFIX:PATH='/usr' \
         -DFLAVOR=silica \
+        -DGIT_VERSION='%{version}' \
         .
 %else
     cmake \
         -DCMAKE_INSTALL_PREFIX:PATH='/usr' \
         -DFLAVOR=kirigami \
+        -DGIT_VERSION='%{version}' \
         .
 %endif
 
