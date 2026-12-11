@@ -74,3 +74,13 @@ js schedulePage.updateFilter()
 js app.pages.push(schedulePage)
 wait 1500
 shot 09-pyconfr-schedule-grid
+
+# an open schedule shows a new schedule without going back
+js app.pages.showRoot()
+js schedulePage.filter_start = 1769846400
+js schedulePage.filter_end = 1769846400 + 24 * 3600
+js schedulePage.updateFilter()
+js app.pages.push(schedulePage)
+js dataSource.init_conference(conferenceListPage.conferenceAt(0))
+wait 1500
+js (function() { if (schedulePage.rooms_count !== 4) throw new Error("the open schedule was not updated: " + schedulePage.rooms_count) })()
