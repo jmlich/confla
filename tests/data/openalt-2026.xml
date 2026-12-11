@@ -1,0 +1,2494 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- Made with love by pretalx v2026.2.1. -->
+<schedule>
+    <generator name="pretalx" system="talks.openalt.cz" version="2026.2.1" />
+    <version>0.58</version>
+    <conference>
+        <title>OpenAlt 2026</title>
+        <acronym>openalt-2026</acronym>
+        <start>2026-11-07</start>
+        <end>2026-11-08</end>
+        <days>2</days>
+        <timeslot_duration>00:05</timeslot_duration>
+        <base_url>https://talks.openalt.cz</base_url>
+        
+        <time_zone_name>Europe/Prague</time_zone_name>
+        
+        
+        <track name="Bezpe&#269;nost a soukrom&#237;" slug="32-bezpecnost-a-soukromi"  color="#57585a" />
+        
+        <track name="Otev&#345;en&#225; spole&#269;nost, komunity a data" slug="33-otevrena-spolecnost-komunity-a-data"  color="#d37a6a" />
+        
+        <track name="Otev&#345;en&#253; a svobodn&#253; software" slug="34-otevreny-a-svobodny-software"  color="#10753f" />
+        
+        <track name="IoT a Hnut&#237; tv&#367;rc&#367;" slug="35-iot-a-hnuti-tvurcu"  color="#2f62ae" />
+        
+        <track name="Vzd&#283;l&#225;v&#225;n&#237;" slug="36-vzdelavani"  color="#be1e2d" />
+        
+        <track name="OpenMobility" slug="37-openmobility"  color="#92378b" />
+        
+        <track name="OpenAlt" slug="38-openalt"  color="#f57900" />
+        
+        <track name="Studentsk&#225; sekce" slug="39-studentska-sekce"  color="#133d69" />
+        
+        <track name="St&#225;nek" slug="40-stanek"  color="#7961de" />
+        
+    </conference>
+    <day index='1' date='2026-11-07' start='2026-11-07T04:00:00+01:00' end='2026-11-08T03:59:00+01:00'>
+        <room name='D105' guid='aaf54b1f-75aa-5385-8ec5-efc44ae53d30'>
+            <event guid='87743a3e-194c-5319-bee3-c658cbe2c38d' id='393' code='PKAARV'>
+                <room>D105</room>
+                <title>Intro</title>
+                <subtitle></subtitle>
+                <type>Lightning talk</type>
+                <date>2026-11-07T09:45:00+01:00</date>
+                <start>09:45</start>
+                <duration>00:10</duration>
+                <abstract>N&#283;co m&#225;lo o tom co d&#283;l&#225; a jak funguje n&#225;&#353; spolek a praktick&#233; informace o tom jak cel&#225; konference bude prob&#237;hat.</abstract>
+                <slug>openalt-2026-393-intro</slug>
+                <track>OpenAlt</track>
+                
+                <persons>
+                    <person id='336'>Jozef Mlich</person><person id='337'>Roman Blanco</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/PKAARV/resources/2026-11-07-OpenAlt2026-zahajeni_7ud6STc.pdf">Slajdy</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/PKAARV/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/PKAARV/feedback/</feedback_url>
+            </event>
+            <event guid='1cc5deac-837a-5f79-a095-5c1b4854969b' id='342' code='KTD88D'>
+                <room>D105</room>
+                <title>Digit&#225;ln&#237; sebeobrana pro norm&#225;ln&#237; lidi: co m&#225; cenu &#345;e&#353;it a co ne</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T10:00:00+01:00</date>
+                <start>10:00</start>
+                <duration>00:45</duration>
+                <abstract>V&#353;ichni sly&#353;&#237;me, &#382;e si m&#225;me hl&#237;dat hesla, aktualizovat za&#345;&#237;zen&#237; a chr&#225;nit soukrom&#237;. Co z toho ale skute&#269;n&#283; pom&#225;h&#225; &#8212; a co je jen digit&#225;ln&#237; folkl&#243;r? P&#345;edn&#225;&#353;ka nab&#237;dne praktick&#253; &#382;eb&#345;&#237;&#269;ek opat&#345;en&#237; podle p&#345;&#237;nosu, n&#225;mahy a rizik, kter&#253;m &#269;el&#237; b&#283;&#382;n&#237; lid&#233;. Bez stra&#353;en&#237; a bez pot&#345;eby st&#225;t se bezpe&#269;nostn&#237;m expertem.</abstract>
+                <slug>openalt-2026-342-digitalni-sebeobrana-pro-normalni-lidi-co-ma-cenu-resit-a-co-ne</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='263'>Petr Kr&#269;m&#225;&#345;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/KTD88D/resources/digitalni_sebeobrana_EtfWC4P.pdf">prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/KTD88D/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/KTD88D/feedback/</feedback_url>
+            </event>
+            <event guid='068d0fd9-4d5d-5fc1-b289-2580e500ea7b' id='336' code='CBSXLA'>
+                <room>D105</room>
+                <title>EU CRA a harmonizovan&#233; standardy kybernetick&#233; bezpe&#269;nosti</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T11:00:00+01:00</date>
+                <start>11:00</start>
+                <duration>00:25</duration>
+                <abstract>Minul&#253; ro&#269;n&#237;k jsme si na konferenci OpenAlt p&#345;edstavili Akt o kybernetick&#233; odolnosti (CRA) a letos nav&#225;&#382;eme jednou z &#269;&#225;st&#237; CRA a to harmonizovan&#253;mi standardy kybernetick&#233; bezpe&#269;nosti. V sou&#269;asn&#233; dob&#283; vznikaj&#237; jak standardy horizont&#225;ln&#237; (pro v&#353;echny kategorie produkt&#367; s ditig&#225;ln&#237;m prvkem - PDE) pod veden&#237;m CEN/CENELEC ze s&#233;rie EN 40000, tak i vertik&#225;ln&#237; standardy (pro specifick&#233; kategorie PDE) pod veden&#237;m ETSI ze s&#233;rie EN 304 6XX. Dozv&#237;te se, co jsou harmonizovan&#233; standardy, jak&#253;m zp&#367;sobem je budou muset v&#253;robci PDE aplikovat a kdy budou standardy k dispozici.
+
+Autor p&#345;&#237;sp&#283;vku je &#269;lenem jak CEN/CENELEC JTC13 WG9, tak ETSI CYBEREUSR a standardizaci se tak p&#345;&#237;mo v&#283;nuje.</abstract>
+                <slug>openalt-2026-336-eu-cra-a-harmonizovane-standardy-kyberneticke-bezpecnosti</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='287'>Jaroslav &#344;ezn&#237;k</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/CBSXLA/resources/OpenAlt_-_Harmonised_Standards_vJt3cp9.pdf">Slides</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/CBSXLA/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/CBSXLA/feedback/</feedback_url>
+            </event>
+            <event guid='83934d8b-e82a-5ee2-b23e-959dc255635e' id='380' code='AEUWEV'>
+                <room>D105</room>
+                <title>Lidi miluj&#237; &#345;e&#353;en&#237; probl&#233;m&#367;. Jak toho vyu&#382;&#237;t pro svou komunitu.</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:25</duration>
+                <abstract>Lidi r&#225;di &#345;e&#353;&#237; probl&#233;my. V&#237;m to, 11 let jsem provozovala &#250;nikovku a koukala se na n&#283; p&#345;i tom na kamer&#225;ch. Dokonce mi za to i platili. Tvrd&#225; pr&#225;ce, kterou si sami vybereme, n&#225;s toti&#382; d&#283;l&#225; &#353;&#357;astn&#283;j&#353;&#237;mi.
+
+Uk&#225;&#382;u v&#225;m, jak m&#367;&#382;ete svoji komunitu zapojit do p&#345;eklad&#367; a lad&#283;n&#237; text&#367; ve va&#353;&#237; webov&#233; aplikaci. A pro&#269; to budou d&#283;lat s radost&#237;. 
+
+Z&#237;sk&#225;te tak lep&#353;&#237; p&#345;eklady. Ale hlavn&#283; semknut&#283;j&#353;&#237; komunitu, jej&#237;&#382; &#269;lenov&#233; se budou c&#237;tit jako sou&#269;&#225;st t&#253;mu.</abstract>
+                <slug>openalt-2026-380-lidi-miluji-reseni-problemu-jak-toho-vyuzit-pro-svou-komunitu</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='327'>Baru&#353; Urbanov&#225;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/AEUWEV/resources/Op_JmmWp5S._Jak_toho_vyuzit_pro_svou_komunitu._MrLSsiO.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/AEUWEV/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/AEUWEV/feedback/</feedback_url>
+            </event>
+            <event guid='8305bb69-7e16-5c6e-8f0c-a9679e7f392f' id='363' code='SG9PGB'>
+                <room>D105</room>
+                <title>Novinky u Espressif Systems</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T12:30:00+01:00</date>
+                <start>12:30</start>
+                <duration>00:25</duration>
+                <abstract>V&#237;te, &#382;e obl&#237;ben&#253; ESP32 WiFi &#269;ip je u&#382; 10 (slovy DESET) let star&#253;?
+Proto je nejvy&#353;&#353;&#237; &#269;as prosvi&#353;t&#283;t si nejnov&#283;j&#353;&#237; &#269;ipy od zn&#225;m&#233; brn&#283;nsko-&#269;&#237;nsk&#233; firmy.</abstract>
+                <slug>openalt-2026-363-novinky-u-espressif-systems</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                
+                <persons>
+                    <person id='310'>Petr Stehl&#237;k</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/SG9PGB/resources/Espressif_Co_je_noveho_5L8hTUB.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/SG9PGB/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/SG9PGB/feedback/</feedback_url>
+            </event>
+            <event guid='f8041079-90e6-5520-8d2d-1a45712cc944' id='303' code='QG77CH'>
+                <room>D105</room>
+                <title>Jak funguje Unicode</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T13:00:00+01:00</date>
+                <start>13:00</start>
+                <duration>00:45</duration>
+                <abstract>Zpracov&#225;n&#237; textu na po&#269;&#237;ta&#269;i je jedna z nejb&#283;&#382;n&#283;j&#353;&#237;ch &#250;loh. Vnit&#345;n&#283; ale po&#269;&#237;ta&#269;e pracuj&#237; jen s &#269;&#237;sly. Unicode je standard mapuj&#237;c&#237; text na &#269;&#237;sla, aby s n&#237;m mohly po&#269;&#237;ta&#269;e pracovat. I kdy&#382; to zn&#237; jednodu&#353;e, opak je pravdou. V p&#345;edn&#225;&#353;ce se pod&#237;v&#225;me na jeho p&#345;edch&#367;dce ASCII, se kter&#253;m se setk&#225;v&#225;me denn&#283; na ka&#382;d&#233;m rohu, projdeme zastaral&#225; osmibitov&#225; k&#243;dov&#225;n&#237; a nakonec se pod&#237;v&#225;me na vlastnosti Unicode - &#382;e Unicode nen&#237; synonymum k UTF-8, jak funguje normalizace, surog&#225;tn&#237; _k&#243;dov&#233; body_, jak dok&#225;&#382;e potr&#225;pit BOM, nebo pro&#269; je po&#269;&#237;t&#225;n&#237; _znak&#367;_ velmi netrivi&#225;ln&#237; &#250;loha. A nebudou chyb&#283;t ani Emoji &#129299;</abstract>
+                <slug>openalt-2026-303-jak-funguje-unicode</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='264'>Ond&#345;ej Caletka</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/QG77CH/resources/OpenAlt2026-Unicode_Jkmpkwi.pdf">prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/QG77CH/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/QG77CH/feedback/</feedback_url>
+            </event>
+            <event guid='310191b2-26ea-5018-a2ba-de45c37e1be5' id='321' code='RXNSJG'>
+                <room>D105</room>
+                <title>Jak na MeshCore prakticky</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T14:00:00+01:00</date>
+                <start>14:00</start>
+                <duration>00:45</duration>
+                <abstract>Zachytili jste informaci o decentralizovan&#233; komunitn&#237; s&#237;ti MeshCore a zaj&#237;malo by v&#225;s, jak funguje a jak si ji vyzkou&#353;et? P&#345;edn&#225;&#353;ka v&#225;m vysv&#283;tl&#237; z&#225;kladn&#237; principy MeshCore a n&#225;zorn&#283; v&#225;s provede prvn&#237;mi kr&#367;&#269;ky p&#345;i jeho pou&#382;&#237;v&#225;n&#237;: jak&#233; za&#345;&#237;zen&#237; si po&#345;&#237;dit, jak jej p&#345;ipravit pro MeshCore, propojit s klientskou aplikac&#237; a za&#269;&#237;t komunikovat v s&#237;ti.</abstract>
+                <slug>openalt-2026-321-jak-na-meshcore-prakticky</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='280'>Ji&#345;&#237; Eischmann</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/RXNSJG/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/RXNSJG/feedback/</feedback_url>
+            </event>
+            <event guid='3bc1587b-c13d-5696-bbfb-63ed4ffbece5' id='366' code='CKWBYV'>
+                <room>D105</room>
+                <title>&#352;kola nen&#237; jedna budova: Edukvalit&#225;tor a n&#225;klady &#353;kolsk&#233;ho provozu</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T15:00:00+01:00</date>
+                <start>15:00</start>
+                <duration>00:25</duration>
+                <abstract>Pro&#269; mohou m&#237;t dv&#283; &#353;koly s podobn&#253;m po&#269;tem &#382;&#225;k&#367; v&#253;razn&#283; odli&#353;n&#233; provozn&#237; n&#225;klady? A co p&#345;ehl&#233;dneme, kdy&#382; zam&#283;n&#237;me &#353;kolskou organizaci za jednu budovu?
+Na p&#345;&#237;kladu projektu Edukvalit&#225;tor p&#345;edstav&#237;me zku&#353;enosti s vyu&#382;it&#237;m &#353;kolsk&#253;ch rejst&#345;&#237;k&#367;, dat z v&#253;kaz&#367; a informac&#237; o budov&#225;ch, prostorech a nepedagogick&#233;m zaji&#353;t&#283;n&#237; &#353;kol. Uk&#225;&#382;eme, pro&#269; &#250;daje z jednotliv&#253;ch evidenc&#237; nemus&#237; vypr&#225;v&#283;t stejn&#253; p&#345;&#237;b&#283;h a jak jejich propojen&#237; pom&#225;h&#225; zasadit n&#225;klady do kontextu skute&#269;n&#233;ho provozu.
+Vybran&#233; uk&#225;zky p&#345;ibl&#237;&#382;&#237; ot&#225;zky, kter&#233; mohou &#345;editel&#233; a z&#345;izovatel&#233; d&#237;ky takov&#233;mu pohledu l&#233;pe posoudit: co vlastn&#283; porovn&#225;v&#225;me, jakou roli hraje uspo&#345;&#225;d&#225;n&#237; budov a rozsah slu&#382;eb a kde samotn&#253; p&#345;epo&#269;et na &#382;&#225;ka nesta&#269;&#237;. P&#345;&#237;sp&#283;vek nab&#237;dne pohled na praktickou hodnotu ve&#345;ejn&#253;ch a provozn&#237;ch dat, jejich limity a vyu&#382;it&#237; p&#345;i rozhodov&#225;n&#237; o &#353;kol&#225;ch.</abstract>
+                <slug>openalt-2026-366-skola-neni-jedna-budova-edukvalitator-a-naklady-skolskeho-provozu</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='315'>Miroslav L&#237;bal</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/CKWBYV/resources/Libal_OpenAlt_Skola_neni_jedna_budova_07-11-26_xrv42II.pdf">Prezentace k p&#345;edn&#225;&#353;ce</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/CKWBYV/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/CKWBYV/feedback/</feedback_url>
+            </event>
+            <event guid='a0f55ace-16f9-5cfd-9356-a42574efff76' id='312' code='HQKGGU'>
+                <room>D105</room>
+                <title>Redrose Linux</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T15:30:00+01:00</date>
+                <start>15:30</start>
+                <duration>00:25</duration>
+                <abstract>Redrose Linux je nez&#225;visl&#225; x86_64 Linuxov&#225; distrib&#250;cia zo Slovenska bez systemd a predvolene &#269;isto FOSS. Distrib&#250;cia m&#225; vlastn&#253; bal&#237;&#269;kov&#253; mana&#382;&#233;r Car a v priebehu bud&#250;ceho roka pl&#225;nujem prida&#357; aj vlastn&#233; DE. Projekt je nap&#237;san&#253; v kombin&#225;cii jazykov C, C++, D, Python a Nim. Je to druh&#225; slovensk&#225; linuxov&#225; distrib&#250;cia, na ktorej pracujem u&#382; 15 mesiacov. Na predn&#225;&#353;ke predstav&#237;m, pre&#269;o som sa rozhodol postavi&#357; distrib&#250;ciu od z&#225;kladov a ako som to urobil.
+Pre&#269;o mi nesta&#269;il Debian, Arch alebo Fedora?
+Ka&#382;d&#225; z nich mala nie&#269;o, &#269;o sa mi p&#225;&#269;ilo, no ani jedna neskombinovala v&#353;etky veci, ktor&#233; m&#225;m r&#225;d v Linux-e.
+Ako to cel&#233; funguje?
+Redrose Linux m&#225; vlastn&#253; bal&#237;&#269;kov&#253; mana&#382;&#233;r Car, ktor&#253; je extr&#233;mne r&#253;chly.
+Car rie&#353;i ve&#318;k&#253; probl&#233;m mnoh&#253;ch klasick&#253;ch bal&#237;&#269;kov&#253;ch mana&#382;&#233;rov, ako s&#250; DPKG/APT &#269;i RPM/DNF, r&#253;chlos&#357;. Car pou&#382;&#237;va vlastn&#253; form&#225;t .tar.zst a form&#225;t Arch Linux-u .pkg.tar.zst, no nat&#237;vne podporuje aj konverziu .deb a .AppImage bal&#237;&#269;kov (podpora pre &#271;al&#353;ie form&#225;ty pribudne &#269;oskoro). Car je nap&#237;san&#253; v jazyku Nim, ale pl&#225;nujem prep&#237;sanie v betterC D.
+V prezent&#225;cii predstav&#237;m aj svoj ISO build system a to, ako funguje. Uk&#225;&#382;em cel&#253; syst&#233;m aj in&#353;tal&#225;ciu.
+V predn&#225;&#353;ke prizn&#225;m najv&#228;&#269;&#353;ie chyby, ktor&#233; som spravil po&#269;as procesu tvorby projektu. Skr&#225;tene povedan&#233;, nie v&#382;dy je skratka lep&#353;ia cesta.
+S&#250;&#269;as&#357;ou prezent&#225;cie bude live demo.</abstract>
+                <slug>openalt-2026-312-redrose-linux</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                <logo>/media/openalt-2026/submissions/HQKGGU/i_LYP5I0K.webp</logo>
+                <persons>
+                    <person id='273'>Juraj Koll&#225;r</person>
+                </persons>
+                <language>sk</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/HQKGGU/resources/Redrose_Linux-1_zam82nW.pdf">Prezent&#225;cia Redrose Linux</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/HQKGGU/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/HQKGGU/feedback/</feedback_url>
+            </event>
+            <event guid='5b3ee6d7-4a3a-5fc0-bcbb-d7d3bcc0a94b' id='377' code='YQBFEC'>
+                <room>D105</room>
+                <title>DatovaMapa.cz &#8211; o datech i o v&#353;em ostatn&#237;m</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T16:00:00+01:00</date>
+                <start>16:00</start>
+                <duration>00:25</duration>
+                <abstract>DatovaMapa.cz pracuje s daty, ale nen&#237; o datech. Nejde o produkt, jde o c&#237;l: p&#345;edat kontext a umo&#382;nit lep&#353;&#237; rozhodov&#225;n&#237; lidem i ve&#345;ejn&#233; spr&#225;v&#283;.
+
+Vytvo&#345;it cokoli je dnes snadn&#233;. U&#382; to nen&#237; tolik o technologi&#237;ch a dovednostech, ale o odvaze, udr&#382;itelnosti a volb&#283; t&#233;matu, d&#237;ky kter&#233;mu m&#225; projekt &#353;anci usp&#283;t. Tedy b&#253;t p&#345;&#237;nosn&#253; a viditeln&#253;.
+
+P&#345;edn&#225;&#353;ka je zejm&#233;na o **udr&#382;itelnosti** - jak d&#283;lat v&#283;ci tak, aby m&#283;ly smysl a z&#367;staly zvl&#225;dnuteln&#233;.
+
+Z&#225;m&#283;rn&#283; kr&#225;tce, proto&#382;e o n&#225;padu by se nem&#283;lo mluvit d&#233;le, ne&#382; trv&#225; ho vytvo&#345;it a vyzkou&#353;et.</abstract>
+                <slug>openalt-2026-377-datovamapa-cz-o-datech-i-o-vsem-ostatnim</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                <logo>/media/openalt-2026/submissions/YQBFEC/i_SuL2ztN.webp</logo>
+                <persons>
+                    <person id='325'>Vladim&#237;r Nepor</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links>
+                    <link href="https://datovamapa.cz/">Web</link>
+                
+                    <link href="https://datovamapa.cz/prednaska#1">Prezentace</link>
+                </links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/YQBFEC/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/YQBFEC/feedback/</feedback_url>
+            </event>
+            <event guid='88fbdb02-ae92-50fe-8b88-4c9fca2250a7' id='339' code='ZHAMFB'>
+                <room>D105</room>
+                <title>XS obr&#225;zky v JPEG XL</title>
+                <subtitle></subtitle>
+                <type>Lightning talk</type>
+                <date>2026-11-07T16:30:00+01:00</date>
+                <start>16:30</start>
+                <duration>00:10</duration>
+                <abstract>Co je to JPEG XL nebo meta-adaptivn&#237; strom? &#268;emu se v&#283;nuje JXL-Art komunita a m&#367;&#382;u se zapojit i bez &quot;talentu&quot;? A Jak s t&#237;m souvis&#237; muta&#269;n&#237; testov&#225;n&#237;?
+To se r&#225;d pokus&#237;m odpov&#283;d&#283;t a p&#345;edv&#233;st sv&#367;j n&#225;stroj pro generov&#225;n&#237; obr&#225;zk&#367; kter&#233; maj&#237; pod 100 byte  (za pomoc&#237; mutac&#237;).</abstract>
+                <slug>openalt-2026-339-xs-obrazky-v-jpeg-xl</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                <logo>/media/openalt-2026/submissions/ZHAMFB/i_45jRCQN.webp</logo>
+                <persons>
+                    <person id='291'>Ond&#345;ej Kin&#353;t</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/ZHAMFB/resources/OpenAlt_-_XS_obrazky_v_JPEG_XL_jFMMTja.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/ZHAMFB/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/ZHAMFB/feedback/</feedback_url>
+            </event>
+            <event guid='c43d77b0-ccf1-5f9d-be45-b02e5a91d301' id='293' code='BNESLT'>
+                <room>D105</room>
+                <title>5G sie&#357; na SDR - nasadenie srsRANu na novom hardv&#233;ri</title>
+                <subtitle></subtitle>
+                <type>Lightning talk</type>
+                <date>2026-11-07T16:45:00+01:00</date>
+                <start>16:45</start>
+                <duration>00:10</duration>
+                <abstract>Open-source projekt srsRAN, dnes rozv&#237;jan&#253; pod n&#225;zvom OCUDU, poskytuje kompletn&#253; 5G stack pre b&#225;zov&#250; stanicu &#8211; od digit&#225;lneho spracovania r&#225;diov&#233;ho sign&#225;lu a&#382; po prepojenie s 5G core. Jeho praktick&#233; nasadenie je v&#353;ak &#250;zko viazan&#233; na USRP SDR platformy. Integr&#225;cia &#250;plne nov&#233;ho r&#225;diov&#233;ho hardv&#233;ru preto nie je iba v&#253;menou komunika&#269;n&#233;ho rozhrania, ale vy&#382;aduje n&#225;vrh spo&#318;ahlivej d&#225;tovej cesty naprie&#269; FPGA, Linuxom a fyzickou vrstvou 5G.
+
+Moja diplomov&#225; pr&#225;ca vznik&#225; v spolupr&#225;ci s technologickou firmou, ktor&#225; vyv&#237;ja produkty pre OT a priemyseln&#233; siete. Jej cie&#318;om je odstr&#225;ni&#357; z&#225;vislos&#357; od existuj&#250;ceho r&#225;diov&#233;ho ekosyst&#233;mu a vytvori&#357; z&#225;klad vlastnej 5G infra&#353;trukt&#250;ry s kontrolou nad hardv&#233;rom, v&#253;konom aj &#382;ivotn&#253;m cyklom rie&#353;enia.
+
+V tejto kr&#225;tkej predn&#225;&#353;ke predstav&#237;m, &#269;o v praxi znamen&#225; dosta&#357; nov&#253; SDR hardv&#233;r od prv&#253;ch vzoriek v FPGA a&#382; k funk&#269;nej 5G bunke, ak&#233; s&#250; minim&#225;lne hardv&#233;rov&#233; n&#225;roky a ak&#233; probl&#233;my s presn&#253;m &#269;asovan&#237;m sa s t&#253;m sp&#225;jaj&#250;.</abstract>
+                <slug>openalt-2026-293-5g-siet-na-sdr-nasadenie-srsranu-na-novom-hardveri</slug>
+                <track>Studentsk&#225; sekce</track>
+                
+                <persons>
+                    <person id='253'>Pavol Ky&#269;ina</person>
+                </persons>
+                <language>sk</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/BNESLT/resources/OpenAlt__5G_siet_na_SDRnasadenie_na_vlastnom_h_9fdZCCi.pdf">slidy</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/BNESLT/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/BNESLT/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='D0206' guid='e7e6c41e-5dad-5b0f-861f-8a2e6ff3f680'>
+            <event guid='2eae5594-158b-5507-97b6-5eb2dc089636' id='341' code='PSL3CT'>
+                <room>D0206</room>
+                <title>Public Money, Public Code, Public Science: Building Open Bioinformatics on Fedora</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T10:00:00+01:00</date>
+                <start>10:00</start>
+                <duration>00:45</duration>
+                <abstract>Open source has won the infrastructure war. Linux runs the servers, containers orchestrate the workloads. But on the researcher&apos;s laptop and on the HPC node where there is no root access, critical scientific tools remain locked behind proprietary licenses that change without warning. In 2024, Anaconda Inc. started requiring commercial licenses from universities. QIAGEN shifted its genomics workbench to subscription pricing that longtime academic users could no longer afford. Bio-Linux, the go-to bioinformatics distribution, was discontinued in 2017 with no successor.
+This talk introduces the Fedora Bioinformatics SIG, a new effort to package the compiled C/C++ tools that researchers cannot easily install on their own. I will present real cases of vendor dependence in science, what Fedora already ships (more than you think), and a concrete use case from Masaryk University right here in Brno. This is a work proposal, not a finished project. You do not need to know biology to help. Bioinformatics packaging is software packaging.</abstract>
+                <slug>openalt-2026-341-public-money-public-code-public-science-building-open-bioinformatics-on-fedora</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                <logo>/media/openalt-2026/submissions/PSL3CT/i_ujhu9Sb.webp</logo>
+                <persons>
+                    <person id='293'>Priscila Gutierres</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/PSL3CT/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/PSL3CT/feedback/</feedback_url>
+            </event>
+            <event guid='191fc608-a0f7-5359-9432-12b93f054477' id='305' code='BXED8E'>
+                <room>D0206</room>
+                <title>Kyberbezpe&#269;nost na stole</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T11:00:00+01:00</date>
+                <start>11:00</start>
+                <duration>00:45</duration>
+                <abstract>Kyberbezpe&#269;nost &#269;asto u&#269;&#237;me a prob&#237;r&#225;me pomoc&#237; prezentac&#237;, checklist&#367; a dlouh&#253;ch dokument&#367;. Co kdybychom ale m&#237;sto dal&#353;&#237;ho slidu polo&#382;ili na st&#367;l bal&#237;&#269;ek karet?
+
+Karetn&#237; a stoln&#237; hry se v kyberbezpe&#269;nosti pou&#382;&#237;vaj&#237; pro threat modeling, incident response, bezpe&#269;nost aplikac&#237;, cloud security i budov&#225;n&#237; obecn&#233;ho security mindsetu. V p&#345;edn&#225;&#353;ce se pod&#237;v&#225;me na hry jako Backdoors &amp; Breaches, Elevation of Privilege, OWASP Cornucopia, OWASP Cumulus nebo Byte Club a uk&#225;&#382;eme si, jak rozd&#237;ln&#253;mi zp&#367;soby p&#345;ev&#225;d&#283;j&#237; bezpe&#269;nostn&#237; probl&#233;my do hern&#237;ch mechanism&#367;.
+
+Na konkr&#233;tn&#237;ch p&#345;&#237;kladech si uk&#225;&#382;eme, jak jednotliv&#233; hry funguj&#237;, pro koho jsou ur&#269;en&#233; a jak je mo&#382;n&#233; vyu&#382;&#237;t p&#345;i vzd&#283;l&#225;v&#225;n&#237; i v re&#225;ln&#233; bezpe&#269;nostn&#237; praxi. Pod&#237;v&#225;me se tak&#233; na to, pro&#269; m&#367;&#382;e bal&#237;&#269;ek karet n&#283;kdy rozproudit diskusi o bezpe&#269;nosti l&#233;pe ne&#382; dal&#353;&#237; checklist a kde naopak gamifikace nar&#225;&#382;&#237; na sv&#233; limity.
+
+Mo&#382;n&#225; nakonec zjist&#237;me, &#382;e nejv&#283;t&#353;&#237; hodnotou bezpe&#269;nostn&#237; hry nen&#237; vyhr&#225;t, ale p&#345;im&#283;t lidi p&#345;em&#253;&#353;let a mluvit o bezpe&#269;nosti.</abstract>
+                <slug>openalt-2026-305-kyberbezpecnost-na-stole</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='266'>Hung Ngo</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/BXED8E/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/BXED8E/feedback/</feedback_url>
+            </event>
+            <event guid='8e989d5f-0ffc-5b91-b9d9-047e5264404e' id='316' code='ATRGPT'>
+                <room>D0206</room>
+                <title>Propojen&#237; Embedded Linuxu a &#345;&#237;zen&#237; v re&#225;ln&#233;m &#269;ase s Arduino Q</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:25</duration>
+                <abstract>V t&#233;hle p&#345;edn&#225;&#353;ce se pod&#237;v&#225;me na to, jak se Arduino vyv&#237;jelo od prvn&#237;ho Arduino Y&#250;n z roku 2013 a&#382; po nov&#233; Arduino UNO Q, kter&#233; spojuje plnohodnotn&#253; Debian Linux a real&#8209;time mikrokontroler STM32. Uk&#225;&#382;u, jak z t&#233;hle kombinace vyt&#283;&#382;it maximum &#8212; t&#345;eba ps&#225;t Python aplikace, kter&#233; se v re&#225;ln&#233;m &#269;ase domluv&#237; s hardwarem. Otev&#237;r&#225; to zaj&#237;mav&#233; mo&#382;nosti pro IoT, automatizaci i edge AI.</abstract>
+                <slug>openalt-2026-316-propojeni-embedded-linuxu-a-rizeni-v-realnem-case-s-arduino-q</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                
+                <persons>
+                    <person id='275'>&#352;t&#283;p&#225;n Bechynsk&#253;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/ATRGPT/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/ATRGPT/feedback/</feedback_url>
+            </event>
+            <event guid='b539433a-ed31-5206-b01b-1af27aec1994' id='330' code='GUZG3Z'>
+                <room>D0206</room>
+                <title>I bez JavaScriptu v&#225;m podvr&#382;en&#253; odkaz m&#367;&#382;e smazat data.</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T13:00:00+01:00</date>
+                <start>13:00</start>
+                <duration>00:45</duration>
+                <abstract>Cross Site Request Forgery (CSRF) je technika kdy v&#225;m &#250;to&#269;n&#237;k podstr&#269;&#237; vhodn&#253; odkaz a n&#225;sledn&#283; m&#367;&#382;ete p&#345;ij&#237;t i o data. Nesta&#269;&#237; autentizace a autorizace! N&#225;zorn&#283; v&#225;m uk&#225;&#382;i kde a jak se takov&#253; &#250;tok d&#225; prov&#225;d&#283;t. A jak se takov&#233;mu &#250;toku br&#225;nit a p&#345;edch&#225;zet p&#345;i v&#253;voji webov&#233; aplikace.</abstract>
+                <slug>openalt-2026-330-i-bez-javascriptu-vam-podvrzeny-odkaz-muze-smazat-data</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='265'>Josef Jebav&#253;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/GUZG3Z/resources/CrossSiteRequestForgery_IX812vS.pdf">Slajdy</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/GUZG3Z/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/GUZG3Z/feedback/</feedback_url>
+            </event>
+            <event guid='5619a83f-f5d9-524c-83d1-9043bd20ac3c' id='340' code='JWLUJN'>
+                <room>D0206</room>
+                <title>Rie&#353;enie kybernetick&#253;ch incidentov pomocou IDS Suricata</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T14:00:00+01:00</date>
+                <start>14:00</start>
+                <duration>00:45</duration>
+                <abstract>Predn&#225;&#353;ka predstavuje sie&#357;ov&#253; monitoring ako plnohodnotn&#250; s&#250;&#269;as&#357; rie&#353;enia incidentov a ukazuje, ako open source n&#225;stroj Suricata dok&#225;&#382;e poskytn&#250;&#357; okam&#382;it&#233;, vyu&#382;ite&#318;n&#233; inform&#225;cie s minim&#225;lnym dopadom na zasiahnut&#250; organiz&#225;ciu.</abstract>
+                <slug>openalt-2026-340-riesenie-kybernetickych-incidentov-pomocou-ids-suricata</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='292'>Ladislav Ba&#269;o</person>
+                </persons>
+                <language>sk</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/JWLUJN/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/JWLUJN/feedback/</feedback_url>
+            </event>
+            <event guid='ab38e8de-9064-5d8f-be60-bd8fea18ee56' id='331' code='FSUU7L'>
+                <room>D0206</room>
+                <title>Hacking in the Grey Zone - InfoStealer Malware Marketing</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T15:00:00+01:00</date>
+                <start>15:00</start>
+                <duration>00:25</duration>
+                <abstract>InfoStealers operate through a matured ecosystem that closely resembles legitimate SaaS. Developers create the malware, affiliates distribute it, and brokers sell the stolen credentials, browser cookies, cryptocurrency wallets, and corporate access. Peeking behind the veil, we explore samples from the Darknet to reveal how InfoStealers are promoted through forums, underground markets, and various social channels, turning malware into a polished, recurring pay-as-you-go professional marketplace.</abstract>
+                <slug>openalt-2026-331-hacking-in-the-grey-zone-infostealer-malware-marketing</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='284'>Marek Hencl</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/FSUU7L/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/FSUU7L/feedback/</feedback_url>
+            </event>
+            <event guid='979f3475-f907-5e7d-a42b-416311c6b0da' id='343' code='KA9YYU'>
+                <room>D0206</room>
+                <title>Malware for the Price of a Coffee</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T15:30:00+01:00</date>
+                <start>15:30</start>
+                <duration>00:25</duration>
+                <abstract>Malware kits, stolen credit cards, botnets for rent, &#8220;hack any phone&#8221; guides. On darknet marketplaces, cybercrime is sold like any other online product, with vendor ratings, escrow and customer support.
+For my master&#8217;s thesis, I monitored three live darknet markets every three days for a month and collected about 1,600 Cybercrime-as-a-Service products from 74 vendors. This talk is a tour of that economy from the inside. It covers how Tor, PGP and cryptocurrency combine to make anonymous trade possible, how markets with no courts and no police still manage to build trust, and how such data can be collected safely and ethically. It also covers what the data actually show. Prices depend on how easy a product is to copy, not on how much damage it can do. Markets that look different turn out to sell much the same things at much the same prices. And the biggest vendors quietly run shops on several markets at once, often under names already known from earlier marketplaces.</abstract>
+                <slug>openalt-2026-343-malware-for-the-price-of-a-coffee</slug>
+                <track>Studentsk&#225; sekce</track>
+                
+                <persons>
+                    <person id='294'>Anna Jungmannov&#225;</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/KA9YYU/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/KA9YYU/feedback/</feedback_url>
+            </event>
+            <event guid='6f3576f6-0029-553e-8982-acd35cc6eddf' id='375' code='Y7H7VE'>
+                <room>D0206</room>
+                <title>Za hrotem digit&#225;ln&#237; tu&#382;ky: Fyzika, elektronika a elektromagnetick&#225; rezonance</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T16:00:00+01:00</date>
+                <start>16:00</start>
+                <duration>00:25</duration>
+                <abstract>Jak m&#367;&#382;e digit&#225;ln&#237; tu&#382;ka sledovat sv&#367;j pohyb s p&#345;esnost&#237; na zlomek milimetru, ani&#382; by pot&#345;ebovala vlastn&#237; baterii? Odpov&#283;&#271; se skr&#253;v&#225; v technologii elektromagnetick&#233; rezonance (EMR), jej&#237;&#382; fungov&#225;n&#237; propojuje fyzik&#225;ln&#237; principy, n&#225;vrh elektronick&#253;ch obvod&#367; a zpracov&#225;n&#237; sign&#225;l&#367;.
+
+V p&#345;edn&#225;&#353;ce se pod&#237;v&#225;me na princip fungov&#225;n&#237; EMR digitiz&#233;r&#367;, roli elektromagnetick&#233;ho pole a rezonan&#269;n&#237;ch obvod&#367; i na zp&#367;sob, jak&#253;m lze pomoc&#237; soustavy c&#237;vek ur&#269;it polohu tu&#382;ky. Vysv&#283;tl&#237;me si tak&#233; technick&#233; v&#253;zvy, kter&#233; se skr&#253;vaj&#237; za p&#345;esn&#253;m sn&#237;m&#225;n&#237;m a miniaturizac&#237; cel&#233; technologie.
+
+P&#345;ij&#271;te nahl&#233;dnout do nitra psac&#237;ch za&#345;&#237;zen&#237; a zjistit, kolik fascinuj&#237;c&#237; fyziky a mikroelektroniky se skr&#253;v&#225; za zd&#225;nliv&#283; jednoduch&#253;m tahem po obrazovce.</abstract>
+                <slug>openalt-2026-375-za-hrotem-digitalni-tuzky-fyzika-elektronika-a-elektromagneticka-rezonance</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                <logo>/media/openalt-2026/submissions/Y7H7VE/i_sdIUQyy.webp</logo>
+                <persons>
+                    <person id='323'>Robin Josef &#352;afa&#345;&#237;k</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/Y7H7VE/resources/emr_compressed-2_flP96Jp.pdf">Prezentace ve form&#225;tu pdf</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/Y7H7VE/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/Y7H7VE/feedback/</feedback_url>
+            </event>
+            <event guid='819928e1-cd17-5191-935b-fab8cf56fe97' id='386' code='REKFPW'>
+                <room>D0206</room>
+                <title>Chr&#225;n&#237; autorsk&#233; pr&#225;vo v&#253;stupy prompt&#367;?</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T16:30:00+01:00</date>
+                <start>16:30</start>
+                <duration>00:25</duration>
+                <abstract>Generativn&#237; AI dnes p&#237;&#353;e velkou &#269;&#225;st zdrojov&#253;ch k&#243;d&#367;, text&#367; i grafiky. Jsou ale v&#253;sledky va&#353;ich prompt&#367; chr&#225;n&#283;ny autorsk&#253;m pr&#225;vem? Pod&#237;v&#225;me se na aktu&#225;ln&#237; rozhodnut&#237; soud&#367; a probl&#233;my, kter&#233; to m&#367;&#382;e p&#345;in&#233;st ve sv&#283;t&#283; propriet&#225;rn&#237;ho i open source software.</abstract>
+                <slug>openalt-2026-386-chrani-autorske-pravo-vystupy-promptu</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='331'>Tereza Formanov&#225;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/REKFPW/resources/Prezentace_pro_OpenAlt_zFGw2f1.pdf">Prezentace autorskopravni ochrana vystupu promptu</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/REKFPW/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/REKFPW/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='D0207' guid='52a905cd-4312-54cf-9977-0503e15bef06'>
+            <event guid='2eff315e-eacb-5b71-9b2c-e7b7d2a1c005' id='296' code='8ABUP3'>
+                <room>D0207</room>
+                <title>Jak AI m&#283;n&#237; pr&#225;ci Linux administr&#225;tora</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T10:00:00+01:00</date>
+                <start>10:00</start>
+                <duration>00:45</duration>
+                <abstract>Generativn&#237; AI se st&#225;v&#225; b&#283;&#382;nou sou&#269;&#225;st&#237; pr&#225;ce Linux administr&#225;tor&#367;. Dok&#225;&#382;e analyzovat logy, navrhovat skripty, generovat Ansible playbooky nebo pom&#225;hat p&#345;i &#345;e&#353;en&#237; incident&#367;. P&#345;in&#225;&#353;&#237; v&#353;ak tak&#233; nov&#225; bezpe&#269;nostn&#237; a provozn&#237; rizika.
+
+P&#345;edn&#225;&#353;ka p&#345;edstav&#237; praktick&#233; sc&#233;n&#225;&#345;e vyu&#382;it&#237; AI v ka&#382;dodenn&#237; spr&#225;v&#283; Linuxov&#253;ch syst&#233;m&#367;, uk&#225;&#382;e jej&#237; siln&#233; i slab&#233; str&#225;nky a zam&#283;&#345;&#237; se na ot&#225;zku, jak efektivn&#283; vyu&#382;&#237;vat AI jako pomocn&#237;ka bez ztr&#225;ty technick&#253;ch znalost&#237; a kritick&#233;ho my&#353;len&#237;.</abstract>
+                <slug>openalt-2026-296-jak-ai-meni-praci-linux-administratora</slug>
+                <track>Vzd&#283;l&#225;v&#225;n&#237;</track>
+                <logo>/media/openalt-2026/submissions/8ABUP3/i_MBoOL7M.webp</logo>
+                <persons>
+                    <person id='257'>Jaroslav Langpaul</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/8ABUP3/resources/jak-ai-meni-praci-linux-admina_zkItY6G.pdf">Prezentace p&#345;edn&#225;&#353;ky Jak AI m&#283;n&#237; pr&#225;ci linux administr&#225;tora (lehce upravena po p&#345;edn&#225;&#353;ce)</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/8ABUP3/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/8ABUP3/feedback/</feedback_url>
+            </event>
+            <event guid='913c7895-5aea-5e32-9816-97fa20fb9c58' id='367' code='AETGKF'>
+                <room>D0207</room>
+                <title>AI lok&#225;ln&#283; na b&#283;&#382;n&#253;ch GPU - pro za&#269;&#225;te&#269;n&#237;ky</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T11:00:00+01:00</date>
+                <start>11:00</start>
+                <duration>00:25</duration>
+                <abstract>Chci doma m&#237;t kvalitn&#237;, soukromou AI, na b&#283;&#382;n&#233;m hardware, na kterou se mohu spolehnout jak s ka&#382;dodenn&#237;mi v&#283;cmi, tak i t&#283;&#382;k&#253;mi in&#382;en&#253;rsk&#253;mi &#250;lohami.
+Tam je&#353;t&#283; rozhodn&#283; nejsem, ale uk&#225;&#382;u v&#225;m na co jsem pro cest&#283; zat&#237;m p&#345;i&#353;el.
+
+Uk&#225;&#382;i v&#225;m slep&#233; uli&#269;ky a zr&#225;dn&#233; cesty kter&#253;m se vyvarovat kdy&#382; s lok&#225;ln&#237; AI za&#269;&#237;n&#225;te.
+
+Na sesb&#237;ran&#253;ch datech ze z&#225;t&#283;&#382;ov&#253;ch test&#367; p&#345;edvedu &#382;e n&#283;kter&#233; v&#283;ci kter&#233; se zd&#225;ly &#382;e budou probl&#233;m nemaj&#237; &#382;&#225;dn&#253; vliv, jin&#233; v&#283;ci p&#345;ekvapily a naopak na kter&#253;ch ne&#269;ekan&#253;ch m&#237;stech jsem na probl&#233;my narazil.
+
+Po p&#345;edn&#225;&#353;ce douf&#225;m &#382;e pro v&#225;s bude snaz&#353;&#237; za&#269;&#237;t na va&#353;em po&#269;&#237;ta&#269;i doma, budete m&#237;t lep&#353;&#237; p&#345;edstavu o va&#353;ich mo&#382;nostech, a zjist&#237;te jak n&#283;kter&#233; v&#283;ci funguj&#237;.</abstract>
+                <slug>openalt-2026-367-ai-lokalne-na-beznych-gpu-pro-zacatecniky</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                
+                <persons>
+                    <person id='316'>Michal Schorm</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/AETGKF/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/AETGKF/feedback/</feedback_url>
+            </event>
+            <event guid='75837df7-c008-56e1-8116-8c4fa3f23c46' id='379' code='8HRVVE'>
+                <room>D0207</room>
+                <title>F12 jako zbra&#328;: Co v&#225;&#353; router prozrad&#237;, kdy&#382; se ho zept&#225;te</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:45</duration>
+                <abstract>Kolikr&#225;t jste otev&#345;eli developer tools p&#345;i p&#345;ihla&#353;ov&#225;n&#237; do sv&#233;ho routeru? J&#225; to ud&#283;lal dvakr&#225;t, a dvakr&#225;t jsem na&#353;el bezpe&#269;nostn&#237; chybu.
+
+V t&#233;to p&#345;edn&#225;&#353;ce v&#225;s provedu dv&#283;ma zranitelnostmi, kter&#233; jsem objevil v b&#283;&#382;n&#253;ch dom&#225;c&#237;ch routerech od ISP. Prvn&#237; z nich, path traversal v D-Link DIR-825ACG1, umo&#382;&#328;uje &#269;&#237;st libovoln&#233; soubory ze za&#345;&#237;zen&#237; bez autentizace. Druh&#225;, v ZTE ZXHN H267A od O2, je z&#225;va&#382;n&#283;j&#353;&#237;: router ochotn&#283; vyd&#225; za&#353;ifrovan&#233; heslo admina komukoliv, a de&#353;ifrovac&#237; kl&#237;&#269; nech&#225; le&#382;et p&#345;&#237;mo ve zdrojov&#233;m k&#243;du login str&#225;nky. V&#253;sledek? Heslo admina v plaintextu, bez p&#345;ihl&#225;&#353;en&#237;, u v&#237;ce ne&#382; 2 000 za&#345;&#237;zen&#237; dostupn&#253;ch z internetu.
+
+Na obou p&#345;&#237;padech uk&#225;&#382;u cel&#253; proces od prvn&#237;ho podez&#345;el&#233;ho requestu p&#345;es reverse engineering a&#382; po funk&#269;n&#237; exploit. Pod&#237;v&#225;me se na to, pro&#269; &#8222;AES &#353;ifrov&#225;n&#237;&#8221; m&#367;&#382;e b&#253;t v praxi jen slo&#382;it&#283;j&#353;&#237; base64, jak vypad&#225; root cause analysis v Ghid&#345;e na MIPS architektu&#345;e a co se stane, kdy&#382; se pokus&#237;te o responsible disclosure s vendorem, kter&#253; neodpov&#237;d&#225;, a ISP, kter&#253; komunikuje jen pod tlakem N&#218;KIBu.
+
+Na konci p&#345;edn&#225;&#353;ky demostruju &#382;ivou exploitaci routeru (ZTE ZXHN H267A) p&#345;i kter&#233; dostaneme p&#345;ihla&#353;ovac&#237; &#250;daje od administr&#225;torsk&#233;ho &#250;&#269;tu routeru.
+
+P&#345;edn&#225;&#353;ka je ur&#269;en&#225; v&#353;em, kdo se zaj&#237;maj&#237; o bezpe&#269;nost za&#345;&#237;zen&#237;, kter&#233; jim le&#382;&#237; doma. &#381;&#225;dn&#233; hlubok&#233; znalosti kryptografie ani reverse engineeringu nejsou pot&#345;eba. Sta&#269;&#237; zv&#283;davost a F12.</abstract>
+                <slug>openalt-2026-379-f12-jako-zbran-co-vas-router-prozradi-kdyz-se-ho-zeptate</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='267'>Vojt&#283;ch Hron</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/8HRVVE/resources/openalt2026_f12_jako_zbran_LQyUqFv.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/8HRVVE/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/8HRVVE/feedback/</feedback_url>
+            </event>
+            <event guid='e5c722d2-0c24-5264-bda6-27ed0852d59c' id='300' code='RZW3T9'>
+                <room>D0207</room>
+                <title>Panoramax: svobodn&#225; a distribuovan&#225; alternativa ke Google Street View</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T13:00:00+01:00</date>
+                <start>13:00</start>
+                <duration>00:45</duration>
+                <abstract>Chcete-li se pod&#237;vat, jak to vypad&#225; v n&#283;jak&#233; ulici, obvykle pou&#382;ijete Google Street View nebo (v &#268;esku) p&#345;&#237;slu&#353;nou funkci v Mapy.com. Ale jde to i jinak. V p&#345;edn&#225;&#353;ce se dozv&#237;te, co je svobodn&#233; a distribuovan&#233; &#345;e&#353;en&#237; Panoramax, jak si v n&#283;m prohl&#237;&#382;et ulice, jak do n&#283;j p&#345;isp&#237;vat a pro&#269; nen&#237; dobr&#253; n&#225;pad pou&#382;&#237;vat popul&#225;rn&#237; &#345;e&#353;en&#237; Mapilio nebo dokonce Mapillary.</abstract>
+                <slug>openalt-2026-300-panoramax-svobodna-a-distribuovana-alternativa-ke-google-street-view</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='261'>Luk&#225;&#353; Jel&#237;nek</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/RZW3T9/resources/OpenAlt_2026_-_Panoramax_vvMzZ5j.odp">P&#345;edn&#225;&#353;ka - ODP</attachment>
+                
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/RZW3T9/resources/OpenAlt_2026_-_Panoramax_dLdUThu.pdf">P&#345;edn&#225;&#353;ka - PDF</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/RZW3T9/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/RZW3T9/feedback/</feedback_url>
+            </event>
+            <event guid='b5006f85-0ce3-559a-a907-60f7acaa10d1' id='291' code='T9VKQR'>
+                <room>D0207</room>
+                <title>Local LLMs on older end hardware - a practical perspective</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T14:00:00+01:00</date>
+                <start>14:00</start>
+                <duration>00:45</duration>
+                <abstract>Inspired by talks at 2025&apos;s DevConf.cz, I returned home and promptly bought a second hand workstation, and then a GPU on Prime Day. The plan was not to spend a lot of money. It was not to buy the latest and greatest hardware. It was to see could be achieved on hardware that is abundant and affordable. Results have been, mixed, and at times I&apos;ve asked myself if I was doing it wrong, if the hype about certain technologies (such as OpenClaw) were deserved, and whether the whole endeavour was misguided. Whilst everyone else is raving about M4 (now M5) Mac&apos;s, Framework Desktop, Dell GB10&apos;s and more, I wanted to see what I could do with US$500 and tech that there&apos;s no waiting list for. This presentation distils for everyone what I&apos;ve learned, the pain points, the successes, and ultimately whether I&apos;d do it all over again. (Spoiler - I would!)</abstract>
+                <slug>openalt-2026-291-local-llms-on-older-end-hardware-a-practical-perspective</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='252'>James Freeman</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/T9VKQR/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/T9VKQR/feedback/</feedback_url>
+            </event>
+            <event guid='8b11091e-c6d7-5f7b-9c14-74de470ae60d' id='370' code='FTAK37'>
+                <room>D0207</room>
+                <title>AI agenti pod kontrolou: BPMN, CIB Seven a hranice autonomie</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T15:00:00+01:00</date>
+                <start>15:00</start>
+                <duration>00:45</duration>
+                <abstract>AI agenti otev&#237;raj&#237; nov&#233; mo&#382;nosti automatizace, ale jak zajistit, aby jejich rozhodov&#225;n&#237; bylo sou&#269;&#225;st&#237; &#345;&#237;zen&#233;ho a p&#345;edv&#237;dateln&#233;ho podnikov&#233;ho procesu? P&#345;edn&#225;&#353;ka p&#345;edstav&#237; p&#345;&#237;stup, kter&#253; kombinuje AI agenty s BPMN a open-source procesn&#237;m enginem CIB Seven. Na konkr&#233;tn&#237;m sc&#233;n&#225;&#345;i prozkoum&#225;me rozd&#283;len&#237; odpov&#283;dnosti mezi AI, procesn&#237; engine a &#269;lov&#283;ka, v&#269;etn&#283; validace v&#253;stup&#367;, o&#353;et&#345;en&#237; chyb a lidsk&#233;ho schvalov&#225;n&#237;. Zam&#283;&#345;&#237;me se na to, jak mohou otev&#345;en&#233; technologie pomoci vytv&#225;&#345;et syst&#233;my, kter&#233; vyu&#382;&#237;vaj&#237; flexibilitu AI, ani&#382; by ztr&#225;cely kontrolu nad pr&#367;b&#283;hem procesu.</abstract>
+                <slug>openalt-2026-370-ai-agenti-pod-kontrolou-bpmn-cib-seven-a-hranice-autonomie</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='318'>Ji&#345;&#237; Svit&#225;k</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/FTAK37/resources/AI_agenti_pod_kontrolou__BPMN_CIB_Seven_a_hran_x6drNzf.pdf">prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/FTAK37/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/FTAK37/feedback/</feedback_url>
+            </event>
+            <event guid='f8d5ea7f-29d6-56f4-af06-80ed27251a1e' id='361' code='V9JLZU'>
+                <room>D0207</room>
+                <title>Surgery on a Brain: Live-Patching Facts in LLMs with ROME</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T16:00:00+01:00</date>
+                <start>16:00</start>
+                <duration>00:25</duration>
+                <abstract>Updating a specific fact in a 70-billion-parameter model usually feels like using a sledgehammer for heart surgery. Traditional retraining is slow and expensive, often breaking unrelated behaviors in the process. ROME (Rank-One Model Editing) offers a more surgical alternative, treating model weights like a database that can be precisely updated without a full rebuild.
+This talk is ongoing collaborative research between Red Hat and FIT BUT into the world of AI forensics. Our focus is the security side of model editing: if a fact can be patched in seconds, it can just as easily be poisoned, quietly and without obvious traces. We move past the black box mystery to show how we can locate where a specific fact lives within a transformer&apos;s architecture. We will explore the mechanics of knowledge neurons, the risk of unintended side effects like hallucinations, and the serious security implications of malicious fact injections or stealth patching. Through demonstration using our open-source toolkit, we will show how ROME performs precision strikes on state-of-the-art models, highlighting both its efficiency and the scenarios where the method&#8217;s assumptions break down. We close by presenting our prototype for detecting edited models, a first step toward catching tampered weights before they reach production.</abstract>
+                <slug>openalt-2026-361-surgery-on-a-brain-live-patching-facts-in-llms-with-rome</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='307'>Jakub Re&#353;</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/V9JLZU/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/V9JLZU/feedback/</feedback_url>
+            </event>
+            <event guid='e31e51bd-f501-5b4b-9493-fd9793e3512e' id='356' code='THTJJF'>
+                <room>D0207</room>
+                <title>Audio podcast generovan&#253; AI</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T16:30:00+01:00</date>
+                <start>16:30</start>
+                <duration>00:25</duration>
+                <abstract>Komunikace s AI prost&#345;ednictv&#237;m psan&#233;ho textu je dnes b&#283;&#382;n&#225;. Jak funguje AI u p&#345;evodu psan&#233;ho textu do mluven&#233; &#345;e&#269;i? Pod&#283;l&#237;m se o zku&#353;enosti s generov&#225;n&#237;m podcastu. Mimo jin&#233; se dozv&#237;te, co to stoj&#237; a co jsou to audio tagy.</abstract>
+                <slug>openalt-2026-356-audio-podcast-generovany-ai</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='302'>Miroslav Such&#253;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links>
+                    <link href="https://miroslav.suchy.cz/presentations/OpenAlt-2026-podcast/">prezentace link</link>
+                </links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/THTJJF/resources/msuchy_-_Audio_podcast_generovany_AI_NQlTED4.pdf">prezentace [PDF]</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/THTJJF/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/THTJJF/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='A112' guid='880d2f20-b971-5cc8-9f0a-70159755bbab'>
+            <event guid='51197aad-578a-5c9b-9ce5-4b693c559f1e' id='345' code='PNGHUP'>
+                <room>A112</room>
+                <title>Programov&#225;n&#237; v ESP-IDF na &#269;ipu ESP32-C5</title>
+                <subtitle></subtitle>
+                <type>Dlouh&#253; workshop</type>
+                <date>2026-11-07T10:00:00+01:00</date>
+                <start>10:00</start>
+                <duration>01:45</duration>
+                <abstract>Na workshopu se nau&#269;&#237;&#353;, jak vytvo&#345;it, napsat a p&#345;elo&#382;it projekt pro ESP32-C5 ve frameworku ESP-IDF.
+
+Bude&#353; pot&#345;ebovat alespo&#328; z&#225;kladn&#237; znalosti programov&#225;n&#237; v C a n&#283;jak&#233; zku&#353;enosti s &#269;ipy ESP32 nebo Arduinem. Zbytel se u&#382; dozv&#237;&#353; na workshopu.
+
+Vezmi si s sebou notebook a ide&#225;ln&#283; tak&#233; USB-C kabel. V&#253;vojov&#253; kit dostane&#353; od n&#225;s. Doporu&#269;ujeme n&#283;kterou z b&#283;&#382;n&#253;ch linuxov&#253;ch distribuc&#237; nebo Windows na x86-64, p&#345;&#237;padn&#283; macOS. Windows na ARM bohu&#382;el nepodporujeme.
+
+Doporu&#269;ujeme si instalaci ESP-IDF vyzkou&#353;et s p&#345;edstihem. N&#225;vod najde&#353; na https://honza0297.github.io/C5/CZ/assignment-1/. Pokud naraz&#237;&#353; na n&#283;jak&#253; probl&#233;m, ozvi se n&#225;m na jan.beran@espressif.com a r&#225;di ti pom&#367;&#382;eme.
+
+Instalaci si projdeme i spole&#269;n&#283; na m&#237;st&#283;, tak&#382;e pokud se ti ji doma nepoda&#345;&#237; zprovoznit, ur&#269;it&#283; i tak doraz.</abstract>
+                <slug>openalt-2026-345-programovani-v-esp-idf-na-cipu-esp32-c5</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                
+                <persons>
+                    <person id='295'>Honza Beran</person><person id='322'>Petr Gadorek</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/PNGHUP/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/PNGHUP/feedback/</feedback_url>
+            </event>
+            <event guid='e3ffc1b0-6f98-515e-8acd-4b92cab2fa55' id='327' code='NWL3VV'>
+                <room>A112</room>
+                <title>OpenCTI prakticky: od nasazen&#237; po tvorbu vlastn&#237;ch konektor&#367;</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:45</duration>
+                <abstract>OpenCTI je otev&#345;en&#225; platforma pro pr&#225;ci s kybernetick&#253;mi threat intelligence daty.. P&#345;edn&#225;&#353;ka vysv&#283;tl&#237;, z jak&#253;ch &#269;&#225;st&#237; se OpenCTI skl&#225;d&#225;, jak data proch&#225;zej&#237; od zdroje p&#345;es konektory a workery a&#382; do platformy.
+
+Druh&#225; &#269;&#225;st bude zam&#283;&#345;ena na n&#225;vrh jednoduch&#233; vlastn&#237; integrace. Uk&#225;&#382;eme si volbu typu konektoru, mapov&#225;n&#237; zdrojov&#253;ch dat do STIX, autentizaci, p&#345;ed&#225;v&#225;n&#237; dat do OpenCTI a z&#225;kladn&#237; provozn&#237; aspekty, jako jsou idempotence, logov&#225;n&#237; a zpracov&#225;n&#237; chyb. C&#237;lem je p&#345;edstavit OpenCTI jako prakticky roz&#353;i&#345;itelnou platformu, nikoli pouze jako u&#382;ivatelsk&#233; rozhran&#237; pro threat intelligence.</abstract>
+                <slug>openalt-2026-327-opencti-prakticky-od-nasazeni-po-tvorbu-vlastnich-konektoru</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='282'>Jakub Rub&#225;&#353;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/NWL3VV/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/NWL3VV/feedback/</feedback_url>
+            </event>
+            <event guid='d571dcbf-528f-5449-bc19-9607ff218664' id='306' code='MMVNS9'>
+                <room>A112</room>
+                <title>Od u&#382;ivatele k SYSTEMu: jak jsem exploitoval zraniteln&#253; kernel driver</title>
+                <subtitle></subtitle>
+                <type>Dlouh&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T13:00:00+01:00</date>
+                <start>13:00</start>
+                <duration>01:45</duration>
+                <abstract>Windows kernel driver b&#283;&#382;&#237; v Ring 0, tedy na stejn&#233; &#250;rovni jako samotn&#233; j&#225;dro opera&#269;n&#237;ho syst&#233;mu. Kdy&#382; takov&#253; driver obsahuje zranitelnost, &#250;to&#269;n&#237;k p&#345;es ni obejde v&#353;echny bezpe&#269;nostn&#237; hranice, na kter&#253;ch cel&#253; syst&#233;m stoj&#237;.
+
+V tomhle talku uk&#225;&#382;u, jak jsem od nuly napsal funk&#269;n&#237; privilege escalation exploit pro re&#225;ln&#253; podepsan&#253; Windows driver `ktapi.sys`, kter&#253; neprivilegovan&#253;m proces&#367;m umo&#382;&#328;uje libovoln&#253; p&#345;&#237;stup k fyzick&#233; pam&#283;ti. Neza&#269;&#237;n&#225;m ale exploitem. Nejd&#345;&#237;v po&#345;&#225;dn&#283; rozeberu, jak funguje Windows kernel: ochrann&#233; ringy, virtu&#225;ln&#237; a fyzick&#225; pam&#283;&#357;, p&#345;eklad adres p&#345;es CR3 a &#269;ty&#345;i &#250;rovn&#283; tabulek str&#225;nek. Pak vysv&#283;tl&#237;m, jak funguj&#237; ovlada&#269;e a pro&#269; je jejich podpis a b&#283;h v Ring 0 tak citliv&#253;, a jak se na drivery obecn&#283; &#250;to&#269;&#237;. Teprve s t&#237;mhle kontextem m&#225; smysl j&#237;t do konkr&#233;tn&#237;ho p&#345;&#237;padu.
+
+`ktapi.sys` jsem analyzoval s&#225;m, proto&#382;e &#382;&#225;dn&#225; ve&#345;ejn&#225; anal&#253;za neexistovala. Projdeme reverzn&#237; in&#382;en&#253;rstv&#237; ovlada&#269;e v Ghid&#345;e, ru&#269;n&#237; pr&#367;chod page tables, p&#345;eklad virtu&#225;ln&#237;ch adres na fyzick&#233;, nalezen&#237; struktury EPROCESS a kr&#225;de&#382; SYSTEM tokenu pro eskalaci na `NT AUTHORITY\SYSTEM`. Skon&#269;&#237;m funk&#269;n&#237;m PoC a &#382;ivou uk&#225;zkou.
+
+Cel&#253; talk stav&#237;m tak, aby d&#225;val smysl i bez p&#345;edchoz&#237; zku&#353;enosti s kernel exploitac&#237;. &#381;e nejde o akademick&#253; probl&#233;m, ukazuje i to, &#382;e zraniteln&#233; podepsan&#233; ovlada&#269;e tohohle typu re&#225;ln&#283; zneu&#382;&#237;vaj&#237; ransomware skupiny k vypnut&#237; ochran a eskalaci pr&#225;v. Na konci se proto pod&#237;v&#225;me na obranu, konkr&#233;tn&#283; HVCI, WDAC a LOLDrivers blocklist, a na to, &#382;e ani pln&#283; aktualizovan&#253; syst&#233;m nemus&#237; sta&#269;it.
+
+Co si odnesete: jak re&#225;ln&#283; vypad&#225; cesta od reverzn&#237;ho in&#382;en&#253;rstv&#237; podepsan&#233;ho ovlada&#269;e k funk&#269;n&#237;mu SYSTEM exploitu, jak ransomware skupiny dok&#225;&#382;ou zneu&#382;&#237;t podobn&#253;ch chyb a ovl&#225;dnou syst&#233;m, pro&#269; je podpis ovlada&#269;e s&#225;m o sob&#283; slab&#225; z&#225;ruka, a jak&#233; obrany proti t&#233;hle t&#345;&#237;d&#283; &#250;tok&#367; skute&#269;n&#283; funguj&#237;.</abstract>
+                <slug>openalt-2026-306-od-uzivatele-k-systemu-jak-jsem-exploitoval-zranitelny-kernel-driver</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='267'>Vojt&#283;ch Hron</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/MMVNS9/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/MMVNS9/feedback/</feedback_url>
+            </event>
+            <event guid='7e65a686-ab51-562c-aa8f-abc94541cf50' id='395' code='G8NEMC'>
+                <room>A112</room>
+                <title>Lightning talks</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T15:00:00+01:00</date>
+                <start>15:00</start>
+                <duration>00:45</duration>
+                <abstract>Lightning talks jsou 10 minutov&#233; p&#345;edn&#225;&#353;ky. Bude mo&#382;n&#233; je zapsat na tabuli p&#345;ed p&#345;edn&#225;&#353;kovou m&#237;stnost&#237; D105 a n&#225;sledn&#283; o nich m&#367;&#382;ou n&#225;v&#353;t&#283;vn&#237;ci hlasovat p&#345;id&#225;n&#237;m &#269;&#225;rky. &#268;ty&#345;i s nejlep&#353;&#237;m hodnocen&#237;m budou prezentov&#225;ny.</abstract>
+                <slug>openalt-2026-395-lightning-talks</slug>
+                <track>OpenAlt</track>
+                
+                <persons>
+                    
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/G8NEMC/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/G8NEMC/feedback/</feedback_url>
+            </event>
+            <event guid='ad861a6d-f802-5cd1-aa7d-2589eab6ddc6' id='337' code='JAYVRJ'>
+                <room>A112</room>
+                <title>Akt o rozvoji cloud computingu a um&#283;l&#233; inteligence: buzzword bingo nebo technologick&#253; pr&#367;lom?</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T16:00:00+01:00</date>
+                <start>16:00</start>
+                <duration>00:45</duration>
+                <abstract>Evropsk&#225; komise definuje technologickou suverenitu jako schopnost Evropy jednat v digit&#225;ln&#237;m sv&#283;t&#283; nez&#225;visle t&#237;m, &#382;e vyv&#237;j&#237; a kontroluje kl&#237;&#269;ov&#233; technologie, data a infrastrukturu a z&#225;rove&#328; sni&#382;uje z&#225;vislost na poskytovatel&#237;ch ze zem&#237; mimo EU. 3. &#269;ervna Komise publikovala bal&#237;&#269;ek t&#253;kaj&#237;c&#237; se technologick&#233; suverenity, jeho&#382; sou&#269;&#225;st&#237; je i Akt o rozvoji cloud computingu a um&#283;l&#233; inteligence (CADA). &#344;e&#353;&#237; t&#237;m Evropsk&#225; komise re&#225;ln&#233; probl&#233;my Evropy? A jak to souvis&#237; se svobodn&#253;m software? P&#345;edn&#225;&#353;ka poskytne jemn&#253; &#250;vod do bal&#237;&#269;ku t&#253;kaj&#237;c&#237; se technologick&#233; suverenity, zejm&#233;na pak do Aktu o rozvoji cloud computingu a um&#283;l&#233; inteligence, a pokus&#237; se odpov&#283;d&#283;t na tyto ot&#225;zky.</abstract>
+                <slug>openalt-2026-337-akt-o-rozvoji-cloud-computingu-a-umele-inteligence-buzzword-bingo-nebo-technologicky-prulom</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='289'>Marcel Kolaja</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/JAYVRJ/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/JAYVRJ/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='A113' guid='6d4e0d82-c795-5f0a-9b83-1c6ea4c97a01'>
+            <event guid='1bf25080-ec70-548a-8c19-466d9e6e4608' id='301' code='FWCL9W'>
+                <room>A113</room>
+                <title>Z &#269;eho se skl&#225;d&#225; LLM agent?</title>
+                <subtitle></subtitle>
+                <type>Dlouh&#253; workshop</type>
+                <date>2026-11-07T10:00:00+01:00</date>
+                <start>10:00</start>
+                <duration>01:45</duration>
+                <abstract>LLM n&#225;m odpov&#237;d&#225; v chatu. Ale agent nav&#237;c um&#237; pou&#382;&#237;vat n&#225;stroje, opakuje kroky, reaguje na chyby a mus&#237; poznat, kdy skon&#269;it. Jak je to v&#353;echno slo&#382;en&#233; dohromady?
+
+Uk&#225;&#382;eme si, &#382;e agentn&#237; AI nen&#237; magie, ale software, kter&#253; m&#367;&#382;eme rozebrat a zkoumat zn&#225;m&#253;mi in&#382;en&#253;rsk&#253;mi instinkty. Za&#269;neme u jednoduch&#233;ho vlastn&#237;ho agenta a postupn&#283; se dostaneme a&#382; k re&#225;ln&#253;m n&#225;stroj&#367;m jako Pi nebo Codex.
+
+Nebudeme se u&#269;it konkr&#233;tn&#237; framework ani sb&#237;rat zkratky a buzzwordy. Budeme zkoumat, co se d&#283;je pod kapotou: formulovat p&#345;edpoklady, p&#345;edv&#237;dat chov&#225;n&#237; syst&#233;mu, m&#283;nit jednotliv&#233; &#269;&#225;sti a pozorovat, &#8222;co se stane, kdy&#382;&#8220;.
+
+Co se bude d&#237;t:
+1) Spust&#237;me si vlastn&#237;ho agenta, na kter&#233;m si vysv&#283;tl&#237;me a zopakujeme stavebn&#237; kameny &#8211; n&#225;stroje, agentn&#237; smy&#269;ku a ukon&#269;ovac&#237; podm&#237;nku. Pomoc&#237; n&#225;stroje pro sledov&#225;n&#237; komunikace s LLM se pod&#237;v&#225;me, co k&#243;d ve skute&#269;nosti od modelu cht&#283;l a jak tento zareagoval.
+2) &#268;&#225;st vlastn&#237;ho k&#243;du nahrad&#237;me agentn&#237;m frameworkem. Co jsme z&#237;skali za n&#283;kolik u&#353;et&#345;en&#253;ch &#345;&#225;dk&#367;? Jak&#233; n&#225;zory na sv&#283;t jsme spolu s frameworkem p&#345;evzali? A kter&#225; varianta se n&#225;m bude l&#233;pe ladit?
+3) N&#225;stroj se pokus&#237;me rozb&#237;t zm&#283;nou pou&#382;it&#233;ho modelu a pomoc&#237; p&#345;ede&#353;l&#253;ch n&#225;stroj&#367; p&#345;ij&#237;t na to, jak jej opravit.
+4) Na z&#225;v&#283;r se pomoc&#237; stejn&#233;ho n&#225;stroje pod&#237;v&#225;me na slo&#382;it&#283;j&#353;&#237; harness (Pi, Codex, atp.). Jak vypadaj&#237; skute&#269;n&#233; prompty a n&#225;stroje? Co se d&#283;je p&#345;i jejich pou&#382;it&#237;? Jak syst&#233;m reaguje na chyby? Dok&#225;&#382;eme z provozu odvodit, jak to cel&#233; funguje?
+
+Workshop je ur&#269;en&#253; pro z&#225;jemce o AI agenty, kte&#345;&#237; si cht&#283;j&#237; postavit vlastn&#237; &#345;e&#353;en&#237;, ale i pro ty, kte&#345;&#237; pot&#345;ebuj&#237; pochopit nebo diagnostikovat ciz&#237; syst&#233;m.
+
+Nen&#237; nutn&#233; zn&#225;t konkr&#233;tn&#237; frameworky ani b&#253;t zku&#353;en&#253;m program&#225;torem. Pou&#382;&#237;van&#233; programy a experimenty budou p&#345;ipraven&#233; p&#345;edem; budeme je spou&#353;t&#283;t, m&#283;nit, pozorovat a zkoumat.
+
+Komer&#269;n&#237; p&#345;edplatn&#233; tak&#233; nen&#237; nutn&#233;. Budeme pou&#382;&#237;vat otev&#345;en&#233; modely, kter&#233; pob&#283;&#382;&#237; lok&#225;ln&#283;.
+
+Lo&#328;sk&#253; workshop Jak na lok&#225;ln&#237; AI modely skon&#269;il p&#345;esn&#283; tam, kde letos za&#269;&#237;n&#225;me &#8211; u jednoduch&#233;ho agenta pou&#382;&#237;vaj&#237;c&#237;ho n&#225;stroje. Pokud chcete v&#283;d&#283;t, jak jsme se do tohoto bodu dostali, m&#367;&#382;ete si jej p&#345;edem nepovinn&#283; proj&#237;t: [https://talks.openalt.cz/openalt&#8211;2025/talk/NLRQDF/](https://talks.openalt.cz/openalt-2025/talk/NLRQDF/)
+
+&#218;&#269;ast je mo&#382;n&#225; aktivn&#283; &#8211; budete si v&#353;e zkou&#353;et na vlastn&#237;m laptopu, p&#345;&#237;padn&#283; pasivn&#283; &#8211; v&#353;echny experimenty tak&#233; uk&#225;&#382;u na projektoru.
+
+## Po&#382;adavky a instrukce
+
+Chcete&#8211;li se workshopu &#250;&#269;astnit aktivn&#283;:
+
+    Minimum 16 GB RAM, doporu&#269;eno 32 GB, p&#345;&#237;padn&#283; diskr&#233;tn&#237; GPU.
+    Dostatek m&#237;sta na disku: 20&#8211;50 GB.
+    OS: Linux/Mac/Windows s WSL2, znalost vlastn&#237;ho OS a mo&#382;nost instalace n&#225;stroj&#367;.
+    Z&#225;kladn&#237; znalosti Pythonu a funk&#269;n&#237; Python prost&#345;ed&#237;.
+    Pln&#225; baterie v laptopu.
+
+## P&#345;&#237;prava p&#345;ed workshopem
+
+Doporu&#269;uji p&#345;edem nainstalovat z&#225;vislosti a st&#225;hnout pou&#382;&#237;van&#233; modely. U&#353;et&#345;&#237;me t&#237;m &#269;as na m&#237;st&#283;.
+
+Instrukce: https://github.com/dolmoch/agentic-workshop</abstract>
+                <slug>openalt-2026-301-z-ceho-se-sklada-llm-agent</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                <logo>/media/openalt-2026/submissions/FWCL9W/i_Vz24LbX.webp</logo>
+                <persons>
+                    <person id='262'>Michal Svoboda</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/FWCL9W/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/FWCL9W/feedback/</feedback_url>
+            </event>
+            <event guid='8392fd69-ff5a-5556-b373-dd07d69b3c2f' id='368' code='EFSZQQ'>
+                <room>A113</room>
+                <title>News from MariaDB and MySQL world</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:25</duration>
+                <abstract>Overview of news around the MariaDB and MySQL projects in the last years.
+What changed, how it affected the projects and what future I predict for them.
+
+MariaDB was bought. Galera was bought. MySQL hit by layoffs. Want to hear more? Come to this talk!
+
+This talk is about the projects themselves, software features and technical details will be only a secondary topic.</abstract>
+                <slug>openalt-2026-368-news-from-mariadb-and-mysql-world</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='316'>Michal Schorm</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/EFSZQQ/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/EFSZQQ/feedback/</feedback_url>
+            </event>
+            <event guid='1a334904-de25-58ac-883c-29b806337abc' id='376' code='KVYBSC'>
+                <room>A113</room>
+                <title>FOSS a legislativa EU</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T12:30:00+01:00</date>
+                <start>12:30</start>
+                <duration>00:25</duration>
+                <abstract>P&#345;&#237;sp&#283;vek se zam&#283;&#345;&#237; na prom&#283;nu vztahu mezi FOSS a pr&#225;vem Evropsk&#233; unie. Vedle nov&#283;j&#353;&#237;ch p&#345;edpis&#367;, kter&#233; FOSS st&#225;le &#269;ast&#283;ji v&#253;slovn&#283; reflektuj&#237;, z&#367;st&#225;v&#225; otev&#345;en&#225; z&#225;kladn&#283;j&#353;&#237; ot&#225;zka, co m&#225; b&#253;t za FOSS z pr&#225;vn&#237;ho hlediska pova&#382;ov&#225;no a zda jeho licen&#269;n&#237; model m&#367;&#382;e bez z&#225;sadn&#237;ch p&#345;ek&#225;&#382;ek fungovat nap&#345;&#237;&#269; &#269;lensk&#253;mi st&#225;ty. P&#345;&#237;sp&#283;vek proto nejprve stru&#269;n&#283; otev&#345;e ot&#225;zku pr&#225;vn&#237;ho vymezen&#237; FOSS a z&#225;kladn&#237;ch podm&#237;nek jeho licencov&#225;n&#237; v EU. Ve druh&#233; &#269;&#225;sti pak p&#345;edstav&#237;, jak se FOSS prom&#237;t&#225; do aktu&#225;ln&#237; unijn&#237; legislativy, zejm&#233;na do CRA, NIS2, AI Actu a dal&#353;&#237;ch souvisej&#237;c&#237;ch p&#345;edpis&#367;.</abstract>
+                <slug>openalt-2026-376-foss-a-legislativa-eu</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='324'>&#352;t&#283;p&#225;n Krat&#283;na</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/KVYBSC/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/KVYBSC/feedback/</feedback_url>
+            </event>
+            <event guid='1f2ef416-c842-5995-8b7f-04c2355e5d95' id='371' code='HPKKRE'>
+                <room>A113</room>
+                <title>Open Source: technick&#233; aspekty</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T13:00:00+01:00</date>
+                <start>13:00</start>
+                <duration>00:25</duration>
+                <abstract>Open source dnes tvo&#345;&#237; v&#283;t&#353;inu modern&#237;ho softwaru, ale jeho bezpe&#269;nostn&#237; dopady jsou &#269;asto podce&#328;ovan&#233;. V p&#345;edn&#225;&#353;ce uk&#225;&#382;u, jak se z b&#283;&#382;n&#253;ch z&#225;vislost&#237; st&#225;vaj&#237; kritick&#233; prvky bezpe&#269;nostn&#237;ho dodavatelsk&#233;ho &#345;et&#283;zce, pro&#269; kontejnerov&#233; obrazy obsahuj&#237; stovky skryt&#253;ch komponent, a jak SBOM a SCA n&#225;stroje pom&#225;haj&#237; &#8212; i selh&#225;vaj&#237; &#8212; p&#345;i &#345;&#237;zen&#237; rizik.
+Na praktick&#253;ch p&#345;&#237;kladech vysv&#283;tl&#237;m, pro&#269; bezpe&#269;nost dnes nevznik&#225; jen v k&#243;du, ale i v pipeline, automatizaci, governance a spr&#225;v&#283; z&#225;vislost&#237;.</abstract>
+                <slug>openalt-2026-371-open-source-technicke-aspekty</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='320'>Ji&#345;&#237; Rak</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/HPKKRE/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/HPKKRE/feedback/</feedback_url>
+            </event>
+            <event guid='55135e56-c607-5b3f-8242-be2657a8d203' id='347' code='9WGLFU'>
+                <room>A113</room>
+                <title>Finding timing leaks in Java Card implementations when the clock is hidden</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T13:30:00+01:00</date>
+                <start>13:30</start>
+                <duration>00:25</duration>
+                <abstract>Timing side-channel vulnerabilities can expose sensitive information in cryptographic implementations, yet detecting them on Java Card smart cards remains challenging. These platforms restrict access to internal timing information, while host-side measurements often lack the precision needed to identify subtle, data-dependent execution differences.
+
+This talk presents a practical approach that combines differential fuzzing with Simple Power Analysis (SPA) to detect and investigate timing leaks in Java Card applications. Differential fuzzing automatically generates inputs that may trigger different execution paths, and SPA-based profiling uses power traces collected from a real card to precisely reconstruct execution timing. Together, these techniques provide a workflow for discovering leaks and validating their behavior on actual hardware.
+
+The framework is demonstrated on open-source Java Card applications, revealing timing differences that are difficult to detect with traditional methods. Although designed for Java Card, the approach can also be applied to other embedded and cryptographic systems where timing information is limited, but source code and power measurements are available.</abstract>
+                <slug>openalt-2026-347-finding-timing-leaks-in-java-card-implementations-when-the-clock-is-hidden</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='297'>Veronika Hanul&#237;kov&#225;</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/9WGLFU/resources/finding_timing_leaks_in_Java_Card-OpenAlt2026_YRkTa1G.pdf">Talk slides</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/9WGLFU/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/9WGLFU/feedback/</feedback_url>
+            </event>
+            <event guid='e0ffb43b-7cc7-5f0e-b6dc-d01700e0a921' id='320' code='MP9KDE'>
+                <room>A113</room>
+                <title>My local-first p2p app builder journey</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T14:00:00+01:00</date>
+                <start>14:00</start>
+                <duration>00:45</duration>
+                <abstract>I&apos;ve been building and breaking things for as long as I can remember, but only lately have I successfully produced local-first peer-to-peer applications. I would like to walk you through the experience, architecture, choices and limitations of the stack I used.
+
+The app in this example is called Scala - a calendar application where anyone can create a calendar, share it with others, manage editors etc. It can be secured with Keycard (a hardware wallet) and works across Android and Desktop (via Logos Basecamp).
+
+You&apos;ll leave with a practical sense of where this stack shines, where it hurts, and whether it&apos;s worth adopting for your own projects.</abstract>
+                <slug>openalt-2026-320-my-local-first-p2p-app-builder-journey</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='279'>V&#225;clav Pavl&#237;n</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/MP9KDE/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/MP9KDE/feedback/</feedback_url>
+            </event>
+            <event guid='f1a5e2b0-ff80-5979-aaec-00be48094df6' id='388' code='7DL7UD'>
+                <room>A113</room>
+                <title>OpenEnergoman meets agentic dev</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-07T15:00:00+01:00</date>
+                <start>15:00</start>
+                <duration>00:15</duration>
+                <abstract>Jak probihal postupny refactoring ciste human-written systemu energetickeho managementu v agentic-written code. Sdilen zkusenosti co se osvedcilo a co ne</abstract>
+                <slug>openalt-2026-388-openenergoman-meets-agentic-dev</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='333'>V&#225;clav Klecanda</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/7DL7UD/resources/openenergoman-agentic-dev_4PAebKX.pptx">prednaska</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/7DL7UD/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/7DL7UD/feedback/</feedback_url>
+            </event>
+            <event guid='be4a8a78-03c3-5426-ae00-4ab204ca6056' id='298' code='H9L77P'>
+                <room>A113</room>
+                <title>NixOS Mobile na SDM845</title>
+                <subtitle></subtitle>
+                <type>Dlouh&#253; workshop</type>
+                <date>2026-11-07T15:15:00+01:00</date>
+                <start>15:15</start>
+                <duration>01:45</duration>
+                <abstract>Praktick&#253; workshop, ve kter&#233;m si &#250;&#269;astn&#237;ci sami nahraj&#237; NixOS Mobile na fyzick&#253; telefon a projdou cel&#253; flow od za&#269;&#225;tku do konce. Sta&#269;&#237; p&#345;in&#233;st vlastn&#237; laptop, telefon zap&#367;j&#269;&#237;me (OnePlus 6/6T a dal&#353;&#237; Snapdragon 845). Kdo m&#225; vlastn&#237; SDM845 za&#345;&#237;zen&#237;, m&#367;&#382;e p&#345;in&#233;st.
+
+Pono&#345;&#237;m se s v&#225;mi do konfigurace NixOS na m&#237;ru konkr&#233;tn&#237;mu hardware a projdeme si v&#353;e krok po kroku.</abstract>
+                <slug>openalt-2026-298-nixos-mobile-na-sdm845</slug>
+                <track>OpenMobility</track>
+                
+                <persons>
+                    <person id='258'>Petr Hodina</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/H9L77P/resources/workshop_dR7IiI0.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/H9L77P/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/H9L77P/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        
+    </day>
+    <day index='2' date='2026-11-08' start='2026-11-08T04:00:00+01:00' end='2026-11-09T03:59:00+01:00'>
+        <room name='D105' guid='aaf54b1f-75aa-5385-8ec5-efc44ae53d30'>
+            <event guid='b58cd313-418a-5d07-9189-eca2a1254509' id='308' code='VS9SRH'>
+                <room>D105</room>
+                <title>Jolla Phone (2026): linuxov&#253; chytr&#253; telefon z Finska</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T10:00:00+01:00</date>
+                <start>10:00</start>
+                <duration>00:45</duration>
+                <abstract>Jolla Phone je nov&#253; leto&#353;n&#237; smartphone z Finska pou&#382;&#237;vaj&#237;c&#237; Sailfish OS c&#237;l&#237;c&#237; na evropsk&#233; u&#382;ivatele a kladouc&#237; d&#367;raz na soukrom&#237;, kter&#253; byl tento rok &#269;ervenci uveden na trh. Pokud to zn&#237; pov&#283;dom&#283;, nen&#237; to n&#225;hoda, nen&#237; to prvn&#237; p&#345;&#237;sp&#283;vek firmy Jolla na tomto poli, ostatn&#283; firma existuje ji&#382; od roku 2011.
+
+Jak&#225; byla cesta k aktu&#225;ln&#237;mu Jolla Phonu? Na jak&#233;m hardware je postaven? Jak&#233; jsou zku&#353;enosti s jeho  pou&#382;&#237;v&#225;n&#237;m jako prim&#225;rn&#237;ho telefonu po dvou m&#283;s&#237;c&#237;ch ? Kam se za posledn&#237; m&#283;s&#237;ce posunul Sailfish OS? Jak je to v sou&#269;asnosti s podporou Android aplikac&#237;? Na koho c&#237;l&#237; a bude Jolla Phone &#250;sp&#283;ch? I na takov&#233; ot&#225;zky se tato p&#345;edn&#225;&#353;ka bude sna&#382;it odpov&#283;d&#283;t.</abstract>
+                <slug>openalt-2026-308-jolla-phone-2026-linuxovy-chytry-telefon-z-finska</slug>
+                <track>OpenMobility</track>
+                
+                <persons>
+                    <person id='269'>Luk&#225;&#353; Kotek</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/VS9SRH/resources/kotek-jolla-phone-v2_HYA3L26.pdf">Jolla Phone 2026</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/VS9SRH/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/VS9SRH/feedback/</feedback_url>
+            </event>
+            <event guid='835fe62d-7f60-5244-bf75-712a66778194' id='324' code='YA9EM9'>
+                <room>D105</room>
+                <title>Moje hodinky, moje data</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T11:00:00+01:00</date>
+                <start>11:00</start>
+                <duration>00:45</duration>
+                <abstract>Pro Android existuje Gadgetbridge, open-source appka, kter&#225; um&#237; mluvit s des&#237;tkami chytr&#253;ch hodinek bez cloudu v&#253;robce. Na Linuxu ale nic takov&#233;ho nen&#237;. Co s t&#237;m?
+
+To si p&#345;esn&#283; uk&#225;&#382;eme - jak hodinky sparovat p&#345;&#237;mo s Linuxem p&#345;es Bluetooth LE, proj&#237;t jejich nezdokumentovan&#253;m &#353;ifrovan&#253;m autentiza&#269;n&#237;m handshakem a n&#225;sledn&#283; &#269;&#237;st re&#225;ln&#225; data jako jsou tep,  kroky, sp&#225;nek, notifikace.
+
+Bez Android telefonu, black box appky a cloudu mezi t&#237;m. Na n&#283;kolika r&#367;zn&#253;ch hodink&#225;ch (ka&#382;d&#233; s vlastn&#237;m, jinak za&#353;ifrovan&#253;m protokolem) si uk&#225;&#382;eme pairing krok za krokem, co v&#353;echno se d&#225; vyt&#225;hnout a kde jsou limity.</abstract>
+                <slug>openalt-2026-324-moje-hodinky-moje-data</slug>
+                <track>OpenMobility</track>
+                
+                <persons>
+                    <person id='258'>Petr Hodina</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/YA9EM9/resources/hodinky_XqavOo2.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/YA9EM9/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/YA9EM9/feedback/</feedback_url>
+            </event>
+            <event guid='7a11a185-04e5-5448-ac4f-0341f4026d8b' id='387' code='WYWRBS'>
+                <room>D105</room>
+                <title>Agent se to za n&#225;s nenau&#269;&#237;: lze delegovat vlastn&#237; vzd&#283;l&#225;v&#225;n&#237;?</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:25</duration>
+                <abstract>AI roz&#353;i&#345;uje, co dok&#225;&#382;eme vytvo&#345;it. Roz&#353;i&#345;uje ale z&#225;rove&#328; na&#353;e porozum&#283;n&#237;? Agent za n&#225;s m&#367;&#382;e napsat text nebo program, zat&#237;mco my p&#345;eb&#237;r&#225;me zad&#225;v&#225;n&#237; a kontrolu. Co se p&#345;i t&#233;to zm&#283;n&#283; d&#283;je se zku&#353;enost&#237;, kterou z&#237;sk&#225;v&#225;me vlastn&#237;m tvo&#345;en&#237;m, t&#225;p&#225;n&#237;m a objevov&#225;n&#237;m? A cht&#283;li jsme si roli vedouc&#237;ch agent&#367; v&#367;bec vybrat?
+
+V&#253;chodiskem p&#345;edn&#225;&#353;ky je Komensk&#233;ho pojet&#237; vzd&#283;l&#225;v&#225;n&#237; jako utv&#225;&#345;en&#237; &#269;lov&#283;ka. V dialogu se sou&#269;asnou filosofi&#237; vzd&#283;l&#225;v&#225;n&#237; a technologi&#237; &#8212; zejm&#233;na s &#250;vahami Michala &#268;ern&#233;ho, Luciana Floridiho a Gerta Biesty &#8212; prozkoum&#225;me rozd&#237;l mezi hotov&#253;m v&#253;sledkem, vlastn&#237;m porozum&#283;n&#237;m a svobodou rozhodovat o zp&#367;sobu sv&#233;ho zapojen&#237;.
+
+Na konkr&#233;tn&#237;ch situac&#237;ch z pr&#225;ce s generativn&#237; AI otev&#345;eme ot&#225;zku, kdy delegov&#225;n&#237; vytv&#225;&#345;&#237; prostor pro vzd&#283;l&#225;v&#225;n&#237; a kdy p&#345;eb&#237;r&#225; pr&#225;v&#283; tu &#269;innost, jej&#237;m&#382; prost&#345;ednictv&#237;m se vzd&#283;l&#225;v&#225;me. Co chceme AI sv&#283;&#345;it a kterou &#269;&#225;st cesty si chceme ponechat, proto&#382;e jej&#237;m c&#237;lem nen&#237; jen n&#283;co vytvo&#345;it, ale tak&#233; se n&#283;k&#253;m st&#225;vat?</abstract>
+                <slug>openalt-2026-387-agent-se-to-za-nas-nenauci-lze-delegovat-vlastni-vzdelavani</slug>
+                <track>Vzd&#283;l&#225;v&#225;n&#237;</track>
+                
+                <persons>
+                    <person id='332'>Eli&#353;ka Tol&#225;rkov&#225;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/WYWRBS/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/WYWRBS/feedback/</feedback_url>
+            </event>
+            <event guid='87d338d1-7ecd-5a0d-bf6a-924c71e08233' id='360' code='ZAUVTV'>
+                <room>D105</room>
+                <title>Lok&#225;ln&#237; agenti: rozpo&#269;et, optimalizace a na co si d&#225;t pozor</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:30:00+01:00</date>
+                <start>12:30</start>
+                <duration>00:45</duration>
+                <abstract>Zd&#225; se to snadn&#233;, st&#225;hnete model, nastartujete llama.cpp, do nastaven&#237; agenta zad&#225;me novou adresu a m&#367;&#382;eme pracovat. Na internetu je plno tutori&#225;l&#367;, a YouTube pln&#253; oslavn&#253;ch vide&#237;. Nicm&#233;n&#283;, oproti provozu lok&#225;ln&#237;ch chatbot&#367;, pr&#225;ce s lok&#225;ln&#237;mi agenty zahrnuje celou &#345;adu &#250;skal&#237; kter&#225; nejsou v&#382;dy na prvn&#237; pohled patrn&#225;.
+
+Probereme:
+
+- Na co d&#225;vat pozor p&#345;i volb&#283; modelu
+- Kter&#233; parametry jsou nejd&#367;le&#382;it&#283;j&#353;&#237; p&#345;i volb&#283; HW
+- Kdy se n&#225;m provoz vyplat&#237; a kdy je lep&#353;&#237; platit za tokeny
+- Jak nastavit vlastn&#237; o&#269;ek&#225;v&#225;n&#237;</abstract>
+                <slug>openalt-2026-360-lokalni-agenti-rozpocet-optimalizace-a-na-co-si-dat-pozor</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='306'>Jiri Podivin</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/ZAUVTV/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/ZAUVTV/feedback/</feedback_url>
+            </event>
+            <event guid='8fb31ce1-39cc-51c4-b1a7-94b91d9295cc' id='299' code='FLZC8N'>
+                <room>D105</room>
+                <title>Gaming a streaming na Linuxu</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T13:30:00+01:00</date>
+                <start>13:30</start>
+                <duration>00:45</duration>
+                <abstract>Linux gaming has evolved from a hobbyist challenge to a mainstream reality, largely driven by Valve. However, the ecosystem for content creators, streamers, and VTubers often presents a steeper learning curve. What happens when you need to go beyond simply hitting &quot;Play&quot; and start routing complex audio, capturing high-framerate gameplay on Wayland, or integrating external motion tracking hardware like iPhones?</abstract>
+                <slug>openalt-2026-299-gaming-a-streaming-na-linuxu</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='259'>HiImMilan</person>
+                </persons>
+                <language>sk</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/FLZC8N/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/FLZC8N/feedback/</feedback_url>
+            </event>
+            <event guid='6573f7e8-9b73-56aa-a1f6-189c7523c02f' id='352' code='VMAJP7'>
+                <room>D105</room>
+                <title>New Metaspace in Brno! (INDUSTRA)</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T14:30:00+01:00</date>
+                <start>14:30</start>
+                <duration>00:25</duration>
+                <abstract>Come take a look at what we are building in Nov&#225; Zbrojovka.</abstract>
+                <slug>openalt-2026-352-new-metaspace-in-brno-industra</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='300'>KREYREN</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/VMAJP7/resources/presentation_lcfQkuL.odp">Presentation</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/VMAJP7/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/VMAJP7/feedback/</feedback_url>
+            </event>
+            <event guid='ffde605f-4c90-5f88-bbe2-bc0518c56fe1' id='310' code='3NPWSD'>
+                <room>D105</room>
+                <title>P&#345;ekra&#269;ujeme limity 3D tisku</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T15:30:00+01:00</date>
+                <start>15:30</start>
+                <duration>00:25</duration>
+                <abstract>3D tisk je velmi praktick&#225; a flexibiln&#237; technologie, m&#225; v&#353;ak svoje limity. A p&#345;esto&#382;e existuj&#237; profesion&#225;ln&#237; 3D tisk&#225;rny, kter&#233; dok&#225;&#382;ou tisknout komplexn&#237; modely z exotick&#253;ch kovov&#253;ch slitin &#269;i velmi jemn&#233; modely z fotopolymer&#367; - v&#283;t&#353;ina b&#283;&#382;n&#253;ch u&#382;ivatel&#367; m&#225; p&#345;&#237;stup jen k b&#283;&#382;n&#253;m 3D tisk&#225;rn&#225;m, kter&#233; tisknou modely z plastu.
+
+V&#253;tisky z t&#283;chto tisk&#225;ren se v&#283;t&#353;inou mus&#237; vej&#237;t do kostky o stran&#283; cca 20 cm, jsou vyti&#353;t&#283;n&#233; z jednoho typu a jedn&#233; barvy materi&#225;lu, maj&#237; viditeln&#233; tiskov&#233; vrstvy a nad 100 stup&#328;&#367; Celsia se za&#269;&#237;naj&#237; tavit.
+
+Ale co kdy&#382; by bylo mo&#382;n&#233; natisknout modely vet&#353;&#237; ne&#382; je tiskov&#225; plocha ? Nebo modely kter&#233; z&#225;&#345;&#237; mnoha barvami ? &#268;i za&#345;&#237;dit, aby byl model magnetick&#253; nebo m&#283;l specifickou povrchovou &#250;pravu ? P&#345;&#237;padn&#283; by &#353;lo za&#345;&#237;dit, aby se model neroztekl, I kdy&#382; dr&#382;&#237; na m&#237;st&#283; komponenty z kter&#253;ch s&#225;laj&#237; stovky Watt&#367; tepla.
+
+V p&#345;edn&#225;&#353;ce se budeme v&#283;novat tomu, jak v&#353;ech t&#283;chto c&#237;l&#367; dos&#225;hnout s b&#283;&#382;nou filamentovou 3D tisk&#225;rnou. Probereme jak sestavit velk&#233; modely z men&#353;&#237;ch &#269;&#225;st&#237;, jak vylep&#353;it vlastnosti model&#367; s pomoc&#237; &#353;iroce dostupn&#253;ch kovov&#253;ch sou&#269;&#225;stek, probereme sekven&#269;n&#237; tisk v&#237;cebarevn&#253;ch model&#367; &#269;i aplikaci aktivn&#237;ho chlazeni &amp; tepeln&#233;ho gradientu proti roztaven&#237; modelu. Budeme taky demonstrovat, jak n&#225;stroje p&#367;vodn&#283; ur&#269;en&#233; k jin&#253;m &#250;&#269;el&#367;m mohou pomoci s &#250;pravou 3D ti&#353;t&#283;n&#253;ch model&#367; po tisku. Rovn&#283;&#382; nebude chyb&#283;t uk&#225;zka model&#367; vyroben&#253;ch t&#283;mito technikami.</abstract>
+                <slug>openalt-2026-310-prekracujeme-limity-3d-tisku</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                <logo>/media/openalt-2026/submissions/3NPWSD/i_54aJBmx.webp</logo>
+                <persons>
+                    <person id='271'>Martin Kolman</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/3NPWSD/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/3NPWSD/feedback/</feedback_url>
+            </event>
+            <event guid='677ed5fa-fe14-5b74-bbb5-a8921be2c915' id='394' code='NZF7QU'>
+                <room>D105</room>
+                <title>Te&#269;ka</title>
+                <subtitle></subtitle>
+                <type>Lightning talk</type>
+                <date>2026-11-08T15:55:00+01:00</date>
+                <start>15:55</start>
+                <duration>00:05</duration>
+                <abstract>Zakon&#269;en&#237; konference</abstract>
+                <slug>openalt-2026-394-tecka</slug>
+                <track>OpenAlt</track>
+                
+                <persons>
+                    <person id='336'>Jozef Mlich</person><person id='337'>Roman Blanco</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/NZF7QU/resources/tecka_RJs7XNF.pdf">Te&#269;ka</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/NZF7QU/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/NZF7QU/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='D0206' guid='e7e6c41e-5dad-5b0f-861f-8a2e6ff3f680'>
+            <event guid='472353c1-5f14-5216-b4c4-a4d1238e1134' id='338' code='SA78CT'>
+                <room>D0206</room>
+                <title>Rie&#353;enie bezpe&#269;nostn&#253;ch incidentov s Velociraptorom</title>
+                <subtitle></subtitle>
+                <type>Dlouh&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T10:00:00+01:00</date>
+                <start>10:00</start>
+                <duration>01:45</duration>
+                <abstract>Velociraptor je open-source n&#225;stroj ur&#269;en&#253; na digit&#225;lnu forenzn&#250; anal&#253;zu, threat hunting a rie&#353;enie bezpe&#269;nostn&#253;ch incidentov.
+
+V predn&#225;&#353;ke si predstav&#237;me Velociraptor a jeho nasedenie a mo&#382;nosti pri rie&#353;en&#237; bezpe&#269;nostn&#253;ch incidentov. Uk&#225;&#382;eme si, ako ho  vyu&#382;i&#357; na zber a anal&#253;zu d&#225;t zo zariaden&#237;, vyh&#318;ad&#225;vanie podozrivej aktivity, zber forenzn&#253;ch artefaktov &#269;i reakciu na incident.
+
+Na praktick&#253;ch pr&#237;kladoch si uk&#225;&#382;eme jeho vyu&#382;itie pri anal&#253;ze opera&#269;n&#253;ch syt&#233;moch Windows a Linux.
+
+Predn&#225;&#353;ka je ur&#269;en&#225; pre ka&#382;d&#233;ho, koho zauj&#237;ma incident response, digit&#225;lna forenzn&#225; anal&#253;za a praktick&#233; vyu&#382;itie open-source n&#225;strojov v kybernetickej bezpe&#269;nosti.</abstract>
+                <slug>openalt-2026-338-riesenie-bezpecnostnych-incidentov-s-velociraptorom</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='290'>Miroslav Sidor</person>
+                </persons>
+                <language>sk</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/SA78CT/resources/Incident_Response_Velociraptor_ArQd2WQ.pdf">prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/SA78CT/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/SA78CT/feedback/</feedback_url>
+            </event>
+            <event guid='1168029b-1c0d-5c3c-baa2-6c5808830e71' id='332' code='JGKDK7'>
+                <room>D0206</room>
+                <title>Hacking in the Grey Zone - InfoStealer Malware Stealer Logs</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:25</duration>
+                <abstract>InfoStealer malware is continuously redesigned to remain hidden while expanding the scope of its harvested data, such as credentials, session cookies, autofill records, browser history, cryptocurrency wallets and credit cards. Let&apos;s peek together inside the stealer logs to reveal the remarkably intimate snapshot of the victim&#8217;s digital life. We will examine the detailed system and service fingerprints left exposed that unveil how a victim&#8217;s may be vulnerable and subject to further exploitation.</abstract>
+                <slug>openalt-2026-332-hacking-in-the-grey-zone-infostealer-malware-stealer-logs</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='284'>Marek Hencl</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/JGKDK7/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/JGKDK7/feedback/</feedback_url>
+            </event>
+            <event guid='b31b76ba-4706-5ff0-9210-3a67a782b299' id='369' code='HJVN9R'>
+                <room>D0206</room>
+                <title>Nebojte se kernelu: od probl&#233;mu k mainline patchi</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:30:00+01:00</date>
+                <start>12:30</start>
+                <duration>00:45</duration>
+                <abstract>Jak slo&#382;it&#233; je ud&#283;lat &#250;pravu Linuxu a zmainlinovat ji? P&#345;edn&#225;&#353;ka z pohledu &#269;lov&#283;ka, co cht&#283;l vy&#345;e&#353;it probl&#233;m, neum&#283;l v C a za&#269;al hledat cesty k c&#237;li. P&#345;edn&#225;&#353;ka vhodn&#225; sp&#237;&#353;e pro nezasv&#283;cen&#233;, nebo pro ty, co cht&#283;j&#237; zn&#225;t &#269;erstv&#253; pohled.
+
+Bude pops&#225;n probl&#233;m re&#225;ln&#233;ho komer&#269;n&#237;ho produktu, pokusy o jeho vy&#345;e&#353;en&#237;, proces mainlizace patche a n&#225;sledn&#233; nasazen&#237; do produkce.
+
+P&#345;edn&#225;&#353;ka ji&#382; byla na Linux Days 2026. Snad se mi poda&#345;&#237; pou&#269;it z chyb a pro Brno se ji&#382; vyda&#345;&#237; :)</abstract>
+                <slug>openalt-2026-369-nebojte-se-kernelu-od-problemu-k-mainline-patchi</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='317'>Kry&#353;tof &#268;ern&#253;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/HJVN9R/resources/openalt2026_cdxZncq.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/HJVN9R/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/HJVN9R/feedback/</feedback_url>
+            </event>
+            <event guid='fe0b882f-8ddb-5ea3-bc78-40bf8b775210' id='374' code='XQM9QB'>
+                <room>D0206</room>
+                <title>V&#237;te kdo v&#225;m p&#237;&#353;e e-mail?</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T13:30:00+01:00</date>
+                <start>13:30</start>
+                <duration>00:45</duration>
+                <abstract>Dok&#225;&#382;ete skute&#269;n&#283; ov&#283;&#345;it, kdo v&#225;m poslal e-mail? A co kdy&#382; zpr&#225;va, kter&#225; vypad&#225; jako legitimn&#237; komunikace z d&#367;v&#283;ryhodn&#233; dom&#233;ny, ve skute&#269;nosti poch&#225;z&#237; od &#250;to&#269;n&#237;ka?
+
+Protokoly SPF, DKIM a DMARC p&#345;edstavuj&#237; z&#225;kladn&#237; stavebn&#237; kameny zabezpe&#269;en&#237; e-mailov&#233; komunikace. Jejich nespr&#225;vn&#225; konfigurace nebo spol&#233;h&#225;n&#237; pouze na jeden z nich v&#353;ak m&#367;&#382;e vytv&#225;&#345;et fale&#353;n&#253; pocit bezpe&#269;&#237;.
+
+SPF umo&#382;&#328;uje ov&#283;&#345;it, zda e-mail p&#345;ich&#225;z&#237; ze serveru autorizovan&#233;ho k odes&#237;l&#225;n&#237; po&#353;ty za danou dom&#233;nu. Co se ale stane, pokud &#250;to&#269;n&#237;k z&#237;sk&#225; p&#345;&#237;stup k infrastruktu&#345;e, jej&#237;&#382; IP adresy jsou v SPF z&#225;znamu povolen&#233;? M&#367;&#382;e pak odes&#237;lat podvr&#382;en&#233; e-maily, kter&#233; &#250;sp&#283;&#353;n&#283; projdou kontrolou SPF?
+
+Na praktick&#253;ch p&#345;&#237;kladech si uk&#225;&#382;eme, jak funguj&#237; SPF, DKIM a DMARC, kde jsou jejich limity a jak mohou zd&#225;nliv&#283; nevinn&#233; chyby v DNS konfiguraci umo&#382;nit zneu&#382;it&#237; d&#367;v&#283;ryhodn&#233; dom&#233;ny. Zam&#283;&#345;&#237;me se tak&#233; na to, pro&#269; samotn&#233; SPF nesta&#269;&#237;, jakou roli hraje kryptografick&#253; podpis DKIM a pro&#269; je spr&#225;vn&#283; nastaven&#253; DMARC z&#225;sadn&#237; pro ochranu p&#345;ed podvr&#382;en&#237;m identity odes&#237;latele.</abstract>
+                <slug>openalt-2026-374-vite-kdo-vam-pise-e-mail</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='276'>Ond&#345;ej Dohnal</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/XQM9QB/resources/openalt_2026_email_security_Zcbt0b3.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/XQM9QB/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/XQM9QB/feedback/</feedback_url>
+            </event>
+            <event guid='8aa07cf5-7b7b-550d-aa3c-447aff6d4121' id='359' code='XRSVFD'>
+                <room>D0206</room>
+                <title>Tropic Square and TROPIC01: Open Security Validations</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T14:30:00+01:00</date>
+                <start>14:30</start>
+                <duration>00:45</duration>
+                <abstract>The prevailing approach in today&apos;s chip design is closed-source. This approach was recently challenged by the broader open-hardware movement, where Tropic Square is positioned as the first supplier of an open-architecture, auditable, secure element chip available on the market - TROPIC01.
+
+In the IC industry, both trust and security are challenging. Chips developed under the closed-source paradigm are black boxes. Despite design secrecy, cybercrime can exploit undocumented features and vulnerabilities. Cryptographers, security experts, and academia demand transparency and auditability to move beyond blind trust. Opening the design at least to the level that enables auditability leads to verifiable Security by Design and strengthens trust.
+
+With our partners across academia and independent labs, we delivered a batch of security validation reports. By this approach we are trying to set-up a new baseline showcasing that an open security validation model is viable in the challenging IC design domain.</abstract>
+                <slug>openalt-2026-359-tropic-square-and-tropic01-open-security-validations</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='305'>Jan Belohoubek</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/XRSVFD/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/XRSVFD/feedback/</feedback_url>
+            </event>
+            <event guid='dc97f196-03ee-5e75-886f-2791e8d46885' id='354' code='VYF9SU'>
+                <room>D0206</room>
+                <title>Fault injection pro C/C++: N&#225;stroj Mull a jeho praktick&#233; pou&#382;it&#237;</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T15:30:00+01:00</date>
+                <start>15:30</start>
+                <duration>00:25</duration>
+                <abstract>S n&#225;stupem programov&#225;n&#237; pomoc&#237; AI asistent&#367; vznik&#225; velk&#233; mno&#382;stv&#237; k&#243;du, kter&#253; je pot&#345;eba nejen revidovat, ale tak&#233; otestovat. Nesta&#269;&#237; p&#345;itom m&#237;t testy nebo vysokou code coverage. D&#367;le&#382;ite je v&#283;d&#283;t jak dob&#345;e na&#353;e testy odhaluj&#237; chyby.
+
+Jedn&#237;m z p&#345;&#237;stup&#367; k testov&#225;n&#237; odolnosti syst&#233;mu je fault injection (FI: Z&#225;m&#283;rn&#233; vn&#225;&#353;en&#237; chyb do syst&#233;mu a sledov&#225;n&#237; jeho chov&#225;n&#237;). Mutation testing vyu&#382;&#237;v&#225; stejn&#253; princip, ale zam&#283;&#345;uje se na kvalitu test&#367;: Do k&#243;du vn&#225;&#353;&#237; mal&#233; zm&#283;ny, nap&#345;&#237;klad zm&#283;n&#237; &lt; na &lt;= nebo + na -, a ov&#283;&#345;uje, zda je va&#353;e test-suite odhal&#237;.
+Pokud test sel&#382;e, mutace je &quot;killed&quot;. Pokud testy projdou, mutace p&#345;e&#382;ije/&quot;survived&quot; a ukazuje na slab&#233; m&#237;sto v testech.
+V kr&#225;tk&#233; p&#345;edn&#225;&#353;ce si p&#345;edstav&#237;me  princip mutation testingu, n&#225;stroj Mull a jeho pou&#382;it&#237; na re&#225;ln&#233;m projektu.</abstract>
+                <slug>openalt-2026-354-fault-injection-pro-c-c-nastroj-mull-a-jeho-prakticke-pouziti</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='285'>David Cermak</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/VYF9SU/resources/mutation_tests_FsPd1Fj.pdf">slides</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/VYF9SU/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/VYF9SU/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='D0207' guid='52a905cd-4312-54cf-9977-0503e15bef06'>
+            <event guid='7a03e09a-cf70-50bc-83e0-be1f07a61362' id='313' code='D3SUK8'>
+                <room>D0207</room>
+                <title>Ako bezpe&#269;ne uklada&#357; citliv&#233; &#250;daje na mikrokontrol&#233;roch</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T10:00:00+01:00</date>
+                <start>10:00</start>
+                <duration>00:45</duration>
+                <abstract>O bezpe&#269;nosti v IoT koluje vtip: _&quot;P&#237;smeno S v skratke IoT znamen&#225; security.&quot;_ &#381;e tam &#382;iadne S nie je? Pr&#225;ve v tom je pointa.
+
+Jedn&#253;m z typick&#253;ch probl&#233;mov je ukladanie citliv&#253;ch &#250;dajov, ak&#253;mi s&#250; napr. prihlasovacie &#250;daje, API tokeny &#269;i kryptografick&#233; k&#318;&#250;&#269;e. Ak ich ulo&#382;&#237;me zle, riskujeme ich odcudzenie a v krajnom pr&#237;pade aj kompromitovanie celej infra&#353;trukt&#250;ry. Nie nadarmo s&#250; slab&#233; a natvrdo zak&#243;dovan&#233; hesl&#225; na prvom mieste rebr&#237;&#269;ka _OWASP IoT Top 10_.
+
+Ako teda chr&#225;ni&#357; tieto &#250;daje na mikrokontrol&#233;roch s MicroPythonom? V predn&#225;&#353;ke sa pozrieme na mo&#382;nosti ich bezpe&#269;n&#233;ho ukladania, obmedzenia t&#253;chto zariaden&#237; a chyby, ktor&#253;m sa oplat&#237; vyhn&#250;&#357;.</abstract>
+                <slug>openalt-2026-313-ako-bezpecne-ukladat-citlive-udaje-na-mikrokontroleroch</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                
+                <persons>
+                    <person id='274'>Miroslav Bi&#328;as</person>
+                </persons>
+                <language>sk</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links>
+                    <link href="https://bletvaska.github.io/2026/11-openalt-secrets/">prezent&#225;cia</link>
+                </links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/D3SUK8/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/D3SUK8/feedback/</feedback_url>
+            </event>
+            <event guid='d73e3a48-77e5-57c2-8903-3736e89a2bd5' id='295' code='FTWBXE'>
+                <room>D0207</room>
+                <title>Hackn&#283;te si &#233;ter: radioamat&#233;rstv&#237; 21. stolet&#237;</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T11:00:00+01:00</date>
+                <start>11:00</start>
+                <duration>00:45</duration>
+                <abstract>Kdy&#382; se &#345;ekne radioamat&#233;rstv&#237;, mo&#382;n&#225; si p&#345;edstav&#237;te morseovku, drahou vys&#237;la&#269;ku a sb&#237;r&#225;n&#237; spojen&#237; s lidmi na druh&#233;m konci sv&#283;ta. M&#283; pr&#225;v&#283; proto dlouh&#225; l&#233;ta m&#237;jelo. Zm&#283;nilo se to a&#382; ve chv&#237;li, kdy jsem objevil Hamnet a New Packet Radio: najednou &#353;lo o IP s&#237;t&#283; p&#345;es r&#225;dio, vlastn&#237; hardware, firmware a protokoly, kter&#233; lze otev&#345;&#237;t, pochopit a m&#283;nit.
+
+V p&#345;edn&#225;&#353;ce uk&#225;&#382;u radioamat&#233;rstv&#237; jako technick&#253; playground pro lidi z open source, embedded a s&#237;&#357;ov&#233;ho prost&#345;ed&#237;. Za&#269;neme &#250;pln&#283; bez licence -- poslechem, levnou ru&#269;kou, SDR a WebSDR -- a postupn&#283; se dostaneme k otev&#345;en&#253;m projekt&#367;m jako M17, OpenRTX, LinHT, New Packet Radio, PacketRF nebo Mercury.
+
+Nebude to katalog m&#243;d&#367; ani n&#225;borov&#225; p&#345;edn&#225;&#353;ka. Zaj&#237;m&#225; m&#283; hlavn&#283; pr&#367;nik p&#367;vodn&#237;ho &quot;ham spirit&quot; s open-source a hackerskou kulturou: experimentovat, rozum&#283;t v&#283;cem, upravovat je, stav&#283;t vlastn&#237; a sd&#237;let v&#253;sledky.
+
+A pokud v&#225;s vys&#237;l&#225;n&#237; nikdy nel&#225;kalo? Nevad&#237;. Mo&#382;n&#225; jen je&#353;t&#283; nezn&#225;te tu &#269;&#225;st radioamat&#233;rstv&#237;, kter&#225; by v&#225;s bavila.</abstract>
+                <slug>openalt-2026-295-hacknete-si-eter-radioamaterstvi-21-stoleti</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                
+                <persons>
+                    <person id='256'>Vlastimil Slint&#225;k</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links>
+                    <link href="https://uart.cz/3061/hack-the-air-amateur-radio-in-the-21st-century/">P&#345;epis p&#345;edn&#225;&#353;ky a slajdy</link>
+                </links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/FTWBXE/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/FTWBXE/feedback/</feedback_url>
+            </event>
+            <event guid='c5a7e59c-6513-5a5b-a740-d87a8362b602' id='355' code='JJSYYP'>
+                <room>D0207</room>
+                <title>zigbee-remote: 802.15.4 coordinator on you laptop</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:25</duration>
+                <abstract>Zigbee coordinator obvykle b&#283;&#382;&#237; na &#269;ipu s r&#225;diem 802.15.4, v na&#353;em p&#345;&#237;pad&#283; na ESP32-H2. Co kdy&#382; ale chceme zigbee ovl&#225;dat/testovat p&#345;&#237;mo z po&#269;&#237;ta&#269;e?
+P&#345;edn&#225;&#353;ka p&#345;edstav&#237; praktick&#233; &#345;e&#353;en&#237;, ve kter&#233;m m&#225;me zigbee stack na ESP32-H2, zat&#237;mco Host/Linux PC komunikuje s koordin&#225;torem p&#345;es USB/PPP a umo&#382;&#328;uje ovl&#225;dat zigbee stejn&#253;m, transparentn&#237;m zp&#367;sobem jako na ESP32-H2.
+
+Na uk&#225;zce dvou &#269;ip&#367; ESP32-H2/C6 si p&#345;edvedeme skute&#269;nou komunikaci v zigbee s&#237;ti: od p&#345;ipojen&#237; teplotn&#237;ho senzoru p&#345;es konfiguraci, hl&#225;&#353;en&#237;, &#269;ten&#237; nam&#283;&#345;en&#253;ch hodnot p&#345;&#237;mo v PC.
+
+Zam&#283;&#345;&#237;me se tak&#233; na praktick&#233; aspekty implementace: konfiguraci PPP/lwIP, s&#237;&#357;ov&#233;ho spojen&#237; a minimalizaci n&#225;rok&#367; na flash/RAM.
+
+Projekt: https://github.com/david-cermak/zigbee-remote</abstract>
+                <slug>openalt-2026-355-zigbee-remote-802-15-4-coordinator-on-you-laptop</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                
+                <persons>
+                    <person id='285'>David Cermak</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/JJSYYP/resources/cermak_zigbee_remote_nYTx5lA.pdf">slides</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/JJSYYP/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/JJSYYP/feedback/</feedback_url>
+            </event>
+            <event guid='051d07bc-af28-5e0f-9715-4d589ca48280' id='318' code='SQPXWF'>
+                <room>D0207</room>
+                <title>ISP router vs OPNsense: Jak a pro&#269; vz&#237;t dom&#225;c&#237; s&#237;&#357; do vlastn&#237;ch rukou</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:30:00+01:00</date>
+                <start>12:30</start>
+                <duration>00:45</duration>
+                <abstract>V&#283;t&#353;ina dom&#225;cnost&#237; a men&#353;&#237;ch podnik&#367; spol&#233;h&#225; na z&#225;kladn&#237; router, kter&#253; jim d&#225; poskytovatel. Tyhle krabi&#269;ky &quot;funguj&#237;&quot;, ale &#269;asto nemus&#237; b&#253;t spolehliv&#233; a nem&#225;te nad nimi velkou kontrolu, nav&#237;c podpora &#269;asto nen&#237; dlouh&#225; a poskytovatel v&#225;m za p&#225;r let za&#269;ne cp&#225;t nov&#253;.
+
+Pod&#237;v&#225;me se na to, pro&#269; p&#345;evz&#237;t kontrolu nad svoji s&#237;t&#237; a jak si nastavit &#345;e&#353;en&#237; OPNsense, kter&#233; v klidu dostanete t&#345;eba na starou ma&#353;inu, levn&#253; Mini PC, nebo na virtu&#225;l. Z&#225;rove&#328; si uk&#225;&#382;eme jak si d&#237;ky n&#283;mu t&#345;eba rozd&#283;lit s&#237;&#357; na r&#367;zn&#233; &#269;&#225;sti, blokovat d&#237;ky n&#283;mu reklamy, nebo jak si v n&#283;m nastavit VPN, a to v&#353;echno network-wide. Mo&#382;nost&#237; je nespo&#269;et.</abstract>
+                <slug>openalt-2026-318-isp-router-vs-opnsense-jak-a-proc-vzit-domaci-sit-do-vlastnich-rukou</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='278'>Tade&#225;&#353; Nosek</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links>
+                    <link href="https://tadeasnosek.cz/openalt26">dal&#353;&#237; materi&#225;ly</link>
+                </links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/SQPXWF/resources/openalt26_DM3DWBG.pdf">prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/SQPXWF/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/SQPXWF/feedback/</feedback_url>
+            </event>
+            <event guid='79d7da0c-3042-5097-95c2-90479b13e8d1' id='346' code='QLAHCV'>
+                <room>D0207</room>
+                <title>Had&#237; jazykov&#225; sb&#237;rka</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T13:30:00+01:00</date>
+                <start>13:30</start>
+                <duration>00:45</duration>
+                <abstract>Reimplementace jednoduch&#233; hry &quot;Snake&quot; ve v&#237;ce jazyc&#237;ch jako &#250;vod do tvorby jednoduch&#253;ch her.
+Od highlevel knihovny Pyglet, p&#345;es webov&#253; canvas s Pyodide, a&#382; po C++ s OpenGL geometry shaderem.
+([github](https://github.com/karna48/SnakeGameCollection))</abstract>
+                <slug>openalt-2026-346-hadi-jazykova-sbirka</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                <logo>/media/openalt-2026/submissions/QLAHCV/i_EvbeZa8.webp</logo>
+                <persons>
+                    <person id='296'>Ladislav Dobrovsk&#253;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/QLAHCV/resources/SnakeGame_language_collection_KgTB39o.pdf">prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/QLAHCV/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/QLAHCV/feedback/</feedback_url>
+            </event>
+            <event guid='ebabe670-0b89-5099-89ec-90bbbe31224d' id='319' code='FHXVP9'>
+                <room>D0207</room>
+                <title>Jak jsem provozoval LinuxMarket</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T14:30:00+01:00</date>
+                <start>14:30</start>
+                <duration>00:45</duration>
+                <abstract>Zaj&#237;m&#225; v&#225;s, co obn&#225;&#353;&#237; provozovat e-shop s linuxovou t&#233;matikou? Na p&#345;edn&#225;&#353;ce usly&#353;&#237;te o v&#353;emo&#382;n&#253;ch slastech i strastech, o provozu obchodu od n&#225;vrhu zbo&#382;&#237;, p&#345;es v&#253;robu a&#382; po doru&#269;ov&#225;n&#237; a s t&#237;m v&#353;&#237;m spjatou byrokracii. A tak&#233;, pro&#269; jsem se do toho pustil a pro&#269; jsem toho nakonec nechal.</abstract>
+                <slug>openalt-2026-319-jak-jsem-provozoval-linuxmarket</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                <logo>/media/openalt-2026/submissions/FHXVP9/i_lGdMWQ4.webp</logo>
+                <persons>
+                    <person id='261'>Luk&#225;&#353; Jel&#237;nek</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/FHXVP9/resources/OpenAlt_2026_-_LinuxMarket_JiSJ8N5.odp">P&#345;edn&#225;&#353;ka - ODP</attachment>
+                
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/FHXVP9/resources/OpenAlt_2026_-_LinuxMarket_4motRkC.pdf">P&#345;edn&#225;&#353;ka - PDF</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/FHXVP9/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/FHXVP9/feedback/</feedback_url>
+            </event>
+            <event guid='6372b047-853e-5a17-b853-0b459b3f6b26' id='397' code='78HHHA'>
+                <room>D0207</room>
+                <title>Lightning talks</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T15:30:00+01:00</date>
+                <start>15:30</start>
+                <duration>00:25</duration>
+                <abstract>Lightning talks jsou 10 minutov&#233; p&#345;edn&#225;&#353;ky. Bude mo&#382;n&#233; je zapsat na tabuli p&#345;ed p&#345;edn&#225;&#353;kovou m&#237;stnost&#237; D105 a n&#225;sledn&#283; o nich m&#367;&#382;ou n&#225;v&#353;t&#283;vn&#237;ci hlasovat p&#345;id&#225;n&#237;m &#269;&#225;rky. &#268;ty&#345;i s nejlep&#353;&#237;m hodnocen&#237;m budou prezentov&#225;ny.</abstract>
+                <slug>openalt-2026-397-lightning-talks</slug>
+                <track>OpenAlt</track>
+                
+                <persons>
+                    
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/78HHHA/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/78HHHA/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='A112' guid='880d2f20-b971-5cc8-9f0a-70159755bbab'>
+            <event guid='77e8c63f-272f-53dd-8820-d1ebd10e6d98' id='314' code='3CMRG9'>
+                <room>A112</room>
+                <title>Raspberry Pi ako kiosk</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T11:00:00+01:00</date>
+                <start>11:00</start>
+                <duration>00:45</duration>
+                <abstract>Minipo&#269;&#237;ta&#269; _Raspberry Pi_ je ob&#318;&#250;ben&#253;m hrdinom mnoh&#253;ch dom&#225;cich kutilsk&#253;ch projektov. Jedn&#253;m z nich je aj kiosk, ktor&#253; zobrazuje webov&#250; str&#225;nku/prezent&#225;ciu alebo prehr&#225;va video. Ale nie hocijak&#253; kiosk &#8211; mysl&#237;m t&#253;m kiosk, ktor&#253; be&#382;&#237; spo&#318;ahlivo 24/7. Od prv&#233;ho zapnutia. Tak&#253;, ktor&#253; sa d&#225; spravova&#357; na dia&#318;ku. A ke&#271; nie na dia&#318;ku, tak aspo&#328; na bl&#237;zko. Ktor&#253; v pr&#237;pade potreby vypnete a zapnete ru&#269;ne &#8211; a on bude aj tak fungova&#357;. Rovnako. Aj zajtra. 
+
+A presne o tom bude tento pr&#237;spevok &#8211; ako vytiahnu&#357; _Raspberry Pi_ zo &#353;ufl&#237;ka a spravi&#357; z neho spo&#318;ahliv&#253; kiosk. Prevediem v&#225;s cel&#253;m procesom vytvorenia kiosku - od v&#253;beru SD karty, cez in&#353;tal&#225;ciu syst&#233;mu a jeho konfigur&#225;ciu (na ktor&#250; nesmiete zabudn&#250;&#357;), cez tipy, o ktor&#253;ch mo&#382;no ani netu&#353;&#237;te (o&#269;ak&#225;vajte WTF momenty), a&#382; po spom&#237;nan&#233; dva naj&#269;astej&#353;ie pr&#237;pady nasadenia - webov&#225; aplik&#225;cia a prehr&#225;va&#269; videa.</abstract>
+                <slug>openalt-2026-314-raspberry-pi-ako-kiosk</slug>
+                <track>IoT a Hnut&#237; tv&#367;rc&#367;</track>
+                
+                <persons>
+                    <person id='274'>Miroslav Bi&#328;as</person>
+                </persons>
+                <language>sk</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links>
+                    <link href="https://bletvaska.github.io/2026/11-openalt-kiosk/">prezent&#225;cia</link>
+                </links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/3CMRG9/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/3CMRG9/feedback/</feedback_url>
+            </event>
+            <event guid='ff44cd04-2f75-574a-9719-ab273b14b39d' id='292' code='MRTG3K'>
+                <room>A112</room>
+                <title>Psychology for Electronics Enthusiasts - what the LM317 can teach us about self-worth</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:25</duration>
+                <abstract>The LM317 voltage regulator holds a steady output no matter how noisy its input &#8212; because it regulates against an internal reference, not the supply rail. Most engineers do the opposite: our self-worth tracks external inputs &#8212; reviews, promotions, applause &#8212; and browns out when they dip. This talk reads the datasheet as a psychology textbook: internal reference voltages, minimum load requirements (rest counts), and thermal shutdown as a feature, not a failure. You&apos;ll leave with a schematic for self-worth that doesn&apos;t collapse when the input does. Soldering iron optional.</abstract>
+                <slug>openalt-2026-292-psychology-for-electronics-enthusiasts-what-the-lm317-can-teach-us-about-self-worth</slug>
+                <track>Vzd&#283;l&#225;v&#225;n&#237;</track>
+                
+                <persons>
+                    <person id='252'>James Freeman</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/MRTG3K/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/MRTG3K/feedback/</feedback_url>
+            </event>
+            <event guid='7effb8fc-7804-5bce-9f31-160e4f04288b' id='391' code='YLXVMR'>
+                <room>A112</room>
+                <title>Openreviews.cz: na recenze m&#237;st otev&#345;en&#283;</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:30:00+01:00</date>
+                <start>12:30</start>
+                <duration>00:45</duration>
+                <abstract>Mapov&#233; podklady dnes d&#237;ky OpenStreetMap m&#225;me jako otev&#345;en&#225; data. Zku&#353;enosti s m&#237;sty a podniky v map&#225;ch ale st&#225;le p&#237;&#353;eme jen do uzav&#345;en&#253;ch platforem. P&#345;edn&#225;&#353;ka p&#345;edstav&#237; projekty Mangrove Reviews a Openreviews.cz. Jeden p&#345;in&#225;&#353;&#237; infrastrukturu, druh&#253; &#269;esk&#253;m u&#382;ivatel&#367;m umo&#382;&#328;uje s n&#237; jednodu&#353;e pracovat.</abstract>
+                <slug>openalt-2026-391-openreviews-cz-na-recenze-mist-otevrene</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='280'>Ji&#345;&#237; Eischmann</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/YLXVMR/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/YLXVMR/feedback/</feedback_url>
+            </event>
+            <event guid='cf5208ff-55a5-5393-8e4c-93c6a83e5734' id='350' code='BUAYFR'>
+                <room>A112</room>
+                <title>Projekt FIxbot pro AI-asistovanou v&#253;uku a zkou&#353;en&#237;</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T13:30:00+01:00</date>
+                <start>13:30</start>
+                <duration>00:45</duration>
+                <abstract>**TLDR:** 
+P&#345;edn&#225;&#353;ka p&#345;edstav&#237; projekt s otev&#345;en&#253;m zdrojov&#253;m k&#243;dem FIxbot pro AI-asistovanou v&#253;uku, kter&#253; je vyv&#237;jen&#253; a nasazen&#253; na fakult&#283; Informatiky Masarykovy univerzity. Projekt vyu&#382;&#237;v&#225; kombinaci 1) pedagogem definovan&#233; znalostn&#237; b&#225;ze poskytuj&#237;c&#237; pedagogicky relevantn&#237; vymezen&#237; prob&#237;ran&#233; l&#225;tky (automaticky generovan&#233; ze st&#225;vaj&#237;c&#237;ch studijn&#237;ch materi&#225;l&#367; a upraven&#233; vyu&#269;uj&#237;c&#237;m), 2) lok&#225;ln&#283; provozovan&#253;ch model&#367; s otev&#345;en&#253;mi v&#225;hami (soukrom&#237; student&#367; i  dostupnost detailn&#237;ch provozn&#237;ch dat pro dal&#353;&#237; zlep&#353;en&#237;), 3) sadu specifick&#253;ch instrukc&#237; pro lok&#225;ln&#237; model dle re&#382;imu pou&#382;it&#237; (interaktivn&#237; u&#269;en&#237;, dom&#225;c&#237; zkou&#353;en&#237;, dotazy k vypracovan&#233;mu k&#243;du, ostr&#233; zkou&#353;en&#237; a dal&#353;&#237;) a 4) automatick&#233; vyhodnocen&#237; studentov&#253;ch odpov&#283;d&#237; s doporu&#269;en&#237;m pro dal&#353;&#237; studium (vyu&#382;it&#237; skupiny model&#367; v re&#382;imu tzv. LLM Councilu). P&#345;edn&#225;&#353;ka poskytne z&#225;kladn&#237; my&#353;lenku projektu, technick&#253; popis architektury, zku&#353;enosti s vyu&#382;it&#237;m lok&#225;ln&#237;ch LLM a nasazen&#237;m v r&#225;mci p&#345;edm&#283;t&#367; v roce 2026 - v&#269;etn&#283; mo&#382;nosti p&#345;&#237;m&#233;ho vyzkou&#353;en&#237; publikem. Projekt je dostupn&#253; na adrese https://fixbot.fi.muni.cz    
+
+**Idea projektu FIxbot**
+&#218;stn&#237; zkou&#353;en&#237; je velmi &#250;&#269;inn&#233; pro ov&#283;&#345;en&#237; porozum&#283;n&#237;, ale p&#345;i stovk&#225;ch student&#367; nen&#237; prakticky &#353;k&#225;lovateln&#233;. Sou&#269;asn&#283; plat&#237;, &#382;e studenti mohou v &#233;&#345;e LLM snadno obch&#225;zet obt&#237;&#382;n&#233; &#269;&#225;sti u&#269;en&#237; t&#237;m, &#382;e si nechaj&#237; &#250;lohy vy&#345;e&#353;it modelem. Projekt proto neusiluje o detekci takov&#233;ho chov&#225;n&#237;, ale p&#345;edev&#353;&#237;m o sn&#237;&#382;en&#237; bari&#233;ry k opravdov&#233;mu u&#269;en&#237;: student by m&#283;l z&#237;skat (kdykoli) dostupn&#233;ho personalizovan&#233;ho tutora, kter&#253; mu pom&#367;&#382;e p&#345;ekonat frustraci, identifikovat mezery ve znalostech a c&#237;len&#283; doporu&#269;it dal&#353;&#237; studium.
+
+Tato my&#353;lenka samoz&#345;ejm&#283; nen&#237; nov&#225;. P&#345;i naivn&#237; p&#345;&#237;mo&#269;ar&#233; realizaci m&#367;&#382;e student  jednodu&#353;e formulovat prompt: &#8220;Jsi u&#269;itel, pomo&#382; mi pochopit l&#225;tku XY&#8221; a n&#225;sledn&#283; interagovat s b&#283;&#382;n&#253;m chatbotem. Z&#225;sadn&#237; omezen&#237; takov&#233;ho p&#345;&#237;stupu je ale chyb&#283;j&#237;c&#237; omezen&#237; rozsahu a hloubky pochopen&#237; dan&#233; l&#225;tky - model sice m&#367;&#382;e reagovat libovoln&#283; do &#353;&#237;&#345;ky i hloubky (kdy&#382; budeme p&#345;edpokl&#225;dat ide&#225;ln&#237; model bez omezen&#237;), ale chyb&#237; role u&#269;itele, kter&#253; vol&#237; pedagogicky vhodn&#253; rozsah tak, aby se za dan&#253; p&#345;edm&#283;t pokrylo v&#237;ce souvisej&#237;c&#237;ch t&#233;mat a vztahy mezi nimi - zam&#283;&#345;en&#237; na jedno p&#345;&#237;li&#353; do hloubky, nebo na velk&#233; mno&#382;stv&#237; p&#345;&#237;li&#353; povrchn&#283; nen&#237; vhodn&#233;.
+
+Z&#225;kladn&#237; principy n&#225;stroje vych&#225;zej&#237; z &#269;l&#225;nku P. Iperotise a K. Rizakose (New York University, https://arxiv.org/abs/2603.18221) a d&#225;le jej roz&#353;i&#345;uje: 
+
+1. Student interaguje s dotazuj&#237;c&#237;m modelem na z&#225;klad&#283; p&#345;edp&#345;ipraven&#253;ch z&#225;kladn&#237;ch a dopl&#328;uj&#237;c&#237;ch ot&#225;zek. K interakci lze vyu&#382;&#237;t nejen b&#283;&#382;n&#253; textov&#253;, ale i hlasov&#253; re&#382;im, kter&#253; zvy&#353;uje p&#345;irozenost komunikace. 
+2. Celkov&#253; transkript studentovy komunikace je vyhodnocen pomoc&#237; skupiny n&#283;kolika r&#367;zn&#253;ch velk&#253;ch model&#367; (LLM-Council). 
+3. Krom&#283; standardn&#237;ho zkou&#353;en&#237; (EP) pou&#382;&#237;v&#225;me re&#382;im interaktivn&#237;ho u&#269;en&#237; (ILP), personalizovan&#233;ho dotazov&#225;n&#237; na student&#367;v k&#243;d (CEP) a instantn&#237; zp&#283;tn&#233; vazby b&#283;hem cvi&#269;eni (IFP). 
+4. Dotazuj&#237;c&#237; velk&#253; jazykov&#253; model je prim&#225;rn&#283; vyu&#382;&#237;v&#225;n jako n&#225;stroj schopn&#253; prov&#225;d&#283;t porovn&#225;n&#237; mezi dv&#283;ma bloky textu v p&#345;irozen&#233;m jazyku (o&#269;ek&#225;van&#225; a studentova odpov&#283;&#271;) m&#237;sto standardn&#237;ho generativn&#237;ho v&#253;stupu.
+5. Pot&#345;ebn&#237; v&#253;po&#269;ty jsou realizov&#225;ny na vnitro-univerzitn&#237;ch v&#253;po&#269;etn&#237;ch prost&#345;edc&#237;ch, poskytuj&#237;c&#237;ch plnou kontrolu i soukrom&#237; studentov&#253;ch konverzac&#237; (p&#367;vodn&#237; projekt vyu&#382;&#237;v&#225; slepenec r&#367;zn&#253;ch extern&#237;ch slu&#382;eb).
+
+Projekt celkov&#283; reaguje na pozorovan&#233; zm&#283;ny ve stylu studia sou&#269;asn&#253;ch student&#367; - sna&#382;&#237; se jim d&#225;t k dispozici prost&#345;ed&#237; chatbota, kter&#233; by jinak pravd&#283;podobn&#283; stejn&#283; vyu&#382;ili, ale s m&#233;n&#283; vhodn&#283; formulovan&#253;m v&#253;ukov&#253;m promptem, bez znalost&#237; hloubky a rozsahu t&#233;matu, kter&#233; formuluje u&#269;itel. Personalizovan&#225; interakce umo&#382;&#328;uje student&#367;m opakovan&#283; procvi&#269;ovat prob&#237;ranou l&#225;tku, u&#269;itel&#367;m d&#225;v&#225; naopak mo&#382;nost pou&#382;&#237;vat formu p&#345;ibli&#382;uj&#237;c&#237; se &#250;stn&#237;mu zkou&#353;en&#237;, z&#225;rove&#328; ale &#353;k&#225;lovateln&#233; na velk&#233; mno&#382;stv&#237; student&#367;. 
+
+Studenti z&#237;skaj&#237; n&#225;stroj pro pr&#367;b&#283;&#382;n&#233; procvi&#269;ov&#225;n&#237;, sebehodnocen&#237; a p&#345;&#237;pravu na zkou&#353;ku. M&#237;sto pasivn&#237;ho &#269;ten&#237; materi&#225;l&#367; nebo opisov&#225;n&#237; &#345;e&#353;en&#237; od LLM budou vedeni k aktivn&#237;mu vysv&#283;tlov&#225;n&#237;, argumentaci a oprav&#283; vlastn&#237;ch omyl&#367;. V&#253;stupem m&#367;&#382;e b&#253;t rychl&#225; zp&#283;tn&#225; vazba, doporu&#269;en&#237; k dal&#353;&#237;mu studiu a mo&#382;nost prov&#225;d&#283;t opakovan&#233; iterace d&#237;ky automatick&#233; hodnocen&#237;. N&#225;stroj samoz&#345;ejm&#283; pln&#283; nenahrad&#237; lidsk&#233;ho tutora - umo&#382;n&#237; ale studentovi l&#233;pe vyu&#382;&#237;t omezen&#253; &#269;as interakce s lidsk&#253;m tutorem na pokro&#269;ilej&#353;&#237; dotazy pot&#233;, co ty jednodu&#353;&#353;&#237; d&#345;&#237;ve vy&#345;e&#353;il sv&#253;m tempem s FixBotem. 
+
+Vyu&#269;uj&#237;c&#237; z&#237;skaj&#237; &#353;k&#225;lovatelnou podporu pro ov&#283;&#345;ov&#225;n&#237; porozum&#283;n&#237;, zejm&#233;na ve velk&#253;ch kurzech. Syst&#233;m pom&#367;&#382;e p&#345;edzpracovat studentsk&#233; odpov&#283;di, identifikovat problematick&#233; p&#345;&#237;pady, navrhnout dopl&#328;uj&#237;c&#237; ot&#225;zky a poskytnout strukturovan&#233; podklady pro hodnocen&#237;. Projekt tak m&#367;&#382;e sn&#237;&#382;it rutinn&#237; z&#225;t&#283;&#382; vyu&#269;uj&#237;c&#237;ch, ani&#382; by rezignoval na kvalitu ov&#283;&#345;ov&#225;n&#237; znalost&#237; typickou pro fin&#225;ln&#237; zkou&#353;en&#237;. Nap&#345;&#237;klad b&#283;&#382;n&#253; re&#382;im z&#225;v&#283;re&#269;n&#233; zkou&#353;ky s volnou odpov&#283;d&#237; na zadanou prim&#225;rn&#237; ot&#225;zkou v ISu m&#367;&#382;e doplnit o druhou f&#225;zi, ve kter&#233; je studentova odpov&#283;&#271; z prvn&#237; f&#225;ze zpracov&#225;na FixBotem jako prvn&#237; reakce na prim&#225;rn&#237; ot&#225;zku. Za n&#237; pak n&#225;sleduje s&#233;rie dopl&#328;uj&#237;c&#237;ch dotaz&#367;, na kter&#233; student odpov&#237;d&#225;. P&#345;esto&#382;e se tak jedn&#225; z pohledu u&#269;itele o neinteraktivn&#237; zkou&#353;ku (u&#269;itel se p&#345;&#237;mo na zkou&#353;ce nedopt&#225;v&#225; student&#367; na jejich odpov&#283;&#271;), kterou lze tak realizovat v omezen&#233;m &#269;ase i pro stovky student&#367; z&#225;rove&#328;, dodate&#269;n&#233; dotazy a odpov&#283;di m&#367;&#382;e u&#269;itel p&#345;i sv&#233;m pozd&#283;j&#353;&#237;m vyhodnocov&#225;n&#237; vz&#237;t v potaz.  
+
+**Identifikace mezer v existuj&#237;c&#237;ch AI-podporovan&#253;ch n&#225;stroj&#237;ch pro v&#253;uku**
+
+- Existuj&#237;c&#237; pokro&#269;il&#233; velk&#233; jazykov&#233; modely (tzv. frontier models, LLM) a nad nimi postaven&#233; specializovan&#233; extern&#237; v&#253;ukov&#233; aplikace s podporou AI (Khanmigo, Google Classroom, Coursera Coach&#8230;) nab&#237;zej&#237; r&#367;zn&#233; re&#382;imy v&#253;uky a podpory v&#253;uky. Nehled&#283; na jejich aktu&#225;ln&#237; stav, kter&#253; se v &#269;ase dynamicky m&#283;n&#237;, z&#367;st&#225;vaj&#237; p&#345;i jejich vyu&#382;it&#237; tyto principi&#225;ln&#237; omezen&#237; a probl&#233;my:
+- Ochrana soukrom&#237; student&#367;: studentovi interakce, potenci&#225;ln&#283; audiovizu&#225;ln&#237;, jsou zas&#237;l&#225;na extern&#237;mu poskytovateli pou&#382;it&#233; aplikace a j&#237;m vyu&#382;&#237;van&#233;m LLM modelu.
+- Omezen&#225; flexibilita p&#345;&#237;pravy materi&#225;l&#367; a postup&#367; u&#269;itelem: extern&#237; aplikace nezn&#225; o&#269;ek&#225;van&#253; rozsah a hloubku specifickou pro dan&#253; p&#345;edm&#283;t a neposkytuje plnou kontrolu u&#269;iteli. D&#237;l&#269;&#237; omezen&#237; lze typicky specifikovat, z&#225;vislost na extern&#237;m poskytovateli ale neumo&#382;&#328;uje zkou&#353;et &#250;pln&#283; nov&#233; metody p&#345;&#237;stupu.
+- Nedostupnost v&#353;ech d&#237;l&#269;&#237;ch provozn&#237;ch dat pro zlep&#353;en&#237; v&#253;uky: data o interakc&#237;ch student&#367; na stran&#283; poskytovatele aplikace n&#225;m nejsou pln&#283; dostupn&#225;, co&#382; omezuje vhled do chov&#225;n&#237; student&#367; a spou&#353;t&#283;n&#237; vlastn&#237;ch anal&#253;zy.
+
+V r&#225;mci projektu FixBot vytv&#225;&#345;&#237;me n&#225;stroj provozovan&#253; v r&#225;mci univerzitn&#237; infrastruktury v&#269;etn&#283; pou&#382;it&#253;ch model&#367;. N&#225;stroj je z&#225;m&#283;rn&#283; komponov&#225;n z existuj&#237;c&#237;ch softwarov&#253;ch komponent s otev&#345;en&#253;m zdrojov&#253;m k&#243;dem tak, aby byl v&#253;sledn&#253; v&#253;vojov&#253; proces co nejefektivn&#283;j&#353;&#237;, umo&#382;&#328;oval rychle adaptovat funk&#269;n&#237; komponenty vyvinut&#233; nesrovnateln&#283; v&#283;t&#353;&#237;mi t&#253;my a poskytoval vysokou &#250;rove&#328; stability a &#353;k&#225;lovatelnosti.</abstract>
+                <slug>openalt-2026-350-projekt-fixbot-pro-ai-asistovanou-vyuku-a-zkouseni</slug>
+                <track>Vzd&#283;l&#225;v&#225;n&#237;</track>
+                
+                <persons>
+                    <person id='298'>Petr Svenda</person><person id='299'>Jakub &#268;&#237;&#382;ek</person><person id='308'>Michal Louda</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/BUAYFR/resources/fixbot_openalt_2026_final_ZTdNxvk.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/BUAYFR/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/BUAYFR/feedback/</feedback_url>
+            </event>
+            <event guid='79082616-7bbc-51e4-862b-9ac63e12c2e5' id='317' code='Z78LZX'>
+                <room>A112</room>
+                <title>Kubernetes bez internetu: co v&#353;echno p&#345;estane fungovat, kdy&#382; opravdu odpoj&#237;te kabel</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T14:30:00+01:00</date>
+                <start>14:30</start>
+                <duration>00:45</duration>
+                <abstract>Provoz Kubernetes v prost&#345;ed&#237; bez p&#345;&#237;stupu k internetu vypad&#225; na prvn&#237; pohled jednodu&#353;e: st&#225;hneme pot&#345;ebn&#233; image, bal&#237;&#269;ky a instalaci provedeme offline. V praxi ale velmi rychle zjist&#237;me, &#382;e modern&#237; cloud-native stack m&#225; p&#345;ekvapiv&#283; mnoho skryt&#253;ch z&#225;vislost&#237; na extern&#237;ch slu&#382;b&#225;ch.
+
+P&#345;edn&#225;&#353;ka uk&#225;&#382;e zku&#353;enosti z n&#225;vrhu a provozu air-gapped Kubernetes prost&#345;ed&#237; zalo&#382;en&#233;ho na kubeadm a CRI-O. Pod&#237;v&#225;me se na distribuci container images, offline repozit&#225;&#345;e, Helm charty a jejich z&#225;vislosti, aktualizace, PKI, DNS, NTP, observability i licencov&#225;n&#237; softwaru. Zam&#283;&#345;&#237;me se tak&#233; na probl&#233;my, kter&#233; se projev&#237; a&#382; v okam&#382;iku, kdy internet skute&#269;n&#283; odpoj&#237;me.
+
+Na konkr&#233;tn&#237;ch p&#345;&#237;kladech si uk&#225;&#382;eme, pro&#269; nesta&#269;&#237; pouze provozovat vlastn&#237; container registry, jak p&#345;ipravit kompletn&#237; a reprodukovateln&#253; deployment artifact a pro&#269; je air-gapped Kubernetes p&#345;edev&#353;&#237;m probl&#233;mem &#345;&#237;zen&#237; software supply chainu.
+C&#237;lem nen&#237; uk&#225;zat jedin&#253; spr&#225;vn&#253; zp&#367;sob, jak offline Kubernetes postavit, ale praktick&#233; chyby, slep&#233; uli&#269;ky a principy, kter&#233; se n&#225;m p&#345;i provozu takov&#233;ho prost&#345;ed&#237; osv&#283;d&#269;ily.</abstract>
+                <slug>openalt-2026-317-kubernetes-bez-internetu-co-vsechno-prestane-fungovat-kdyz-opravdu-odpojite-kabel</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='276'>Ond&#345;ej Dohnal</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/Z78LZX/resources/openalt_2026_kubernetes_0c8jDhO.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/Z78LZX/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/Z78LZX/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='A113' guid='6d4e0d82-c795-5f0a-9b83-1c6ea4c97a01'>
+            <event guid='5b834022-502c-5d04-9a46-795b81e3ed7e' id='333' code='NRXKTV'>
+                <room>A113</room>
+                <title>Ricing - tu&#269;&#328;&#225;k v pln&#233; kr&#225;se</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T10:00:00+01:00</date>
+                <start>10:00</start>
+                <duration>00:45</duration>
+                <abstract>## Ricing &#8211; tu&#269;&#328;&#225;k v pln&#233; kr&#225;se
+
+P&#345;enesli jsme si slovo z tuningu au&#357;&#225;k&#367; rovnou na Linuxov&#253; desktop - a tahle
+p&#345;edn&#225;&#353;ka je &#250;vod do toho, pro&#269; lidi tr&#225;v&#237; hodiny lad&#283;n&#237;m vzhledu n&#283;&#269;eho, 
+co &quot;stejn&#283; jen pot&#345;ebuje fungovat&quot;.
+
+Projdeme si, pro&#269; je zrovna Arch, NixOS nebo Gentoo r&#225;jem pro customizaci, jak&#233; m&#225;me k dispozici WM, a na z&#225;v&#283;r nakoukneme i do ricing termin&#225;lu. Nejde o n&#225;vod krok za krokem - sp&#237;&#353; o mapu, se kterou budete v&#283;d&#283;t, kde v tom sv&#283;t&#283; za&#269;&#237;t.
+
+**Pro koho:** pro ka&#382;d&#233;ho, kdo chce v&#283;d&#283;t, o &#269;em to ty screenshoty z r/unixporn vlastn&#283; jsou.
+**N&#225;ro&#269;nost:** skoro &#382;&#225;dn&#225;, budu se sna&#382;it to p&#345;edn&#233;st tak, aby to pochopil snad i &quot;windows&#225;k&quot; :-)</abstract>
+                <slug>openalt-2026-333-ricing-tucnak-v-plne-krase</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='286'>Lukas &#352;kop (kukyys)</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/NRXKTV/resources/RICINGv2_FINAL_FINAL_Nz6ClpT.pptx">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/NRXKTV/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/NRXKTV/feedback/</feedback_url>
+            </event>
+            <event guid='f27f4980-425e-5e48-ad80-0cf80c48ff22' id='329' code='QMWFUD'>
+                <room>A113</room>
+                <title>Za co v&#225;m budou platit?</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T11:00:00+01:00</date>
+                <start>11:00</start>
+                <duration>00:45</duration>
+                <abstract>Pavlix? Ano&#8230; Tak mi &#345;&#237;k&#225;vali. Pavlix, co opravuje NetworkManager. Dnes se vedle sv&#233; technick&#233; profese pohybuju v dal&#353;&#237;ch komunit&#225;ch, kde se potk&#225;v&#225;m s vyjednava&#269;i, medi&#225;tory, pr&#225;vn&#237;ky, auditory, zakladateli firem a dal&#353;&#237; dravou zv&#283;&#345;&#237;. Mezit&#237;m jsem trochu zabrousil do sv&#283;ta &#353;koln&#237;ho vzd&#283;l&#225;v&#225;n&#237;, co&#382; vlastn&#283; nen&#237; o nic hez&#269;&#237; prost&#345;ed&#237;. Dlouho jsem dr&#382;el tyto sv&#283;ty tak trochu odd&#283;len&#233;.
+
+Jen&#382;e te&#271; se sch&#225;z&#237;me v dob&#283;, kdy je spousta technick&#253;ch i netechnick&#253;ch lid&#237; nucena svoji dosavadn&#237; profesi p&#345;ehodnocovat. Jako program&#225;tor jsem se v&#382;dycky d&#237;val na v&#283;ci, kter&#233; nefunguj&#237;, mluvil o nich a hledal v&#253;chodiska. Uv&#283;domil jsem si, &#382;e to za&#269;&#237;n&#225; docela dob&#345;e fungovat i za hranic&#237; technologick&#233;ho sv&#283;ta a &#269;lov&#283;k m&#367;&#382;e, dneska u&#382; mo&#382;n&#225; mus&#237;, vid&#283;t za dva rohy.</abstract>
+                <slug>openalt-2026-329-za-co-vam-budou-platit</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='283'>Pavel &#352;imerda</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/QMWFUD/resources/slides_2cZZ6NO.pdf">Moje vstupy do diskuze</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/QMWFUD/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/QMWFUD/feedback/</feedback_url>
+            </event>
+            <event guid='4441249f-21f3-52e6-82e7-e4e85b3cdc7d' id='396' code='B3ZCZT'>
+                <room>A113</room>
+                <title>AI hl&#225;si&#269; zast&#225;vek</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:00:00+01:00</date>
+                <start>12:00</start>
+                <duration>00:25</duration>
+                <abstract>Jak jsem si pomoc&#237; AI (ChatGPT) nechal naprogramovat vlastn&#237; hl&#225;si&#269; zast&#225;vek do sv&#233;ho autobusu. Jak jsem si vytvo&#345;il skute&#269;n&#253; model a p&#345;id&#225;val dal&#353;&#237; skv&#283;l&#233; funkce. Funk&#269;n&#237; vzorek bude sou&#269;&#225;st&#237; prezentace.</abstract>
+                <slug>openalt-2026-396-ai-hlasic-zastavek</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='254'>Tom&#225;&#353; Tich&#253;</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links>
+                    <link href="https://tichytom.cz/prez/tichyt-OpenAlt-2026-AI-hl%C3%A1si%C4%8D-zast%C3%A1vek.pdf">Prezentace</link>
+                </links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/B3ZCZT/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/B3ZCZT/feedback/</feedback_url>
+            </event>
+            <event guid='19179c83-00b1-5309-a884-a8dcaee41c03' id='365' code='ZKRC7G'>
+                <room>A113</room>
+                <title>Freemap.sk sa stal pokro&#269;ilou mapovou aplik&#225;ciou. Pozn&#225;te v&#353;etky jeho funkcie?</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T12:30:00+01:00</date>
+                <start>12:30</start>
+                <duration>00:45</duration>
+                <abstract>Predstavenie mapovej aplik&#225;cie freemap.sk pre t&#253;ch, ktor&#237; ho nepoznaj&#250;.
+
+A pre t&#253;ch, ktor&#237; ho poznaj&#250; objavenie nov&#253;ch funkci&#237; o ktor&#253;ch sa v&#225;m ani nesn&#237;valo.</abstract>
+                <slug>openalt-2026-365-freemap-sk-sa-stal-pokrocilou-mapovou-aplikaciou-poznate-vsetky-jeho-funkcie</slug>
+                <track>Otev&#345;en&#225; spole&#269;nost, komunity a data</track>
+                
+                <persons>
+                    <person id='313'>Filip Cirbus</person>
+                </persons>
+                <language>sk</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/ZKRC7G/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/ZKRC7G/feedback/</feedback_url>
+            </event>
+            <event guid='6ab5c94a-b0f0-5ef4-a422-20641e47799e' id='322' code='YFRMZT'>
+                <room>A113</room>
+                <title>P&#345;ipoj si JTAG ke sv&#233;mu telefonu s Linuxem</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T13:30:00+01:00</date>
+                <start>13:30</start>
+                <duration>00:25</duration>
+                <abstract>Telefony od Qualcomm maj&#237; jednu zaj&#237;mavost. Na USB sb&#283;rnici maj&#237; integrovan&#253; USB hub, kter&#253; je mo&#382;n&#233; aktivovat a p&#345;ipojit se tak na intern&#237; JTAG - Embedded USB Debug (EUD).
+
+Jde hardwarov&#253; debug bridge zabudovan&#253; p&#345;&#237;mo do SoC a tud&#237;&#382; nevy&#382;aduje funk&#269;n&#237; syst&#233;m ani USB stack. Nen&#237; tud&#237;&#382; t&#345;eba pou&#382;&#237;t extern&#237;ho JTAG debugger &#269;i p&#225;jet konektor na desce.
+
+V kr&#225;tk&#233; uk&#225;zce p&#345;edvedu, jak si s pomoc&#237; u-boot a OpenOCD p&#345;ipojit p&#345;&#237;mo k ARM Debug Access Portu (DAP).
+
+https://www.linaro.org/blog/hidden-jtag-qualcomm-snapdragon-usb/
+
+https://piolabs.com/blog/engineering/diving-into-arm-debug-access-port.html</abstract>
+                <slug>openalt-2026-322-pripoj-si-jtag-ke-svemu-telefonu-s-linuxem</slug>
+                <track>OpenMobility</track>
+                
+                <persons>
+                    <person id='258'>Petr Hodina</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/YFRMZT/resources/openalt_bPlAIgm.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/YFRMZT/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/YFRMZT/feedback/</feedback_url>
+            </event>
+            <event guid='0c4af3c6-9f5c-5996-942d-3e7bebdfa3b5' id='325' code='MVBJMC'>
+                <room>A113</room>
+                <title>GNOME OS: Pro&#269; jsem po 10 letech opustil na notebooku Fedoru?</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T14:00:00+01:00</date>
+                <start>14:00</start>
+                <duration>00:25</duration>
+                <abstract>Fedora mi mimo&#345;&#225;dn&#283; dob&#345;e slou&#382;ila a nad&#225;le slou&#382;&#237;. Ale po x letech jsem ji nahradil (ne)distribuc&#237; GNOME OS. 
+
+- Pro&#269;? 
+- V &#269;em je stejn&#253; a jin&#253;?
+
+P&#345;edn&#225;&#353;ka nab&#237;dne p&#225;r kontroverzn&#237;ch moment&#367;, novinek a spoustu zbyte&#269;n&#253;ch slov.</abstract>
+                <slug>openalt-2026-325-gnome-os-proc-jsem-po-10-letech-opustil-na-notebooku-fedoru</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                <logo>/media/openalt-2026/submissions/MVBJMC/i_d1OQze6.webp</logo>
+                <persons>
+                    <person id='272'>Ond&#345;ej Kol&#237;n</person>
+                </persons>
+                <language>cs</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/MVBJMC/resources/out_qQ9eopl.pdf">Prezentace</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/MVBJMC/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/MVBJMC/feedback/</feedback_url>
+            </event>
+            <event guid='178b4b1e-ff67-5e56-934d-4f763e1d6732' id='362' code='3DKCKG'>
+                <room>A113</room>
+                <title>Suntitle &#8212; Distributed Agentic Automations</title>
+                <subtitle></subtitle>
+                <type>P&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T14:30:00+01:00</date>
+                <start>14:30</start>
+                <duration>00:45</duration>
+                <abstract>Suntitle is an experimental distributed system for coordinating real-time audiovisual processing across multiple computers. In this talk, we will describe its architecture and discuss how independent agents form processing pipelines for tasks such as audio capture, speech recognition, translation, and display. We will also share some of the challenges of managing live media flows in distributed environments. A practical demo will show Suntitle generating and translating subtitles in real time, illustrating how the same approach could be applied to presentations and theatrical performances.</abstract>
+                <slug>openalt-2026-362-suntitle-distributed-agentic-automations</slug>
+                <track>Otev&#345;en&#253; a svobodn&#253; software</track>
+                
+                <persons>
+                    <person id='309'>Bohdan Iakymets</person><person id='311'>dgrigorev</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/3DKCKG/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/3DKCKG/feedback/</feedback_url>
+            </event>
+            <event guid='725d878a-3ffb-5a3d-9bfb-b1bb6147b7bb' id='351' code='3SZHPW'>
+                <room>A113</room>
+                <title>scrutiny.cloud: Open, transparent, end-user verifiable and LLM-ready security testing framework</title>
+                <subtitle></subtitle>
+                <type>Kr&#225;tk&#225; p&#345;edn&#225;&#353;ka</type>
+                <date>2026-11-08T15:30:00+01:00</date>
+                <start>15:30</start>
+                <duration>00:25</duration>
+                <abstract>Security products are typically tested against a range of currently known weaknesses and good design practices. While a dedicated evaluation laboratory (e.g., a FIPS 140 or CC lab) will typically perform the testing with a high level of expertise and specialized equipment, such testing is typically done only once, does not publicly disclose all testing details, and is thus not independently replicable by the product end-user. Independent researchers offer vital alternative analysis, but their results are scattered across blogs and papers, hard to discover, and frequently vulnerable to censorship or removal.
+
+This talk introduces the **[`scrutiny.cloud`](https://scrutiny.cloud)** project, aimed at solving the following problems:
+
+1. **End-user verifiability** (knowing what was tested, how, and ideally having the possibility to replicate it),
+2. **Discoverability** (how to find relevant testing information produced by others),
+3. **Censorship problem** (vendors refusing to disclose reported vulnerabilities),
+4. **Spam/trust problem** (inherently associated with permissionless systems), and
+5. **Data interpretation problem** (extracting actionable information from a diverse range of partial metadata data points).
+
+The idea is to use existing open analysis tools (some provided by us, but not limited to those) to produce signed metadata from testing, then upload and share it via **[`scrutiny.cloud`](https://scrutiny.cloud)**, a thin metadata overlay built atop the open **[nostr](https://github.com/nostr-protocol/nostr)** protocol. The uploaded metadata can later be discovered and interpreted by humans and/or LLMs. As all metadata blobs are signed by their producers, filtering input information to include only trustworthy entities is already a native feature inherited from the **[nostr](https://github.com/nostr-protocol/nostr)** protocol.</abstract>
+                <slug>openalt-2026-351-scrutiny-cloud-open-transparent-end-user-verifiable-and-llm-ready-security-testing-framework</slug>
+                <track>Bezpe&#269;nost a soukrom&#237;</track>
+                
+                <persons>
+                    <person id='298'>Petr Svenda</person><person id='301'>Ali Al-Sorehi</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://talks.openalt.cz/media/openalt-2026/submissions/3SZHPW/resources/CCAT_SCRUTINY_OpenAlt_20261108_final_BROg0Le.pdf">Presentation</attachment>
+                </attachments>
+
+                <url>https://talks.openalt.cz/openalt-2026/talk/3SZHPW/</url>
+                <feedback_url>https://talks.openalt.cz/openalt-2026/talk/3SZHPW/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        
+    </day>
+    
+</schedule>
