@@ -83,8 +83,9 @@ PageEmptyPL {
                 border.color: styler.themeSecondaryColor;
                 x: header_width + (index * slot_width);
                 y: 0;
-                height: slot_height;
-                width: slot_width;
+                // 1 pixel over the next cell and over the talks, so that two borders make one line
+                height: slot_height + 1;
+                width: slot_width + 1;
 
                 Text {
                     anchors.centerIn: parent;
@@ -103,8 +104,8 @@ PageEmptyPL {
                 border.color: styler.themeSecondaryColor;
                 x: 0;
                 y: header_width + (index * slot_height);
-                width: header_width;
-                height: slot_height;
+                width: header_width + 1;
+                height: slot_height + 1;
                 Text {
                     anchors.centerIn: parent;
                     text: F.format_time(model.event_start);
@@ -117,10 +118,10 @@ PageEmptyPL {
         Repeater {
             model: filteredEventModel
             delegate: ScheduleGridDelegate {
-                x: header_width + width * roomToIndex(model.room_short)
+                x: header_width + slot_width * roomToIndex(model.room_short)
                 y: slot_height * (1+((model.event_start - slot_first)/slot_length))
-                width: slot_width;
-                height: slot_height * ((model.event_end - model.event_start)/slot_length);
+                width: slot_width + 1;
+                height: slot_height * ((model.event_end - model.event_start)/slot_length) + 1;
 
 
                 startTime: model.event_start;
