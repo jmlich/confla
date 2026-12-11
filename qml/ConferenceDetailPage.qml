@@ -212,6 +212,23 @@ PagePL {
 
         }
 
+        ListItemPL {
+            id: searchDelegate
+            contentHeight: searchDelegateText.paintedHeight + styler.themePaddingLarge;
+            visible: (daysModel.count > 0)
+            Text {
+                id: searchDelegateText
+                x: styler.themePaddingLarge
+                //% "Search"
+                text: qsTrId("section-search")
+                anchors.verticalCenter: parent.verticalCenter
+                color: searchDelegate.highlighted ? styler.themeHighlightColor : styler.themePrimaryColor;
+                wrapMode: Text.Wrap;
+                font.pixelSize: styler.themeFontSizeMedium
+            }
+            onClicked: app.pages.push(searchPage)
+        }
+
         SectionHeader {
             //% "Upcoming talks"
             text: qsTrId("section-header-upcoming-talks")
