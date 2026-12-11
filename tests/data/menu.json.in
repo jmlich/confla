@@ -10,6 +10,21 @@
 			"end": "2026-02-01",
 			"timezone": "Europe/Brussels",
 			"metadata": {
+				"links": [
+					{
+						"url": "https://fosdem.org/2026/",
+						"title": "Website"
+					},
+					{
+						"url": "https://fosdem.org/2026/practical/transportation/",
+						"title": "Transportation"
+					},
+					{
+						"url": "https://fosdem.org/2026/assets/campusmap.png",
+						"title": "Campus map",
+						"type": "image/png"
+					}
+				],
 				"rooms": [
 					{
 						"name": "Janson",

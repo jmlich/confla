@@ -4,38 +4,43 @@
 <context>
     <name></name>
     <message id="section-header-about">
-        <location filename="../qml/ConferenceDetailPage.qml" line="19"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="20"/>
         <source>About</source>
         <translation>About</translation>
     </message>
     <message id="section-about-places">
-        <location filename="../qml/ConferenceDetailPage.qml" line="87"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="88"/>
         <source>Important Places</source>
         <oldsource>Places</oldsource>
         <translation>Important Places</translation>
     </message>
     <message id="section-header-schedule">
-        <location filename="../qml/ConferenceDetailPage.qml" line="105"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="106"/>
         <source>Schedule</source>
         <translation>Schedule</translation>
     </message>
     <message id="section-favorites">
-        <location filename="../qml/ConferenceDetailPage.qml" line="145"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="146"/>
         <source>Favorites</source>
         <translation>Favorites</translation>
     </message>
     <message id="section-search">
-        <location filename="../qml/ConferenceDetailPage.qml" line="169"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="170"/>
         <source>Search</source>
         <translation>Search</translation>
     </message>
+    <message id="section-header-links">
+        <location filename="../qml/ConferenceDetailPage.qml" line="181"/>
+        <source>Links</source>
+        <translation>Links</translation>
+    </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="180"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="214"/>
         <source>Upcoming talks</source>
         <translation>Upcoming talks</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="225"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="259"/>
         <source>News</source>
         <translation>News</translation>
     </message>
