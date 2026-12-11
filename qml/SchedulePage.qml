@@ -15,6 +15,15 @@ PageEmptyPL {
     property bool filter_favorites: false;
     property string dayName;
     property int currentTime: Math.floor(new Date().getTime()/1000)
+    // for tests: a fixed current time in seconds instead of the clock
+    property int fixedTime: 0
+    // the view the user chose for the days; favorites are always a list
+    property bool showList: false
+    property bool scrollToNowPending: false
+    // for tests
+    property alias gridView: gridView
+    property alias nowLine: nowLine
+    property alias listView: listView
 
     pageMenu: PageMenuPL {
         visible: !filter_favorites
@@ -26,7 +35,10 @@ PageEmptyPL {
                       //% "Show as list"
                       qsTrId("schedule-page-menu-list")
             visible: !filter_favorites
-            onClicked: listView.visible = !listView.visible
+            onClicked: {
+                showList = !listView.visible;
+                listView.visible = showList;
+            }
         }
         PageMenuItemPL {
             iconSource: styler.iconSearch
@@ -72,6 +84,7 @@ PageEmptyPL {
     }
 
     FlickablePL {
+        id: gridView
         visible: !listView.visible;
         anchors.fill: parent;
         clip: true;
@@ -169,6 +182,32 @@ PageEmptyPL {
                     app.pages.push(eventDetailPage);
                 }
 
+            }
+        }
+
+        Rectangle {
+            id: nowLine
+            visible: currentTime >= slot_first && currentTime <= slot_last
+            x: 0
+            y: slot_height * (1 + (currentTime - slot_first) / slot_length) - height / 2
+            width: gridView.contentWidth
+            height: 2
+            color: styler.themeHighlightColor
+
+            Rectangle {
+                anchors.verticalCenter: parent.verticalCenter
+                width: header_width
+                height: nowLabel.height + 2 * styler.themePaddingSmall
+                radius: styler.themePaddingSmall
+                color: styler.themeHighlightColor
+
+                Text {
+                    id: nowLabel
+                    anchors.centerIn: parent
+                    text: F.format_time(currentTime)
+                    font.pixelSize: styler.themeFontSizeExtraSmall
+                    color: F.textColorOn(parent.color)
+                }
             }
         }
     }
@@ -277,6 +316,8 @@ PageEmptyPL {
             }
 
         } else { // filter according to time
+
+            listView.visible = showList;
 
             slot_first = filter_end;
             slot_last = filter_start;
@@ -436,13 +477,52 @@ PageEmptyPL {
     }
 
 
+    function updateCurrentTime() {
+        currentTime = (fixedTime > 0) ? fixedTime : Math.floor(new Date().getTime()/1000);
+    }
+
+    onFixedTimeChanged: updateCurrentTime()
+
+    // as the button of a day in the conference page
+    function showDay(start) {
+        filter_favorites = false;
+        filter_start = start;
+        filter_end = start + 24 * 3600;
+        updateFilter();
+        scrollToNowPending = true;
+    }
+
+    // today: the current time near the top of the grid and the first talk not finished at the top of the list
+    function scrollToNow() {
+        updateCurrentTime();
+        gridView.contentX = 0;
+        gridView.contentY = 0;
+        listView.positionViewAtBeginning();
+        if (currentTime < filter_start || currentTime >= filter_end) {
+            return;
+        }
+        var y = slot_height * ((currentTime - slot_first) / slot_length);
+        gridView.contentY = Math.max(0, Math.min(y, gridView.contentHeight - gridView.height));
+        for (var i = 0; i < filteredEventModel.count; i++) {
+            if (filteredEventModel.get(i).event_end > currentTime) {
+                listView.positionViewAtIndex(i, ListView.Beginning);
+                return;
+            }
+        }
+    }
+
+    onPageStatusActive: {
+        if (scrollToNowPending) {
+            scrollToNowPending = false;
+            scrollToNow();
+        }
+    }
+
     Timer {
         repeat: true;
         running: true;
-        interval: 120000;
-        onTriggered: {
-            currentTime = Math.floor(new Date().getTime()/1000);
-        }
+        interval: 30000;
+        onTriggered: updateCurrentTime()
     }
 
 

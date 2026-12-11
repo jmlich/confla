@@ -177,10 +177,7 @@ PagePL {
 
                 }
                 onClicked: {
-                    schedulePage.filter_favorites = false;
-                    schedulePage.filter_start = parseInt(timestamp, 10)
-                    schedulePage.filter_end = parseInt(timestamp, 10) + 24 * 3600
-                    schedulePage.updateFilter();
+                    schedulePage.showDay(parseInt(timestamp, 10));
 
                     app.pages.push(schedulePage)
                 }

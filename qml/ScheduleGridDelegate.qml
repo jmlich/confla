@@ -17,14 +17,26 @@ Rectangle {
     property string title;
     property int currentTimestamp;
     property bool inFavorites: false;
+    readonly property bool running: currentTimestamp >= startTime && currentTimestamp < endTime
     // short talks (FOSDEM lightning talks have 5 minutes) get one line without vertical padding and a smaller font
     readonly property bool shortBox: height < 2 * styler.themeFontSizeMedium + 2 * styler.themePaddingMedium
 
     clip: true;
-    border.color: styler.themeSecondaryColor;
+    border.color: running ? textColor : styler.themeSecondaryColor;
+    border.width: running ? 2 : 1
     color: highlighted ? Qt.darker(roomColor) : roomColor
 //    border.color: inFavorites ? Qt.lighter(styler.themeHighlightColor) : Theme.background_color_pressed;
 
+    // the part of a running talk that is over
+    Rectangle {
+        visible: running
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.top: parent.top
+        height: running ? parent.height * (currentTimestamp - startTime) / (endTime - startTime) : 0
+        color: scheduleGridDelegate.textColor
+        opacity: 0.15
+    }
 
     Text {
         anchors.left: parent.left;
