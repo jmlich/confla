@@ -76,7 +76,7 @@ Item {
     }
 
     function check_updates() {
-        var url = "https://ggt.gaa.st/menu.json"
+        var url = MENU_URL
         var http = new XMLHttpRequest()
         http.open("GET", url, true)
         console.log("Downloading " + url + " ...")

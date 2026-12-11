@@ -16,6 +16,7 @@
 #include "filereader.h"
 #include "networkaccessmanagerfactory.h"
 #include "downloader.h"
+#include "screenshotsteps.h"
 
 int main(int argc, char *argv[])
 {
@@ -71,15 +72,42 @@ int main(int argc, char *argv[])
     engine->setNetworkAccessManagerFactory(&namFactory);
 #endif
 
+    // the tests use a menu with local schedules
+    QString menuUrl = QString::fromLocal8Bit(qgetenv("CONFLA_MENU_URL"));
+    if (menuUrl.isEmpty()) {
+        menuUrl = "https://ggt.gaa.st/menu.json";
+    }
+    engine->rootContext()->setContextProperty("MENU_URL", menuUrl);
+
     engine->rootContext()->setContextProperty("IMAGE_CACHE_FOLDER", "file://" + QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation));
 
     engine->rootContext()->setContextProperty("dpix", app.primaryScreen()->logicalDotsPerInchX());
     engine->rootContext()->setContextProperty("dpiy", app.primaryScreen()->logicalDotsPerInchY());
+    QQuickWindow *window = nullptr;
+    QObject *rootObject = nullptr;
 #ifdef MER_EDITION_SAILFISH
     engine->setSource(QUrl("qrc:/qml/main.qml"));
     engine->show();
+    window = engine;
+    rootObject = engine->rootObject();
 #else
     engine->load(QUrl("qrc:/qml/main.qml"));
+    if (!engine->rootObjects().isEmpty()) {
+        rootObject = engine->rootObjects().at(0);
+        window = qobject_cast<QQuickWindow*>(rootObject);
+    }
 #endif
+
+    // For tests: run the screenshot steps from tests/screenshots.steps, then quit.
+    const QString stepsFile = QString::fromLocal8Bit(qgetenv("CONFLA_SCREENSHOT_STEPS"));
+    if (!stepsFile.isEmpty() && window && rootObject) {
+        const QString outputDir = QString::fromLocal8Bit(qgetenv("CONFLA_SCREENSHOT_DIR"));
+        ScreenshotSteps *steps = new ScreenshotSteps(window, rootObject, outputDir);
+        if (!steps->load(stepsFile)) {
+            return 1;
+        }
+        steps->start();
+    }
+
     return app.exec();
 }

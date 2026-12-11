@@ -77,6 +77,7 @@ set(SOURCES
     ./src/downloader.cpp
     ./src/filereader.cpp
     ./src/networkaccessmanagerfactory.cpp
+    ./src/screenshotsteps.cpp
 )
 
 set(HEADERS
@@ -84,6 +85,7 @@ set(HEADERS
     ./src/downloader.h
     ./src/filereader.h
     ./src/networkaccessmanagerfactory.h
+    ./src/screenshotsteps.h
 )
 
 add_executable(harbour-confla
