@@ -189,3 +189,31 @@ wait 500
 shot 20-fosdem-schedule-list-now
 js (function() { var y = schedulePage.listView.contentY; if (!(y > 0)) throw new Error("the list did not scroll: " + y) })()
 js schedulePage.listView.visible = false
+
+# zoom of the grid: sizes and the position scale together, the zoom is saved
+wait 500
+js (function() { var p = schedulePage; var w = p.slot_width, y = p.gridView.contentY; p.setZoom(2, 0, 0); if (Math.abs(p.slot_width - 2 * w) > 1 || Math.abs(p.gridView.contentY - 2 * y) > 2) throw new Error("zoom 2: " + w + " " + p.slot_width + " " + y + " " + p.gridView.contentY) })()
+js (function() { var p = schedulePage; p.saveZoom(); var z = dataSource.configGet("schedule_zoom", ""); if (z !== "2") throw new Error("the zoom was not saved: " + z) })()
+wait 500
+shot 21-fosdem-schedule-zoom-in
+js (function() { var p = schedulePage; p.setZoom(10, 0, 0); if (p.zoom !== 3) throw new Error("zoom over the limit: " + p.zoom) })()
+js schedulePage.setZoom(0.5, 0, 0)
+wait 500
+shot 22-fosdem-schedule-zoom-out
+js schedulePage.setZoom(1, 0, 0)
+js schedulePage.saveZoom()
+
+# touch on the talks: two fingers zoom, one finger opens a talk; QtTest sends the touch points
+js schedulePage.gridView.contentX = 0
+js schedulePage.gridView.contentY = 0
+wait 300
+js (function() { var g = schedulePage.gridView; var s = Qt.createQmlObject('import QtTest 1.0; TestEvent {}', schedulePage).touchEvent(g); s.press(0, g, 150, 150).press(1, g, 250, 250).commit(); for (var i = 1; i <= 40; i++) { s.move(0, g, 150 - i, 150 - i).move(1, g, 250 + i, 250 + i).commit(); } s.release(0, g, 110, 110).release(1, g, 290, 290).commit(); if (Math.abs(schedulePage.zoom - 1.8) > 0.01) throw new Error("pinch zoom: " + schedulePage.zoom) })()
+js schedulePage.setZoom(1, 0, 0)
+js schedulePage.saveZoom()
+js schedulePage.gridView.contentX = 0
+js schedulePage.gridView.contentY = 0
+wait 300
+js (function() { var g = schedulePage.gridView; var s = Qt.createQmlObject('import QtTest 1.0; TestEvent {}', schedulePage).touchEvent(g); s.press(0, g, 200, 200).commit(); s.release(0, g, 200, 200).commit() })()
+wait 1000
+js (function() { if (app.pages.currentItem !== eventDetailPage) throw new Error("a tap did not open the talk") })()
+js app.pages.pop()

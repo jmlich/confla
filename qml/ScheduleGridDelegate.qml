@@ -17,9 +17,11 @@ Rectangle {
     property string title;
     property int currentTimestamp;
     property bool inFavorites: false;
+    property real fontScale: 1
+    readonly property int fontSize: Math.round(styler.themeFontSizeMedium * fontScale)
     readonly property bool running: currentTimestamp >= startTime && currentTimestamp < endTime
     // short talks (FOSDEM lightning talks have 5 minutes) get one line without vertical padding and a smaller font
-    readonly property bool shortBox: height < 2 * styler.themeFontSizeMedium + 2 * styler.themePaddingMedium
+    readonly property bool shortBox: height < 2 * fontSize + 2 * styler.themePaddingMedium
 
     clip: true;
     border.color: running ? textColor : styler.themeSecondaryColor;
@@ -47,8 +49,7 @@ Rectangle {
         anchors.rightMargin: styler.themePaddingMedium
         anchors.topMargin: shortBox ? 0 : styler.themePaddingMedium
         anchors.bottomMargin: shortBox ? 0 : styler.themePaddingMedium
-        font.pixelSize: shortBox ? Math.max(6, Math.min(styler.themeFontSizeMedium, Math.floor(parent.height * 0.75)))
-                                 : styler.themeFontSizeMedium;
+        font.pixelSize: shortBox ? Math.max(6, Math.min(fontSize, Math.floor(parent.height * 0.75))) : fontSize;
 
         text: (speakers_str !== "") ? (speakers_str + ": " + title) : title
         color: scheduleGridDelegate.textColor
