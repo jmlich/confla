@@ -8,6 +8,7 @@ PagePL {
     property string url_id: ""
     property string feedback_url: ""
     readonly property int linksCount: linksModel.count
+    property string icon: ""
 
     pageMenu: PageMenuPL {
         PageMenuItemPL {
@@ -24,6 +25,15 @@ PagePL {
 
         width: page.width
         spacing: styler.themePaddingSmall
+
+        Image {
+            anchors.horizontalCenter: parent.horizontalCenter
+            source: page.icon
+            fillMode: Image.PreserveAspectFit
+            height: (status === Image.Ready) ? 2 * styler.themeIconSizeLarge : 0
+            width: height
+            visible: (status === Image.Ready)
+        }
 
         SectionHeader {
             //% "About"
@@ -298,6 +308,7 @@ PagePL {
 
 
     function reload(d) {
+        icon = (d.icon !== undefined) ? d.icon : ""
         aboutModel.clear()
         if (d.about !== undefined) {
             var aboutArray = d.about;
