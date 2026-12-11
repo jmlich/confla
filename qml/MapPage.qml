@@ -83,7 +83,7 @@ PageEmptyPL {
                 IconButtonPL {
                     iconName: styler.iconMyPosition
                     iconHeight: styler.themeIconSizeSmall
-                    onClicked: Qt.openUrlExternally("geo:" + model.lat + "," + model.lon)
+                    onClicked: Qt.openUrlExternally((model.location !== "") ? model.location : "geo:" + model.lat + "," + model.lon)
                 }
             }
 
@@ -137,6 +137,7 @@ PageEmptyPL {
             for (var i = 0; i < places.length; i++) {
                 var item = places[i];
                 item.pattern = "";
+                item.location = "";
                 map.places.append(item);
             }
         }
@@ -160,12 +161,17 @@ PageEmptyPL {
                     }
                 }
                 if (place === undefined) {
-                    roomPlaces.push({ "name": name, "pattern": room.name, "lat": room.latlon[0], "lon": room.latlon[1] });
+                    roomPlaces.push({ "name": name, "pattern": room.name, "location": "", "lat": room.latlon[0], "lon": room.latlon[1] });
+                    place = roomPlaces[roomPlaces.length - 1];
                 } else {
                     place.pattern = place.pattern + "|" + room.name;
                     if (place.name.split(", ").indexOf(name) === -1) {
                         place.name = place.name + ", " + name;
                     }
+                }
+                // FOSDEM: Navigate opens the first room of the place in the c3nav indoor navigation
+                if (place.location === "" && room.c3nav_slug !== undefined && d.c3nav_base) {
+                    place.location = d.c3nav_base + "/l/" + room.c3nav_slug;
                 }
             }
             for (var i = 0; i < roomPlaces.length; i++) {
@@ -174,6 +180,7 @@ PageEmptyPL {
                     "description": roomsMatching(roomPlaces[i].pattern, d.sessions),
                     "icon": "",
                     "pattern": roomPlaces[i].pattern,
+                    "location": roomPlaces[i].location,
                     "lat": roomPlaces[i].lat,
                     "lon": roomPlaces[i].lon,
                 });
