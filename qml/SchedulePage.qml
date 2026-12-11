@@ -28,6 +28,12 @@ PageEmptyPL {
             visible: !filter_favorites
             onClicked: listView.visible = !listView.visible
         }
+        PageMenuItemPL {
+            iconSource: styler.iconSearch
+            //% "Search"
+            text: qsTrId("schedule-page-menu-search")
+            onClicked: app.pages.push(searchPage)
+        }
     }
 
     onFilter_startChanged: {
@@ -222,6 +228,9 @@ PageEmptyPL {
         //        VerticalScrollDecorator {}
     }
 
+    // all talks of the conference, for the search page
+    property alias events: eventModel
+
     ListModel {
         id: eventModel
     }
@@ -355,6 +364,8 @@ PageEmptyPL {
 
                 item.event_start = parseInt(item.event_start, 10);
                 item.event_end = parseInt(item.event_end, 10);
+                item.search_text = F.searchText([item.title, item.speakers_str, item.room_short, item.room,
+                                                 item.tags_str].join("\n"));
 
                 eventModel.append(sessions[i])
             }

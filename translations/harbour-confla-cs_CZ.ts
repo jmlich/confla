@@ -41,13 +41,18 @@
         <source>Favorites</source>
         <translation>Oblíbené</translation>
     </message>
+    <message id="section-search">
+        <location filename="../qml/ConferenceDetailPage.qml" line="169"/>
+        <source>Search</source>
+        <translation>Hledat</translation>
+    </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="163"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="180"/>
         <source>Upcoming talks</source>
         <translation>Nadcházející přednášky</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="208"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="225"/>
         <source>News</source>
         <translation>Novinky</translation>
     </message>
@@ -165,23 +170,28 @@
         <source>Show as list</source>
         <translation>Zobrazit jako seznam</translation>
     </message>
+    <message id="schedule-page-menu-search">
+        <location filename="../qml/SchedulePage.qml" line="34"/>
+        <source>Search</source>
+        <translation>Hledat</translation>
+    </message>
     <message id="event-detail-title">
         <location filename="../qml/EventDetailPage.qml" line="8"/>
         <source>Talk</source>
         <translation>Přednáška</translation>
     </message>
     <message id="remove-from-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="204"/>
+        <location filename="../qml/EventDetailPage.qml" line="209"/>
         <source>Remove from favorites</source>
         <translation>Odstranit z oblíbených</translation>
     </message>
     <message id="add-to-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="207"/>
+        <location filename="../qml/EventDetailPage.qml" line="212"/>
         <source>Add to favorites</source>
         <translation>Přidat do oblíbených</translation>
     </message>
     <message id="open-feedback-form">
-        <location filename="../qml/EventDetailPage.qml" line="224"/>
+        <location filename="../qml/EventDetailPage.qml" line="229"/>
         <source>Leave your feedback here</source>
         <translation>Dejte nám zpětnou vazbu</translation>
     </message>
@@ -190,6 +200,21 @@
         <source>List of conferences is empty</source>
         <oldsource>List of conferences is not present in cache</oldsource>
         <translation>Seznam konferencí je prázdný</translation>
+    </message>
+    <message id="search-page-header">
+        <location filename="../qml/SearchPage.qml" line="8"/>
+        <source>Search</source>
+        <translation>Hledat</translation>
+    </message>
+    <message id="search-page-placeholder">
+        <location filename="../qml/SearchPage.qml" line="23"/>
+        <source>Title, speaker, room or track</source>
+        <translation>Název, řečník, místnost nebo sekce</translation>
+    </message>
+    <message id="search-page-no-results">
+        <location filename="../qml/SearchPage.qml" line="46"/>
+        <source>No talks found</source>
+        <translation>Žádné přednášky nenalezeny</translation>
     </message>
 </context>
 </TS>

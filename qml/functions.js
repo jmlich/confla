@@ -437,3 +437,38 @@ function richText(text) {
     closeList();
     return html;
 }
+
+// Letters with accents and the letter search uses for them
+var accentLetters = {
+    "a": "áàâäãåāăą", "c": "çćĉċč", "d": "ďđ", "e": "éèêëēĕėęě", "g": "ĝğġģ", "h": "ĥħ",
+    "i": "íìîïĩīĭįı", "j": "ĵ", "k": "ķ", "l": "ĺļľŀł", "n": "ñńņňŉ", "o": "óòôöõøōŏő",
+    "r": "ŕŗř", "s": "śŝşšș", "t": "ţťŧț", "u": "úùûüũūŭůűų", "y": "ýÿŷ", "z": "źżž"
+};
+var searchLetters = {};
+for (var base in accentLetters) {
+    for (var k = 0; k < accentLetters[base].length; k++) {
+        searchLetters[accentLetters[base].charAt(k)] = base;
+    }
+}
+
+// Lowercase text without accents, so that "otvoreny" finds "Otvorený"
+function searchText(text) {
+    var lower = String(text).toLowerCase();
+    var result = "";
+    for (var i = 0; i < lower.length; i++) {
+        var c = lower.charAt(i);
+        result += (searchLetters[c] !== undefined) ? searchLetters[c] : c;
+    }
+    return result;
+}
+
+// True when the text from searchText() contains every word of the query
+function matchesSearch(text, query) {
+    var words = searchText(query).split(/\s+/);
+    for (var i = 0; i < words.length; i++) {
+        if (words[i] !== "" && text.indexOf(words[i]) === -1) {
+            return false;
+        }
+    }
+    return true;
+}

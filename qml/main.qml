@@ -47,6 +47,10 @@ ApplicationWindowPL {
 
         }
 
+        SearchPage {
+            id: searchPage
+        }
+
         EventDetailPage {
             id: eventDetailPage
             onAddToFavorites: {

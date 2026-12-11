@@ -84,3 +84,15 @@ js app.pages.push(schedulePage)
 js dataSource.init_conference(conferenceListPage.conferenceAt(0))
 wait 1500
 js (function() { if (schedulePage.rooms_count !== 4) throw new Error("the open schedule was not updated: " + schedulePage.rooms_count) })()
+
+# search in all days: title without accents, speaker, room
+js app.pages.showRoot()
+wait 1000
+js app.pages.push(searchPage)
+js searchPage.query = "kalouskova"
+wait 1500
+shot 10-fosdem-search
+js (function() { var n = searchPage.resultCount; if (n !== 1) throw new Error("search for a speaker found " + n) })()
+js searchPage.query = "AW1.120"
+js searchPage.updateResults()
+js (function() { var n = searchPage.resultCount; if (n !== 4) throw new Error("search for a room found " + n) })()
