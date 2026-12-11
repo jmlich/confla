@@ -8,6 +8,7 @@ PagePL {
     property string url_id: ""
     property string feedback_url: ""
     readonly property int linksCount: linksModel.count
+    readonly property int upcomingCount: currentEvents.count
     property string icon: ""
 
     pageMenu: PageMenuPL {
@@ -370,7 +371,7 @@ PagePL {
         currentEvents.clear();
         if (d.sessions !== undefined) {
 
-            var now = Math.floor(new Date().getTime()/1000);
+            var now = (schedulePage.fixedTime > 0) ? schedulePage.fixedTime : Math.floor(new Date().getTime()/1000);
             var sessions = d.sessions
             var j = 0;
             for (var i = 0; i < sessions.length; i++) {
