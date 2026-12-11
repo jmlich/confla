@@ -89,7 +89,7 @@ js searchPage.query = "AW1.120"
 js searchPage.updateResults()
 js (function() { var n = searchPage.resultCount; if (n !== 4) throw new Error("search for a room found " + n) })()
 
-# a tap on a place only selects it, as PinchMap does on a tap; its row shows Details and Navigate
+# a tap on a place only selects it, as PinchMap does on a tap
 js app.pages.showRoot()
 wait 1000
 js app.pages.push(mapPage)
@@ -123,6 +123,8 @@ wait 500
 js app.pages.push(mapPage)
 wait 3000
 shot 06-openalt-map
+# the menu of a place: Talks here and Navigate
+js (function() { function find(item) { if (item.menu && item.menu.items !== undefined) return item; for (var i = 0; i < item.children.length; i++) { var found = find(item.children[i]); if (found) return found; } return null; } var d = find(mapPage); if (!d) throw new Error("no place with a menu"); var t = []; for (var i = 0; i < d.menu.items.length; i++) t.push(d.menu.items[i].text); if (t.join() !== "Talks here,Navigate") throw new Error("menu of a place: " + t.join()); })()
 js app.pages.pop()
 wait 500
 js photoDetailPage.title = "Floor plan"

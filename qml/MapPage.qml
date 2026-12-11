@@ -17,6 +17,11 @@ PageEmptyPL {
         searchPage.searchPlace(place.name, place.pattern);
     }
 
+    function navigateTo(index) {
+        var place = map.places.get(index);
+        Qt.openUrlExternally((place.location !== "") ? place.location : "geo:" + place.lat + "," + place.lon)
+    }
+
     PinchMap {
         id: map
         anchors.top: parent.top;
@@ -51,6 +56,21 @@ PageEmptyPL {
         model: map.places;
         delegate: ListItemPL {
             id: delegate;
+            menu: ContextMenuPL {
+                ContextMenuItemPL {
+                    //% "Talks here"
+                    text: qsTrId("map-place-talks")
+                    iconName: styler.iconSearch
+                    visible: (model.pattern !== "")
+                    onClicked: showTalksAt(index)
+                }
+                ContextMenuItemPL {
+                    //% "Navigate"
+                    text: qsTrId("map-place-navigate")
+                    iconName: styler.iconMyPosition
+                    onClicked: navigateTo(index)
+                }
+            }
             contentHeight: Math.max(placesDelegate.height, placesDelegateColumn.height) + 2 * styler.themePaddingSmall
             Image {
                 id: placesDelegate
@@ -70,27 +90,11 @@ PageEmptyPL {
                 fillMode: Image.PreserveAspectFit
             }
 
-            Row {
-                id: placeButtons
-                anchors.right: parent.right
-                anchors.verticalCenter: parent.verticalCenter
-                IconButtonPL {
-                    iconName: styler.iconSearch
-                    iconHeight: styler.themeIconSizeSmall
-                    visible: (model.pattern !== "")
-                    onClicked: showTalksAt(index)
-                }
-                IconButtonPL {
-                    iconName: styler.iconMyPosition
-                    iconHeight: styler.themeIconSizeSmall
-                    onClicked: Qt.openUrlExternally((model.location !== "") ? model.location : "geo:" + model.lat + "," + model.lon)
-                }
-            }
-
             Column {
                 id: placesDelegateColumn
                 anchors.left: placesDelegate.right
-                anchors.right: placeButtons.left;
+                anchors.right: parent.right;
+                anchors.rightMargin: styler.themePaddingSmall;
                 anchors.verticalCenter: parent.verticalCenter;
                 anchors.leftMargin: styler.themePaddingSmall;
 
