@@ -83,6 +83,7 @@ PageListPL {
             "title": item.title,
             "version": item.version,
             "rooms": JSON.parse(item.rooms),
+            "links": JSON.parse(item.links),
         }
     }
 
@@ -94,6 +95,14 @@ PageListPL {
                 return;
             }
         }
+    }
+
+    // website, venue maps and other pages of the conference
+    function conferenceLinks(conf) {
+        if (conf.metadata !== undefined && conf.metadata.links !== undefined) {
+            return conf.metadata.links
+        }
+        return []
     }
 
     // Giggity keeps room locations in metadata.rooms, some menu entries have them at the top level
@@ -133,6 +142,7 @@ PageListPL {
                     "version": conf.version,
                     // ListModel would turn an array into a nested model, keep it as JSON
                     "rooms": JSON.stringify(conferenceRooms(conf)),
+                    "links": JSON.stringify(conferenceLinks(conf)),
                 }
 
                 conferencesListModel.append(selectObj)
@@ -146,6 +156,7 @@ PageListPL {
                     "title": conf.title,
                     "version": conf.version,
                     "rooms": conferenceRooms(conf),
+                    "links": conferenceLinks(conf),
                 }
 
                 console.log("select conference: " + JSON.stringify(selectObj, null, 2))

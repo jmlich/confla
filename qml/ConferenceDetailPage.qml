@@ -7,6 +7,7 @@ PagePL {
     property alias name: page.title;
     property string url_id: ""
     property string feedback_url: ""
+    readonly property int linksCount: linksModel.count
 
     Column {
         id: column
@@ -176,6 +177,39 @@ PagePL {
         }
 
         SectionHeader {
+            //% "Links"
+            text: qsTrId("section-header-links")
+            visible: (linksModel.count > 0)
+        }
+
+        Repeater {
+            model: linksModel
+            delegate: ListItemPL {
+                id: linkDelegate
+                contentHeight: linkDelegateText.paintedHeight + styler.themePaddingLarge;
+                Text {
+                    id: linkDelegateText
+                    x: styler.themePaddingLarge
+                    width: parent.width - 2 * styler.themePaddingLarge
+                    text: model.title
+                    anchors.verticalCenter: parent.verticalCenter
+                    color: linkDelegate.highlighted ? styler.themeHighlightColor : styler.themePrimaryColor;
+                    wrapMode: Text.Wrap;
+                    font.pixelSize: styler.themeFontSizeMedium
+                }
+                onClicked: {
+                    // venue maps open in the photo viewer, the rest in the browser
+                    if (model.type.indexOf("image/") === 0) {
+                        photoDetailPage.addr = model.url;
+                        app.pages.push(photoDetailPage)
+                    } else {
+                        Qt.openUrlExternally(model.url)
+                    }
+                }
+            }
+        }
+
+        SectionHeader {
             //% "Upcoming talks"
             text: qsTrId("section-header-upcoming-talks")
             visible: (currentEvents.count > 0)
@@ -264,6 +298,10 @@ PagePL {
         id: venueMapModel;
     }
 
+    ListModel {
+        id: linksModel
+    }
+
 
 
     function reload(d) {
@@ -283,6 +321,18 @@ PagePL {
                 var date = new Date(ts* 1000);
                 var dayName = F.dayOfWeek(date.getDay())
                 daysModel.append({'timestamp': parseInt(ts, 10), 'name': dayName})
+            }
+        }
+
+        linksModel.clear();
+        if (d.links !== undefined) {
+            for (var i = 0; i < d.links.length; i++) {
+                var link = d.links[i];
+                linksModel.append({
+                    "url": link.url,
+                    "title": (link.title !== undefined) ? link.title : link.url,
+                    "type": (link.type !== undefined) ? link.type : ""
+                })
             }
         }
 

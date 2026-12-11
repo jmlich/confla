@@ -12,6 +12,7 @@ shot 01-conference-list
 js conferenceListPage.openConference(conferenceListPage.conferenceAt(0).url)
 wait 2000
 shot 02-fosdem-conference
+js (function() { var n = conferenceDetailPage.linksCount; if (n !== 3) throw new Error("menu links: " + n) })()
 
 # as the button of the first day
 js schedulePage.filter_favorites = false
