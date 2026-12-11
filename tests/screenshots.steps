@@ -170,3 +170,22 @@ js app.pages.push(eventDetailPage)
 wait 1500
 shot 18-fosdem-talk-links
 js (function() { function find(item, text) { if (item.text === text && item.visible) return item; for (var i = 0; i < item.children.length; i++) { var found = find(item.children[i], text); if (found) return found; } return null; } var texts = ["Leave your feedback here", "Links", "Talk web page", "Talk slides", "Video recording (AV1/WebM)", "Chat room(web)"]; for (var i = 0; i < texts.length; i++) { if (!find(eventDetailPage, texts[i])) throw new Error("not visible on the talk page: " + texts[i]); } })()
+
+# time indication: the first FOSDEM day at 10:45, the grid scrolls to the now line; the talks fit in a higher window
+size 400 400
+js app.pages.showRoot()
+wait 1000
+js conferenceListPage.openConference(conferenceListPage.conferenceAt(0).url)
+wait 2000
+js schedulePage.fixedTime = 1769852700
+js schedulePage.showDay(dataSource.data.days[0])
+js app.pages.push(schedulePage)
+wait 1500
+shot 19-fosdem-schedule-now
+js (function() { var y = schedulePage.gridView.contentY; if (!(y > 0)) throw new Error("the grid did not scroll: " + y) })()
+js (function() { var l = schedulePage.nowLine; var g = schedulePage.gridView; if (!l.visible || l.y < g.contentY || l.y > g.contentY + g.height) throw new Error("the now line is not visible: " + l.y + " " + g.contentY) })()
+js schedulePage.listView.visible = true
+wait 500
+shot 20-fosdem-schedule-list-now
+js (function() { var y = schedulePage.listView.contentY; if (!(y > 0)) throw new Error("the list did not scroll: " + y) })()
+js schedulePage.listView.visible = false

@@ -17,10 +17,22 @@ ListItemPL {
     property string title;
     property int currentTimestamp;
     property bool inFavorites;
+    readonly property bool running: currentTimestamp >= startTime && currentTimestamp < endTime
 
     Rectangle {
         anchors.fill: parent
         color: scheduleDelegate.background
+    }
+
+    // the part of a running talk that is over
+    Rectangle {
+        visible: running
+        anchors.left: parent.left
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        width: running ? parent.width * (currentTimestamp - startTime) / (endTime - startTime) : 0
+        color: scheduleDelegate.textColor
+        opacity: 0.15
     }
 
     Text {
