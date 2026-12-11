@@ -52,13 +52,18 @@
         <source>Links</source>
         <translation>Odkazy</translation>
     </message>
+    <message id="section-search">
+        <location filename="../qml/ConferenceDetailPage.qml" line="223"/>
+        <source>Search</source>
+        <translation>Hledat</translation>
+    </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="217"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="234"/>
         <source>Upcoming talks</source>
         <translation>Nadcházející přednášky</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="266"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="283"/>
         <source>News</source>
         <translation>Novinky</translation>
     </message>

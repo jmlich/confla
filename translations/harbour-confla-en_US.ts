@@ -35,13 +35,18 @@
         <source>Links</source>
         <translation>Links</translation>
     </message>
+    <message id="section-search">
+        <location filename="../qml/ConferenceDetailPage.qml" line="223"/>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="217"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="234"/>
         <source>Upcoming talks</source>
         <translation>Upcoming talks</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="266"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="283"/>
         <source>News</source>
         <translation>News</translation>
     </message>
