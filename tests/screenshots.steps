@@ -11,7 +11,6 @@ shot 01-conference-list
 # FOSDEM: pentabarf XML
 js conferenceListPage.openConference(conferenceListPage.conferenceAt(0).url)
 wait 2000
-shot 02-fosdem-conference
 js (function() { var n = conferenceDetailPage.linksCount; if (n !== 3) throw new Error("menu links: " + n) })()
 
 # as the button of the first day
@@ -21,7 +20,6 @@ js schedulePage.filter_end = dataSource.data.days[0] + 24 * 3600
 js schedulePage.updateFilter()
 js app.pages.push(schedulePage)
 wait 1500
-shot 03-fosdem-schedule-grid
 js app.pages.pop()
 wait 500
 
@@ -30,14 +28,12 @@ wait 500
 js (function(title) { var d = dataSource.data; for (var i = 0; i < d.sessions.length; i++) { var s = d.sessions[i]; if (s.title !== title) continue; eventDetailPage.talkName = s.title; eventDetailPage.description = s.description; eventDetailPage.startTime = Qt.formatTime(new Date(s.event_start * 1000), "hh:mm"); eventDetailPage.endTime = Qt.formatTime(new Date(s.event_end * 1000), "hh:mm"); eventDetailPage.room = s.room; eventDetailPage.roomColor = s.room_color; eventDetailPage.tags = s.tags_str; eventDetailPage.session_id = s.session_id; eventDetailPage.um.clear(); var speakers = JSON.parse(s.speakers); for (var j = 0; j < speakers.length; j++) eventDetailPage.um.append(dataSource.getSpeakerDetail(speakers[j])); } })("Welcome to FOSDEM 2026")
 js app.pages.push(eventDetailPage)
 wait 1500
-shot 04-fosdem-talk-html
 js app.pages.pop()
 wait 500
 
 # AW building and H.* have the same location in the menu
 js app.pages.push(mapPage)
 wait 3000
-shot 05-fosdem-map
 js app.pages.showRoot()
 wait 1000
 
@@ -50,7 +46,6 @@ js schedulePage.filter_end = dataSource.data.days[0] + 24 * 3600
 js schedulePage.updateFilter()
 js app.pages.push(schedulePage)
 wait 1500
-shot 06-40c3-schedule-grid
 js app.pages.showRoot()
 wait 1000
 
@@ -60,21 +55,18 @@ wait 2000
 js (function(title) { var d = dataSource.data; for (var i = 0; i < d.sessions.length; i++) { var s = d.sessions[i]; if (s.title !== title) continue; eventDetailPage.talkName = s.title; eventDetailPage.description = s.description; eventDetailPage.startTime = Qt.formatTime(new Date(s.event_start * 1000), "hh:mm"); eventDetailPage.endTime = Qt.formatTime(new Date(s.event_end * 1000), "hh:mm"); eventDetailPage.room = s.room; eventDetailPage.roomColor = s.room_color; eventDetailPage.tags = s.tags_str; eventDetailPage.session_id = s.session_id; eventDetailPage.um.clear(); var speakers = JSON.parse(s.speakers); for (var j = 0; j < speakers.length; j++) eventDetailPage.um.append(dataSource.getSpeakerDetail(speakers[j])); } })("Otvorený svet smart hodiniek")
 js app.pages.push(eventDetailPage)
 wait 1500
-shot 07-opencamp-talk-markdown
 js app.pages.showRoot()
 wait 1000
 
 # PyCon FR: iCalendar
 js conferenceListPage.openConference(conferenceListPage.conferenceAt(3).url)
 wait 2000
-shot 08-pyconfr-conference
 js schedulePage.filter_favorites = false
 js schedulePage.filter_start = dataSource.data.days[0]
 js schedulePage.filter_end = dataSource.data.days[0] + 24 * 3600
 js schedulePage.updateFilter()
 js app.pages.push(schedulePage)
 wait 1500
-shot 09-pyconfr-schedule-grid
 
 # an open schedule shows a new schedule without going back
 js app.pages.showRoot()
@@ -92,7 +84,6 @@ wait 1000
 js app.pages.push(searchPage)
 js searchPage.query = "kalouskova"
 wait 1500
-shot 10-fosdem-search
 js (function() { var n = searchPage.resultCount; if (n !== 1) throw new Error("search for a speaker found " + n) })()
 js searchPage.query = "AW1.120"
 js searchPage.updateResults()
@@ -107,11 +98,9 @@ js (function() { var m = mapPage.mapWidget; var i = m.places.count - 1; var p = 
 wait 1000
 js (function() { if (app.pages.currentItem !== mapPage) throw new Error("a tap on a place opened another page") })()
 js (function() { var m = mapPage.mapWidget; if (m.selectedIndex !== m.places.count - 1) throw new Error("the place was not selected: " + m.selectedIndex) })()
-shot 11-fosdem-map-selected
 # the context menu of a place lists the talks in its rooms
 js (function() { var m = mapPage.mapWidget; for (var i = 0; i < m.places.count; i++) if (m.places.get(i).name === "AW building, H") mapPage.showTalksAt(i); })()
 wait 1500
-shot 11-fosdem-map-place-talks
 js (function() { if (app.pages.currentItem !== searchPage || searchPage.resultCount !== 8) throw new Error("talks in AW building, H: " + searchPage.resultCount) })()
 
 # OpenAlt: links, floor plan and rooms with floors from the menu
@@ -119,27 +108,27 @@ js app.pages.showRoot()
 wait 1000
 js conferenceListPage.openConference(conferenceListPage.conferenceAt(4).url)
 wait 2000
-shot 12-openalt-conference
 js (function() { var n = conferenceDetailPage.linksCount; if (n !== 4) throw new Error("OpenAlt links: " + n) })()
-js schedulePage.filter_favorites = false
-js schedulePage.filter_start = dataSource.data.days[0]
-js schedulePage.filter_end = dataSource.data.days[0] + 24 * 3600
-js schedulePage.updateFilter()
+# the first morning at 10:20: the grid shows the current time
+js schedulePage.fixedTime = 1794043200
+js schedulePage.showDay(dataSource.data.days[0])
 js app.pages.push(schedulePage)
 wait 1500
-shot 13-openalt-schedule-grid
+shot 03-openalt-schedule-grid
+js (function() { if (!schedulePage.nowLine.visible) throw new Error("the now line is not visible") })()
+js schedulePage.fixedTime = 0
 js app.pages.pop()
 wait 500
 js app.pages.push(mapPage)
 wait 3000
-shot 14-openalt-map
+shot 06-openalt-map
 js app.pages.pop()
 wait 500
 js photoDetailPage.title = "Floor plan"
 js photoDetailPage.addr = "https://www.openalt.cz/2026/assets/images/openalt-map-v5.png"
 js app.pages.push(photoDetailPage)
 wait 3000
-shot 15-openalt-floor-plan
+shot 07-openalt-floor-plan
 js app.pages.pop()
 wait 500
 
@@ -152,19 +141,28 @@ js (function() { if (schedulePage.favoritesModel.length !== 3) throw new Error("
 js schedulePage.fixedTime = 1794040800
 js conferenceListPage.openConference(conferenceListPage.conferenceAt(4).url)
 wait 3000
-shot 16-openalt-today
+shot 02-openalt-conference
 js (function() { if (conferenceDetailPage.upcomingCount === 0) throw new Error("no upcoming talks") })()
 js schedulePage.filter_favorites = true
 js schedulePage.updateFilter()
 js app.pages.push(schedulePage)
 wait 1500
-shot 16-openalt-favorites
+shot 04-openalt-favorites
 js app.pages.pop()
 wait 500
 js (function(title) { var d = dataSource.data; for (var i = 0; i < d.sessions.length; i++) { var s = d.sessions[i]; if (s.title !== title) continue; eventDetailPage.talkName = s.title; eventDetailPage.description = s.description; eventDetailPage.startTime = Qt.formatTime(new Date(s.event_start * 1000), "hh:mm"); eventDetailPage.endTime = Qt.formatTime(new Date(s.event_end * 1000), "hh:mm"); eventDetailPage.room = s.room; eventDetailPage.roomColor = s.room_color; eventDetailPage.tags = s.tags_str; eventDetailPage.session_id = s.session_id; eventDetailPage.inFavorites = true; eventDetailPage.um.clear(); var speakers = JSON.parse(s.speakers); for (var j = 0; j < speakers.length; j++) eventDetailPage.um.append(dataSource.getSpeakerDetail(speakers[j])); } })("Intro")
+# only one speaker, with the avatar as PNG: pretalx serves WebP, which needs the Qt image formats plugin
+js (function() { var um = eventDetailPage.um; for (var i = um.count - 1; i >= 0; i--) if (um.get(i).name !== "Jozef Mlich") um.remove(i); else um.setProperty(i, "avatar", conferenceListPage.conferenceAt(4).url.replace(/[^\/]*$/, "") + "jozef-mlich.png"); })()
 js app.pages.push(eventDetailPage)
 wait 3000
-shot 17-openalt-talk-avatars
+shot 05-openalt-talk
+js app.pages.pop()
+wait 500
+js searchPage.searchAll()
+js searchPage.query = "mlich"
+wait 1500
+shot 08-openalt-search
+js (function() { var n = searchPage.resultCount; if (n !== 2) throw new Error("search for a speaker found " + n) })()
 js schedulePage.fixedTime = 0
 
 # a FOSDEM talk after its end: the feedback form, the talk web page, slides, video and chat.
@@ -176,7 +174,6 @@ wait 2000
 js (function(title) { var d = dataSource.data; for (var i = 0; i < d.sessions.length; i++) { var s = d.sessions[i]; if (s.title !== title) continue; eventDetailPage.talkName = s.title; eventDetailPage.description = s.description; eventDetailPage.startTime = Qt.formatTime(new Date(s.event_start * 1000), "hh:mm"); eventDetailPage.endTime = Qt.formatTime(new Date(s.event_end * 1000), "hh:mm"); eventDetailPage.room = s.room; eventDetailPage.roomColor = s.room_color; eventDetailPage.tags = s.tags_str; eventDetailPage.session_id = s.session_id; eventDetailPage.eventEnd = s.event_end; eventDetailPage.talkUrl = s.url; eventDetailPage.feedbackUrl = s.feedback_url; eventDetailPage.links = JSON.parse(s.links); eventDetailPage.um.clear(); } })("Welcome to FOSDEM 2026")
 js app.pages.push(eventDetailPage)
 wait 1500
-shot 18-fosdem-talk-links
 js (function() { function find(item, text) { if (item.text === text && item.visible) return item; for (var i = 0; i < item.children.length; i++) { var found = find(item.children[i], text); if (found) return found; } return null; } var texts = ["Leave your feedback here", "Links", "Talk web page", "Talk slides", "Video recording (AV1/WebM)", "Chat room(web)"]; for (var i = 0; i < texts.length; i++) { if (!find(eventDetailPage, texts[i])) throw new Error("not visible on the talk page: " + texts[i]); } })()
 
 # time indication: the first FOSDEM day at 10:45, the grid scrolls to the now line; the talks fit in a higher window
@@ -189,12 +186,10 @@ js schedulePage.fixedTime = 1769852700
 js schedulePage.showDay(dataSource.data.days[0])
 js app.pages.push(schedulePage)
 wait 1500
-shot 19-fosdem-schedule-now
 js (function() { var y = schedulePage.gridView.contentY; if (!(y > 0)) throw new Error("the grid did not scroll: " + y) })()
 js (function() { var l = schedulePage.nowLine; var g = schedulePage.gridView; if (!l.visible || l.y < g.contentY || l.y > g.contentY + g.height) throw new Error("the now line is not visible: " + l.y + " " + g.contentY) })()
 js schedulePage.listView.visible = true
 wait 500
-shot 20-fosdem-schedule-list-now
 js (function() { var y = schedulePage.listView.contentY; if (!(y > 0)) throw new Error("the list did not scroll: " + y) })()
 js schedulePage.listView.visible = false
 
@@ -203,11 +198,9 @@ wait 500
 js (function() { var p = schedulePage; var w = p.slot_width, y = p.gridView.contentY; p.setZoom(2, 0, 0); if (Math.abs(p.slot_width - 2 * w) > 1 || Math.abs(p.gridView.contentY - 2 * y) > 2) throw new Error("zoom 2: " + w + " " + p.slot_width + " " + y + " " + p.gridView.contentY) })()
 js (function() { var p = schedulePage; p.saveZoom(); var z = dataSource.configGet("schedule_zoom", ""); if (z !== "2") throw new Error("the zoom was not saved: " + z) })()
 wait 500
-shot 21-fosdem-schedule-zoom-in
 js (function() { var p = schedulePage; p.setZoom(10, 0, 0); if (p.zoom !== 3) throw new Error("zoom over the limit: " + p.zoom) })()
 js schedulePage.setZoom(0.5, 0, 0)
 wait 500
-shot 22-fosdem-schedule-zoom-out
 js schedulePage.setZoom(1, 0, 0)
 js schedulePage.saveZoom()
 
