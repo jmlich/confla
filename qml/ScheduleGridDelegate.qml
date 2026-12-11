@@ -17,6 +17,8 @@ Rectangle {
     property string title;
     property int currentTimestamp;
     property bool inFavorites: false;
+    // short talks (FOSDEM lightning talks have 5 minutes) get one line without vertical padding and a smaller font
+    readonly property bool shortBox: height < 2 * styler.themeFontSizeMedium + 2 * styler.themePaddingMedium
 
     clip: true;
     border.color: styler.themeSecondaryColor;
@@ -29,13 +31,18 @@ Rectangle {
         anchors.top: parent.top;
         anchors.right: parent.right;
         anchors.bottom: parent.bottom;
-        anchors.margins: styler.themePaddingMedium
-        font.pixelSize: styler.themeFontSizeMedium;
+        anchors.leftMargin: styler.themePaddingMedium
+        anchors.rightMargin: styler.themePaddingMedium
+        anchors.topMargin: shortBox ? 0 : styler.themePaddingMedium
+        anchors.bottomMargin: shortBox ? 0 : styler.themePaddingMedium
+        font.pixelSize: shortBox ? Math.max(6, Math.min(styler.themeFontSizeMedium, Math.floor(parent.height * 0.75)))
+                                 : styler.themeFontSizeMedium;
 
         text: (speakers_str !== "") ? (speakers_str + ": " + title) : title
         color: scheduleGridDelegate.textColor
         opacity: (currentTimestamp > endTime) ? 0.6 : 1
-        wrapMode: Text.Wrap;
+        wrapMode: shortBox ? Text.NoWrap : Text.Wrap;
+        verticalAlignment: shortBox ? Text.AlignVCenter : Text.AlignTop
         textFormat: Text.RichText;
 
     }
@@ -46,7 +53,7 @@ Rectangle {
         anchors.right: parent.right;
         anchors.bottom: parent.bottom;
         fillMode: Image.PreserveAspectFit;
-        height: 24;
+        height: Math.min(24, parent.height);
         anchors.margins: styler.themePaddingMedium;
         opacity: 0.5;
     }
