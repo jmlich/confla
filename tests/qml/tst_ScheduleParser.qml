@@ -74,6 +74,42 @@ Item {
             verify(userById(data, "1324").bio.indexOf("Richard \"RichiH\" Hartmann is the Director") >= 0)
         }
 
+        // FOSDEM: talk page, feedback form, slides in <attachments>, video and chat in <links>
+        function test_fosdem_links() {
+            var data = parse("fosdem-2026.xml")
+            var welcome = sessionByTitle(data, "Welcome to FOSDEM 2026")
+            compare(welcome.url, "https://fosdem.org/2026/schedule/event/SFKNTZ-welcome_to_fosdem_2026/")
+            compare(welcome.feedback_url, "https://pretalx.fosdem.org/fosdem-2026/talk/SFKNTZ/feedback/")
+            compare(welcome.links.length, 3)
+            compare(welcome.links[0].title, "Talk slides")
+            compare(welcome.links[0].type, "slides")
+            compare(welcome.links[0].url, "https://fosdem.org/2026/events/attachments/SFKNTZ-welcome_to_fosdem_2026/"
+                    + "slides/266646/2026-01-3_k4oppqv.pdf")
+            compare(welcome.links[1], { "title": "Video recording (AV1/WebM)", "type": "",
+                        "url": "https://video.fosdem.org/2026/janson/SFKNTZ-welcome_to_fosdem_2026.av1.webm" })
+            compare(welcome.links[2].url, "https://chat.fosdem.org/#/room/#2026-janson:fosdem.org")
+            // an empty <attachments>
+            compare(sessionByTitle(data, "FOSS in times of war, scarcity and (adversarial) AI").links, [])
+        }
+
+        // frab from the CCC: an empty <feedback_url />, a related link
+        function test_ccc_links() {
+            var data = parse("40c3.xml")
+            var talk = sessionByTitle(data, "They Can't Stop the Signal")
+            compare(talk.url, "https://events.ccc.de/congress/2026/hub/event/they-cant-stop-the-signal/")
+            compare(talk.feedback_url, "")
+            compare(talk.links, [{ "title": "Distributed Denial of Secrets", "url": "https://ddosecrets.org/",
+                                   "type": "" }])
+        }
+
+        // pretalx: a feedback form for every talk
+        function test_pretalx_feedback() {
+            var data = parse("opencamp-2026.xml")
+            var opening = sessionByTitle(data, "Otvorenie konferencie")
+            compare(opening.feedback_url, "https://pretalx.opencamp.sk/bratislava-opencamp-2026/talk/F9X9QS/feedback/")
+            compare(opening.links, [])
+        }
+
         // frab from the CCC: an event after midnight belongs to the day before
         function test_ccc_after_midnight() {
             var data = parse("40c3.xml")
@@ -160,6 +196,9 @@ Item {
             compare(talk.event_end, 1791299100 + 20 * 60)
             compare(talk.room, "\"Club A\" (Prague Congress Centre)")
             compare(talk.session_id, "indico-contribution-2579@lpc.events")
+            compare(talk.url, "https://lpc.events/event/20/contributions/2579/")
+            compare(talk.feedback_url, "")
+            compare(talk.links, [])
         }
 
         // pretalx iCalendar (PyCon FR): floating times are the local time of the phone
