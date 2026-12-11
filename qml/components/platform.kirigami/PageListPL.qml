@@ -38,6 +38,8 @@ Kirigami.ScrollablePage {
     property alias  model: listView.model
     property var    pageMenu
     property bool   placeholderEnabled: true
+    // an image before the title, the app icon on the first page
+    property string titleIcon
     property string placeholderText
 
     signal pageStatusActivating
@@ -126,4 +128,27 @@ Kirigami.ScrollablePage {
         listView.positionViewAtIndex(i, ListView.Center);
     }
 
+
+    Component {
+        id: iconTitleDelegate
+        RowLayout {
+            spacing: Kirigami.Units.smallSpacing
+            Kirigami.Icon {
+                source: page.titleIcon
+                Layout.preferredWidth: Kirigami.Units.iconSizes.medium
+                Layout.preferredHeight: Kirigami.Units.iconSizes.medium
+            }
+            Kirigami.Heading {
+                text: page.title
+                elide: Text.ElideRight
+                Layout.fillWidth: true
+            }
+        }
+    }
+
+    Component.onCompleted: {
+        if (titleIcon !== "") {
+            titleDelegate = iconTitleDelegate;
+        }
+    }
 }

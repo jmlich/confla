@@ -20,6 +20,7 @@ import QtQuick 2.0
 import Sailfish.Silica 1.0
 
 Page {
+    property string titleIcon // shown only on Kirigami
     id: page
     allowedOrientations: app.defaultAllowedOrientations
 

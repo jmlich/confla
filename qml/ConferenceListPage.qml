@@ -6,6 +6,7 @@ PageListPL {
     id: page
     //% "Confla"
     title: qsTrId("application-title")
+    titleIcon: "qrc:/icons/scalable/harbour-confla.svg"
 
     signal selectConference(variant conf_data, bool replace );
 

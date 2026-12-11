@@ -14,6 +14,7 @@
 #endif
 #include <QtQml>
 #include <QScreen>
+#include <QIcon>
 #include "filereader.h"
 #include "networkaccessmanagerfactory.h"
 #include "downloader.h"
@@ -39,6 +40,8 @@ int main(int argc, char *argv[])
 #ifdef flavor_kirigami
     // Wayland and the geoclue2 location provider find the app by its desktop file
     app.setDesktopFileName("harbour-confla");
+    // the task bar icon also before the desktop file is installed, e.g. on X11
+    app.setWindowIcon(QIcon(":/icons/scalable/harbour-confla.svg"));
 #endif
     qDebug() << "Starting build" << GIT_VERSION << "Qt" << qVersion();
 
