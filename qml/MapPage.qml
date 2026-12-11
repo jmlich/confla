@@ -119,17 +119,39 @@ PageEmptyPL {
         }
 
         if (d.rooms !== undefined) {
+            // one place for each location, FOSDEM lists every room of a building, and two buildings, at the same location
+            var roomPlaces = [];
             for (var i = 0; i < d.rooms.length; i++) {
                 var room = d.rooms[i];
                 if (room.latlon === undefined) {
                     continue;
                 }
+                var name = (room.show_name !== undefined) ? room.show_name : room.name;
+                // names are regular expressions, e.g. AW1\.120 or H.*
+                name = name.replace(/\\(.)/g, "$1").replace(/\.\*$/, "");
+                var place = undefined;
+                for (var j = 0; j < roomPlaces.length; j++) {
+                    if (roomPlaces[j].lat === room.latlon[0] && roomPlaces[j].lon === room.latlon[1]) {
+                        place = roomPlaces[j];
+                        break;
+                    }
+                }
+                if (place === undefined) {
+                    roomPlaces.push({ "name": name, "pattern": room.name, "lat": room.latlon[0], "lon": room.latlon[1] });
+                } else {
+                    place.pattern = place.pattern + "|" + room.name;
+                    if (place.name.split(", ").indexOf(name) === -1) {
+                        place.name = place.name + ", " + name;
+                    }
+                }
+            }
+            for (var i = 0; i < roomPlaces.length; i++) {
                 map.places.append({
-                    "name": room.name.replace(/\.\*$/, ""),
-                    "description": roomsMatching(room.name, d.sessions),
+                    "name": roomPlaces[i].name,
+                    "description": roomsMatching(roomPlaces[i].pattern, d.sessions),
                     "icon": "",
-                    "lat": room.latlon[0],
-                    "lon": room.latlon[1],
+                    "lat": roomPlaces[i].lat,
+                    "lon": roomPlaces[i].lon,
                 });
             }
         }
