@@ -173,6 +173,7 @@ PagePL {
             anchors.margins: styler.themePaddingMedium;
             height: tagsLabel.paintedHeight + tagsLabel.anchors.topMargin + tagsLabel.anchors.bottomMargin
             color: styler.themeHighlightColor
+            visible: tagsLabel.text !== ""
             z: tagsLabel.z -1;
             Text {
                 id: tagsLabel;
