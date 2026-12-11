@@ -20,44 +20,44 @@
         <source>Show past conferences</source>
         <translation>Zobrazit proběhlé konference</translation>
     </message>
+    <message id="conference-page-menu-search">
+        <location filename="../qml/ConferenceDetailPage.qml" line="16"/>
+        <source>Search</source>
+        <translation>Hledat</translation>
+    </message>
     <message id="section-header-about">
-        <location filename="../qml/ConferenceDetailPage.qml" line="20"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="30"/>
         <source>About</source>
         <translation>O konferenci</translation>
     </message>
     <message id="section-about-places">
-        <location filename="../qml/ConferenceDetailPage.qml" line="88"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="98"/>
         <source>Important Places</source>
         <oldsource>Places</oldsource>
         <translation>Důležitá místa</translation>
     </message>
     <message id="section-header-schedule">
-        <location filename="../qml/ConferenceDetailPage.qml" line="106"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="149"/>
         <source>Schedule</source>
         <translation>Program</translation>
     </message>
     <message id="section-favorites">
-        <location filename="../qml/ConferenceDetailPage.qml" line="146"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="189"/>
         <source>Favorites</source>
         <translation>Oblíbené</translation>
     </message>
-    <message id="section-search">
-        <location filename="../qml/ConferenceDetailPage.qml" line="170"/>
-        <source>Search</source>
-        <translation>Hledat</translation>
-    </message>
     <message id="section-header-links">
-        <location filename="../qml/ConferenceDetailPage.qml" line="181"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="116"/>
         <source>Links</source>
         <translation>Odkazy</translation>
     </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="214"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="207"/>
         <source>Upcoming talks</source>
         <translation>Nadcházející přednášky</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="259"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="252"/>
         <source>News</source>
         <translation>Novinky</translation>
     </message>

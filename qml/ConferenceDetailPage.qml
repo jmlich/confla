@@ -9,6 +9,16 @@ PagePL {
     property string feedback_url: ""
     readonly property int linksCount: linksModel.count
 
+    pageMenu: PageMenuPL {
+        PageMenuItemPL {
+            iconSource: styler.iconSearch
+            //% "Search"
+            text: qsTrId("conference-page-menu-search")
+            visible: (daysModel.count > 0)
+            onClicked: app.pages.push(searchPage)
+        }
+    }
+
     Column {
         id: column
 
@@ -102,6 +112,39 @@ PagePL {
 
 
         SectionHeader {
+            //% "Links"
+            text: qsTrId("section-header-links")
+            visible: (linksModel.count > 0)
+        }
+
+        Repeater {
+            model: linksModel
+            delegate: ListItemPL {
+                id: linkDelegate
+                contentHeight: linkDelegateText.paintedHeight + styler.themePaddingLarge;
+                Text {
+                    id: linkDelegateText
+                    x: styler.themePaddingLarge
+                    width: parent.width - 2 * styler.themePaddingLarge
+                    text: model.title
+                    anchors.verticalCenter: parent.verticalCenter
+                    color: linkDelegate.highlighted ? styler.themeHighlightColor : styler.themePrimaryColor;
+                    wrapMode: Text.Wrap;
+                    font.pixelSize: styler.themeFontSizeMedium
+                }
+                onClicked: {
+                    // venue maps open in the photo viewer, the rest in the browser
+                    if (model.type.indexOf("image/") === 0) {
+                        photoDetailPage.addr = model.url;
+                        app.pages.push(photoDetailPage)
+                    } else {
+                        Qt.openUrlExternally(model.url)
+                    }
+                }
+            }
+        }
+
+        SectionHeader {
             //% "Schedule"
             text: qsTrId("section-header-schedule")
             visible: (daysModel.count > 0)
@@ -157,56 +200,6 @@ PagePL {
                 app.pages.push(schedulePage)
             }
 
-        }
-
-        ListItemPL {
-            id: searchDelegate
-            contentHeight: searchDelegateText.paintedHeight + styler.themePaddingLarge;
-            visible: (daysModel.count > 0)
-            Text {
-                id: searchDelegateText
-                x: styler.themePaddingLarge
-                //% "Search"
-                text: qsTrId("section-search")
-                anchors.verticalCenter: parent.verticalCenter
-                color: searchDelegate.highlighted ? styler.themeHighlightColor : styler.themePrimaryColor;
-                wrapMode: Text.Wrap;
-                font.pixelSize: styler.themeFontSizeMedium
-            }
-            onClicked: app.pages.push(searchPage)
-        }
-
-        SectionHeader {
-            //% "Links"
-            text: qsTrId("section-header-links")
-            visible: (linksModel.count > 0)
-        }
-
-        Repeater {
-            model: linksModel
-            delegate: ListItemPL {
-                id: linkDelegate
-                contentHeight: linkDelegateText.paintedHeight + styler.themePaddingLarge;
-                Text {
-                    id: linkDelegateText
-                    x: styler.themePaddingLarge
-                    width: parent.width - 2 * styler.themePaddingLarge
-                    text: model.title
-                    anchors.verticalCenter: parent.verticalCenter
-                    color: linkDelegate.highlighted ? styler.themeHighlightColor : styler.themePrimaryColor;
-                    wrapMode: Text.Wrap;
-                    font.pixelSize: styler.themeFontSizeMedium
-                }
-                onClicked: {
-                    // venue maps open in the photo viewer, the rest in the browser
-                    if (model.type.indexOf("image/") === 0) {
-                        photoDetailPage.addr = model.url;
-                        app.pages.push(photoDetailPage)
-                    } else {
-                        Qt.openUrlExternally(model.url)
-                    }
-                }
-            }
         }
 
         SectionHeader {
