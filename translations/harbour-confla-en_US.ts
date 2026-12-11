@@ -125,16 +125,6 @@
         <source>Places</source>
         <translation>Places</translation>
     </message>
-    <message id="map-place-details">
-        <location filename="../qml/MapPage.qml" line="96"/>
-        <source>Details</source>
-        <translation>Details</translation>
-    </message>
-    <message id="map-place-navigate">
-        <location filename="../qml/MapPage.qml" line="103"/>
-        <source>Navigate</source>
-        <translation>Navigate</translation>
-    </message>
     <message id="image-status-ready">
         <location filename="../qml/PinchMap.qml" line="335"/>
         <source>Ready</source>
@@ -159,20 +149,6 @@
         <location filename="../qml/PinchMap.qml" line="343"/>
         <source>Unknown</source>
         <translation>Unknown</translation>
-    </message>
-    <message id="place-detail-header-place">
-        <location filename="../qml/PlaceDetailPage.qml" line="7"/>
-        <source>Place</source>
-        <translation>Place</translation>
-    </message>
-    <message id="show-on-map">
-        <source>Show on Map</source>
-        <translation type="vanished">Show on Map</translation>
-    </message>
-    <message id="navigate-to">
-        <location filename="../qml/PlaceDetailPage.qml" line="99"/>
-        <source>Navigate to</source>
-        <translation>Navigate to</translation>
     </message>
     <message id="schedule-page-header-favorites">
         <location filename="../qml/SchedulePage.qml" line="10"/>
@@ -236,12 +212,12 @@
         <translation>Search</translation>
     </message>
     <message id="search-page-placeholder">
-        <location filename="../qml/SearchPage.qml" line="23"/>
+        <location filename="../qml/SearchPage.qml" line="26"/>
         <source>Title, speaker, room or track</source>
         <translation>Title, speaker, room or track</translation>
     </message>
     <message id="search-page-no-results">
-        <location filename="../qml/SearchPage.qml" line="46"/>
+        <location filename="../qml/SearchPage.qml" line="49"/>
         <source>No talks found</source>
         <translation>No talks found</translation>
     </message>

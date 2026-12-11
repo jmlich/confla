@@ -32,7 +32,7 @@ PageEmptyPL {
             iconSource: styler.iconSearch
             //% "Search"
             text: qsTrId("schedule-page-menu-search")
-            onClicked: app.pages.push(searchPage)
+            onClicked: searchPage.searchAll()
         }
     }
 

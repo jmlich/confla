@@ -11,7 +11,11 @@ PageEmptyPL {
     property alias deviceLon: map.currentPositionLon
     property alias mapWidget: map;
 
-    signal showDetail(string name, string description, url icon, double lat, double lon);
+    // the talks in the rooms of a place, from the regular expressions in the Giggity menu
+    function showTalksAt(index) {
+        var place = map.places.get(index);
+        searchPage.searchPlace(place.name, place.pattern);
+    }
 
     PinchMap {
         id: map
@@ -66,10 +70,27 @@ PageEmptyPL {
                 fillMode: Image.PreserveAspectFit
             }
 
+            Row {
+                id: placeButtons
+                anchors.right: parent.right
+                anchors.verticalCenter: parent.verticalCenter
+                IconButtonPL {
+                    iconName: styler.iconSearch
+                    iconHeight: styler.themeIconSizeSmall
+                    visible: (model.pattern !== "")
+                    onClicked: showTalksAt(index)
+                }
+                IconButtonPL {
+                    iconName: styler.iconMyPosition
+                    iconHeight: styler.themeIconSizeSmall
+                    onClicked: Qt.openUrlExternally("geo:" + model.lat + "," + model.lon)
+                }
+            }
+
             Column {
                 id: placesDelegateColumn
                 anchors.left: placesDelegate.right
-                anchors.right: parent.right;
+                anchors.right: placeButtons.left;
                 anchors.verticalCenter: parent.verticalCenter;
                 anchors.leftMargin: styler.themePaddingSmall;
 
@@ -87,24 +108,6 @@ PageEmptyPL {
                     font.pixelSize: styler.themeFontSizeSmall
                     wrapMode: Text.Wrap;
                     text: model.description;
-                }
-                Row {
-                    visible: index === map.selectedIndex
-                    spacing: styler.themePaddingMedium
-                    ButtonPL {
-                        //% "Details"
-                        text: qsTrId("map-place-details")
-                        onClicked: {
-                            showDetail(model.name, model.description, model.icon, model.lat, model.lon);
-                        }
-                    }
-                    ButtonPL {
-                        //% "Navigate"
-                        text: qsTrId("map-place-navigate")
-                        onClicked: {
-                            Qt.openUrlExternally("geo:" + model.lat + "," + model.lon)
-                        }
-                    }
                 }
             }
             onClicked: {
@@ -133,6 +136,7 @@ PageEmptyPL {
             var places = d.places;
             for (var i = 0; i < places.length; i++) {
                 var item = places[i];
+                item.pattern = "";
                 map.places.append(item);
             }
         }
@@ -169,6 +173,7 @@ PageEmptyPL {
                     "name": roomPlaces[i].name,
                     "description": roomsMatching(roomPlaces[i].pattern, d.sessions),
                     "icon": "",
+                    "pattern": roomPlaces[i].pattern,
                     "lat": roomPlaces[i].lat,
                     "lon": roomPlaces[i].lon,
                 });

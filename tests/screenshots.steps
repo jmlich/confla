@@ -108,6 +108,11 @@ wait 1000
 js (function() { if (app.pages.currentItem !== mapPage) throw new Error("a tap on a place opened another page") })()
 js (function() { var m = mapPage.mapWidget; if (m.selectedIndex !== m.places.count - 1) throw new Error("the place was not selected: " + m.selectedIndex) })()
 shot 11-fosdem-map-selected
+# the context menu of a place lists the talks in its rooms
+js (function() { var m = mapPage.mapWidget; for (var i = 0; i < m.places.count; i++) if (m.places.get(i).name === "AW building, H") mapPage.showTalksAt(i); })()
+wait 1500
+shot 11-fosdem-map-place-talks
+js (function() { if (app.pages.currentItem !== searchPage || searchPage.resultCount !== 8) throw new Error("talks in AW building, H: " + searchPage.resultCount) })()
 
 # OpenAlt: links, floor plan and rooms with floors from the menu
 js app.pages.showRoot()

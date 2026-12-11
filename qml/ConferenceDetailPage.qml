@@ -16,7 +16,7 @@ PagePL {
             //% "Search"
             text: qsTrId("conference-page-menu-search")
             visible: (daysModel.count > 0)
-            onClicked: app.pages.push(searchPage)
+            onClicked: searchPage.searchAll()
         }
     }
 
@@ -226,7 +226,7 @@ PagePL {
                 wrapMode: Text.Wrap;
                 font.pixelSize: styler.themeFontSizeMedium
             }
-            onClicked: app.pages.push(searchPage)
+            onClicked: searchPage.searchAll()
         }
 
         SectionHeader {
