@@ -37,12 +37,12 @@
         <translation>Důležitá místa</translation>
     </message>
     <message id="section-header-schedule">
-        <location filename="../qml/ConferenceDetailPage.qml" line="159"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="160"/>
         <source>Schedule</source>
         <translation>Program</translation>
     </message>
     <message id="section-favorites">
-        <location filename="../qml/ConferenceDetailPage.qml" line="199"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="197"/>
         <source>Favorites</source>
         <translation>Oblíbené</translation>
     </message>
@@ -53,17 +53,17 @@
         <translation>Odkazy</translation>
     </message>
     <message id="section-search">
-        <location filename="../qml/ConferenceDetailPage.qml" line="223"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="221"/>
         <source>Search</source>
         <translation>Hledat</translation>
     </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="234"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="232"/>
         <source>Upcoming talks</source>
         <translation>Nadcházející přednášky</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="283"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="281"/>
         <source>News</source>
         <translation>Novinky</translation>
     </message>
@@ -157,17 +157,17 @@
         <translation>Oblíbené</translation>
     </message>
     <message id="schedule-page-menu-grid">
-        <location filename="../qml/SchedulePage.qml" line="25"/>
+        <location filename="../qml/SchedulePage.qml" line="32"/>
         <source>Show as grid</source>
         <translation>Zobrazit jako mřížku</translation>
     </message>
     <message id="schedule-page-menu-list">
-        <location filename="../qml/SchedulePage.qml" line="27"/>
+        <location filename="../qml/SchedulePage.qml" line="34"/>
         <source>Show as list</source>
         <translation>Zobrazit jako seznam</translation>
     </message>
     <message id="schedule-page-menu-search">
-        <location filename="../qml/SchedulePage.qml" line="34"/>
+        <location filename="../qml/SchedulePage.qml" line="41"/>
         <source>Search</source>
         <translation>Hledat</translation>
     </message>
@@ -221,6 +221,11 @@
         <location filename="../qml/SearchPage.qml" line="49"/>
         <source>No talks found</source>
         <translation>Žádné přednášky nenalezeny</translation>
+    </message>
+    <message id="photo-page-title">
+        <location filename="../qml/PhotoDetailPage.qml" line="13"/>
+        <source>Map</source>
+        <translation>Mapa</translation>
     </message>
 </context>
 </TS>

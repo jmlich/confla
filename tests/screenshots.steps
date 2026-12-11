@@ -135,6 +135,7 @@ wait 3000
 shot 14-openalt-map
 js app.pages.pop()
 wait 500
+js photoDetailPage.title = "Floor plan"
 js photoDetailPage.addr = "https://www.openalt.cz/2026/assets/images/openalt-map-v5.png"
 js app.pages.push(photoDetailPage)
 wait 3000
