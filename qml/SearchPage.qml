@@ -86,6 +86,10 @@ PageEmptyPL {
                 eventDetailPage.room = model.room;
                 eventDetailPage.roomColor = model.room_color
                 eventDetailPage.session_id = model.session_id;
+                eventDetailPage.eventEnd = parseInt(model.event_end, 10);
+                eventDetailPage.talkUrl = model.url;
+                eventDetailPage.feedbackUrl = model.feedback_url;
+                eventDetailPage.links = JSON.parse(model.links);
                 eventDetailPage.inFavorites = schedulePage.isInFavorites(model.session_id);
                 eventDetailPage.tags = model.tags_str;
                 eventDetailPage.um.clear()

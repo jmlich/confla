@@ -150,6 +150,10 @@ PageEmptyPL {
                     eventDetailPage.room = model.room_short;
                     eventDetailPage.roomColor = model.room_color
                     eventDetailPage.session_id = model.session_id;
+                    eventDetailPage.eventEnd = parseInt(model.event_end, 10);
+                    eventDetailPage.talkUrl = model.url;
+                    eventDetailPage.feedbackUrl = model.feedback_url;
+                    eventDetailPage.links = JSON.parse(model.links);
                     eventDetailPage.inFavorites = isInFavorites(model.session_id);
                     eventDetailPage.tags = model.tags_str;
                     eventDetailPage.um.clear()
@@ -210,6 +214,10 @@ PageEmptyPL {
                 eventDetailPage.room = model.room;
                 eventDetailPage.roomColor = model.room_color
                 eventDetailPage.session_id = model.session_id;
+                eventDetailPage.eventEnd = parseInt(model.event_end, 10);
+                eventDetailPage.talkUrl = model.url;
+                eventDetailPage.feedbackUrl = model.feedback_url;
+                eventDetailPage.links = JSON.parse(model.links);
                 eventDetailPage.inFavorites = isInFavorites(model.session_id);
                 eventDetailPage.tags = model.tags_str;
 
@@ -361,6 +369,11 @@ PageEmptyPL {
 
                 item.tags_str = F.make_tags_str(obj)
 
+                if ((typeof item.links) != (typeof "")) {
+                    item.links = JSON.stringify(item.links !== undefined ? item.links : []);
+                }
+                item.url = (item.url !== undefined) ? item.url : "";
+                item.feedback_url = (item.feedback_url !== undefined) ? item.feedback_url : "";
 
                 item.event_start = parseInt(item.event_start, 10);
                 item.event_end = parseInt(item.event_end, 10);
