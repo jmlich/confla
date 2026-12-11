@@ -30,8 +30,6 @@ TextField {
     focus: true
     Keys.onReturnPressed: field.search()
 
-    property real  textLeftMargin: field.x + leftPadding
-
     signal search
 
     primaryItem: IconButtonPL {
