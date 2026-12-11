@@ -334,3 +334,106 @@ String.prototype.trunc =
             s_ = useWordBoundary && toLong ? s_.substr(0,s_.lastIndexOf(' ')) : s_;
             return  toLong ? s_ +'...' : s_;
         };
+
+function escapeHtml(text) {
+    return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+// links, code, bold and italic in one line of Markdown, after escapeHtml
+function markdownInline(text) {
+    var code = [];
+    // code first, so that nothing inside it is formatted
+    text = text.replace(/`([^`]+)`/g, function(all, c) {
+        code.push("<code>" + c + "</code>");
+        return "\u0000" + (code.length - 1) + "\u0000";
+    });
+    text = text.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "<a href=\"$2\">$1</a>");
+    text = text.replace(/&lt;(https?:\/\/[^\s&]+)&gt;/g, "<a href=\"$1\">$1</a>");
+    text = text.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, "$1<a href=\"$2\">$2</a>");
+    text = text.replace(/(\*\*|__)(?=\S)([\s\S]*?\S)\1/g, "<b>$2</b>");
+    text = text.replace(/(^|[^*\w])\*(?=\S)([^*]*?\S)\*/g, "$1<i>$2</i>");
+    text = text.replace(/(^|[^_\w])_(?=\S)([^_]*?\S)_(?!\w)/g, "$1<i>$2</i>");
+    return text.replace(/\u0000(\d+)\u0000/g, function(all, i) {
+        return code[parseInt(i, 10)];
+    });
+}
+
+// Descriptions are HTML (FOSDEM), Markdown (pretalx) or plain text (iCalendar). Gives HTML for Text.RichText.
+// Text.MarkdownText needs Qt 5.14, Sailfish OS has Qt 5.6.
+function richText(text) {
+    if (text === undefined || text === null || text === "") {
+        return "";
+    }
+    if (/<\/?(p|br|a|ul|ol|li|em|strong|b|i|div|span|h[1-6])(\s[^>]*)?\/?>/i.test(text)) {
+        return text;
+    }
+
+    var lines = escapeHtml(text.replace(/\r\n?/g, "\n")).split("\n");
+    var html = "";
+    var paragraph = [];
+    var listTag = "";
+    var inCode = false;
+
+    function closeParagraph() {
+        if (paragraph.length > 0) {
+            html += "<p>" + markdownInline(paragraph.join("<br>")) + "</p>";
+            paragraph = [];
+        }
+    }
+
+    function closeList() {
+        if (listTag !== "") {
+            html += "</" + listTag + ">";
+            listTag = "";
+        }
+    }
+
+    for (var i = 0; i < lines.length; i++) {
+        var line = lines[i];
+        if (/^\s*```/.test(line)) {
+            closeParagraph();
+            closeList();
+            html += inCode ? "</pre>" : "<pre>";
+            inCode = !inCode;
+            continue;
+        }
+        if (inCode) {
+            html += line + "\n";
+            continue;
+        }
+        var heading = line.match(/^\s*(#{1,6})\s+(.*?)\s*#*\s*$/);
+        var bullet = line.match(/^\s*[-*+]\s+(.*)$/);
+        var numbered = line.match(/^\s*\d+[.)]\s+(.*)$/);
+        if (/^\s*$/.test(line)) {
+            closeParagraph();
+            closeList();
+        } else if (heading !== null) {
+            closeParagraph();
+            closeList();
+            // h4 and smaller, the page title is the largest text
+            var level = Math.min(heading[1].length + 3, 6);
+            html += "<h" + level + ">" + markdownInline(heading[2]) + "</h" + level + ">";
+        } else if (bullet !== null || numbered !== null) {
+            closeParagraph();
+            var tag = (bullet !== null) ? "ul" : "ol";
+            if (listTag !== tag) {
+                closeList();
+                html += "<" + tag + ">";
+                listTag = tag;
+            }
+            html += "<li>" + markdownInline((bullet !== null) ? bullet[1] : numbered[1]) + "</li>";
+        } else if (listTag !== "" && /^\s+/.test(line)) {
+            // continuation of a list item
+            html = html.replace(/<\/li>$/, " " + markdownInline(line.trim()) + "</li>");
+        } else {
+            closeList();
+            paragraph.push(line);
+        }
+    }
+    if (inCode) {
+        html += "</pre>";
+    }
+    closeParagraph();
+    closeList();
+    return html;
+}

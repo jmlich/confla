@@ -183,6 +183,17 @@ Item {
         return ""
     }
 
+    // pretalx has a short abstract and a long description, often the same text; FOSDEM has only the abstract
+    function joinTexts(first, second) {
+        if (first.trim() === "" || first.trim() === second.trim()) {
+            return second
+        }
+        if (second.trim() === "") {
+            return first
+        }
+        return first + "\n\n" + second
+    }
+
     // "00:30", "0:30" or "00:30:00" to seconds
     function durationSeconds(duration) {
         var parts = duration.split(":")
@@ -381,7 +392,7 @@ Item {
                                       "session_id": session_id,
                                       "title": title,
                                       "speakers": person_ids,
-                                      "description": (abstractText !== "") ? abstractText : description,
+                                      "description": joinTexts(abstractText, description),
                                       "track": track,
                                       "tags": (track !== "") ? [track] : [],
                                       "start": start,

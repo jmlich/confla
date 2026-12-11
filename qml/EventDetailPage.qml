@@ -10,7 +10,7 @@ PagePL {
     property alias um: usersModel;
     //    property alias title: header.title
     property alias talkName: talkNameLabel.text
-    property alias description: descriptionLabel.text
+    property string description
 
     property string startDay;
     property string startTime
@@ -158,10 +158,12 @@ PagePL {
                     anchors.top: (avatarImage.height > nameLabel.paintedHeight + companyLabel.paintedHeight + positionLabel.paintedHeight)
                                  ? avatarImage.bottom : positionLabel.bottom
                     anchors.margins: styler.themePaddingMedium;
-                    text: model.bio !== undefined ? model.bio : ""
+                    text: "<style>a { color: " + styler.themeHighlightColor + "; }</style>" + F.richText(model.bio)
                     color: styler.themeSecondaryColor
                     font.pixelSize: styler.themeFontSizeSmall
                     wrapMode: Text.WordWrap
+                    textFormat: Text.RichText
+                    onLinkActivated: Qt.openUrlExternally(link)
                 }
             }
         }
@@ -195,6 +197,9 @@ PagePL {
             color: styler.themeSecondaryColor
             wrapMode: Text.WordWrap
             textFormat: Text.RichText;
+            // linkColor does not work with RichText
+            text: "<style>a { color: " + styler.themeHighlightColor + "; }</style>" + F.richText(page.description)
+            onLinkActivated: Qt.openUrlExternally(link)
 
         }
         ButtonPL {
