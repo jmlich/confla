@@ -415,6 +415,188 @@ Item {
                               })
     }
 
+    // 20260920T090000Z is UTC, 20260920T090000 is the local time of the conference; shown in the phone's time zone
+    function icsTime(value) {
+        var m = value.match(/^(\d{4})(\d{2})(\d{2})(T(\d{2})(\d{2})(\d{2})?)?(Z?)$/)
+        if (m === null) {
+            return NaN
+        }
+        var year = parseInt(m[1], 10)
+        var month = parseInt(m[2], 10) - 1
+        var day = parseInt(m[3], 10)
+        var hours = (m[5] !== undefined && m[5] !== "") ? parseInt(m[5], 10) : 0
+        var minutes = (m[6] !== undefined && m[6] !== "") ? parseInt(m[6], 10) : 0
+        if (m[8] === "Z") {
+            return Math.floor(Date.UTC(year, month, day, hours, minutes) / 1000)
+        }
+        return Math.floor(new Date(year, month, day, hours, minutes).getTime() / 1000)
+    }
+
+    // PT180M, PT1H30M, P1D to seconds
+    function icsDuration(value) {
+        var m = value.match(/^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?$/)
+        if (m === null) {
+            return 0
+        }
+        var seconds = 0
+        if (m[1]) {
+            seconds += parseInt(m[1], 10) * 86400
+        }
+        if (m[2]) {
+            seconds += parseInt(m[2], 10) * 3600
+        }
+        if (m[3]) {
+            seconds += parseInt(m[3], 10) * 60
+        }
+        return seconds
+    }
+
+    function icsUnescape(value) {
+        return value.replace(/\\([\;,nN])/g, function(all, c) {
+            return (c === "n" || c === "N") ? "\n" : c
+        })
+    }
+
+    function twoDigits(n) {
+        return (n < 10 ? "0" : "") + n
+    }
+
+    // iCalendar (.ics), e.g. Indico, sched.com, IETF datatracker
+    function icsToJSON(text) {
+        // a line that starts with a space or a tab continues the previous one
+        var lines = text.replace(/\r\n/g, "\n").replace(/\n[ \t]/g, "").split("\n")
+
+        var sessions = []
+        var users = []
+        var user_ids = {}
+        var tracks = []
+        var room_order = []
+        var dayNames = []
+        var days = []
+        var event = null
+
+        for (var i = 0; i < lines.length; i++) {
+            var line = lines[i]
+            if (line === "BEGIN:VEVENT") {
+                event = { "speakers": [] }
+                continue
+            }
+            if (event === null) {
+                continue
+            }
+            if (line === "END:VEVENT") {
+                if (event.start === undefined || isNaN(event.start)) {
+                    console.log("SKIP " + event.title + " invalid start")
+                    event = null
+                    continue
+                }
+                var end = event.end
+                if (end === undefined || isNaN(end)) {
+                    end = event.start + (event.duration !== undefined ? event.duration : 0)
+                }
+                var startDate = new Date(event.start * 1000)
+                var dayName = startDate.getFullYear() + "-" + twoDigits(startDate.getMonth() + 1) + "-"
+                        + twoDigits(startDate.getDate())
+                if (dayNames.indexOf(dayName) === -1) {
+                    dayNames.push(dayName)
+                    days.push(Math.floor(new Date(startDate.getFullYear(), startDate.getMonth(),
+                                                  startDate.getDate()).getTime() / 1000))
+                }
+                var room = (event.location !== undefined) ? event.location : ""
+                if (room_order.indexOf(room) === -1) {
+                    room_order.push(room)
+                }
+                var track = (event.track !== undefined) ? event.track : ""
+                if (track !== "" && tracks.filter(function(t) { return t.name === track }).length === 0) {
+                    tracks.push({ "name": track, "slug": "", "color": "" })
+                }
+                var length = Math.floor((end - event.start) / 60)
+                sessions.push({
+                                  "session_id": (event.uid !== undefined) ? event.uid : ("" + sessions.length),
+                                  "title": (event.title !== undefined) ? event.title : "",
+                                  "speakers": event.speakers,
+                                  "description": (event.description !== undefined) ? event.description : "",
+                                  "track": track,
+                                  "tags": [track],
+                                  "start": twoDigits(startDate.getHours()) + ":" + twoDigits(startDate.getMinutes()),
+                                  "day": dayName,
+                                  "event_start": event.start,
+                                  "event_end": end,
+                                  "duration": twoDigits(Math.floor(length / 60)) + ":" + twoDigits(length % 60),
+                                  "room": room,
+                                  "room_short": room,
+                                  "room_color": "#000000",
+                              })
+                event = null
+                continue
+            }
+
+            // NAME;PARAM=VALUE;PARAM="VALUE":VALUE, a quoted parameter may contain a colon
+            var m = line.match(/^([A-Za-z-]+)((?:;[^:;"]+=(?:"[^"]*"|[^:;]*))*):(.*)$/)
+            if (m === null) {
+                continue
+            }
+            var name = m[1].toUpperCase()
+            var params = m[2]
+            var value = m[3]
+            switch (name) {
+            case "UID":
+                event.uid = value
+                break
+            case "SUMMARY":
+                event.title = icsUnescape(value)
+                break
+            case "DESCRIPTION":
+                event.description = icsUnescape(value)
+                break
+            case "LOCATION":
+                event.location = icsUnescape(value)
+                break
+            case "CATEGORIES":
+                event.track = icsUnescape(value).split(",")[0]
+                break
+            case "DTSTART":
+                event.start = icsTime(value)
+                break
+            case "DTEND":
+                event.end = icsTime(value)
+                break
+            case "DURATION":
+                event.duration = icsDuration(value)
+                break
+            case "ATTENDEE":
+                var cn = params.match(/;CN=(?:"([^"]*)"|([^;:]*))/i)
+                if (cn === null) {
+                    break
+                }
+                var person = ((cn[1] !== undefined && cn[1] !== "") ? cn[1] : cn[2]).trim()
+                if (person === "") {
+                    break
+                }
+                event.speakers.push(person)
+                if (user_ids[person] !== true) {
+                    user_ids[person] = true
+                    users.push({ "username": person, "name": person, "avatar": "", "company": "", "position": "",
+                                 "bio": "" })
+                }
+                break
+            }
+        }
+
+        // the days in order, as in the XML
+        days.sort(function(a, b) { return a - b })
+
+        console.log("sessions.length: " + sessions.length)
+
+        return JSON.stringify({
+                                  "days": days,
+                                  "sessions": sessions,
+                                  "users": users,
+                                  "tracks": tracks,
+                                  "room_order": room_order,
+                              })
+    }
+
     function xmlUnescape(text) {
         return text.replace(/&(#x[0-9a-fA-F]+|#[0-9]+|lt|gt|amp|quot|apos);/g, function(all, entity) {
             switch (entity) {
@@ -481,8 +663,11 @@ Item {
         return documentNode
     }
 
-    // frab XML, also from servers without an XML content type
+    // the menu has frab XML and iCalendar schedules
     function parseSchedule(text, xml) {
+        if (/^\s*BEGIN:VCALENDAR/.test(text)) {
+            return icsToJSON(text)
+        }
         if (!xml || !xml.documentElement) {
             xml = parseXml(text)
         }
