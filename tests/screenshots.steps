@@ -108,3 +108,29 @@ wait 1000
 js (function() { if (app.pages.currentItem !== mapPage) throw new Error("a tap on a place opened another page") })()
 js (function() { var m = mapPage.mapWidget; if (m.selectedIndex !== m.places.count - 1) throw new Error("the place was not selected: " + m.selectedIndex) })()
 shot 11-fosdem-map-selected
+
+# OpenAlt: links, floor plan and rooms with floors from the menu
+js app.pages.showRoot()
+wait 1000
+js conferenceListPage.openConference(conferenceListPage.conferenceAt(4).url)
+wait 2000
+shot 12-openalt-conference
+js (function() { var n = conferenceDetailPage.linksCount; if (n !== 4) throw new Error("OpenAlt links: " + n) })()
+js schedulePage.filter_favorites = false
+js schedulePage.filter_start = dataSource.data.days[0]
+js schedulePage.filter_end = dataSource.data.days[0] + 24 * 3600
+js schedulePage.updateFilter()
+js app.pages.push(schedulePage)
+wait 1500
+shot 13-openalt-schedule-grid
+js app.pages.pop()
+wait 500
+js app.pages.push(mapPage)
+wait 3000
+shot 14-openalt-map
+js app.pages.pop()
+wait 500
+js photoDetailPage.addr = "https://www.openalt.cz/2026/assets/images/openalt-map-v5.png"
+js app.pages.push(photoDetailPage)
+wait 3000
+shot 15-openalt-floor-plan
