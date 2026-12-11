@@ -6,6 +6,7 @@
 #include <QQuickWindow>
 #endif
 #include <QQuickView>
+#include <QQuickItem>
 #ifdef MER_EDITION_SAILFISH
 #include <QGuiApplication>
 #else
