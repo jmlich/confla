@@ -69,6 +69,7 @@ QtObject {
     property string iconPreferences: "preferences-system-symbolic"
     property string iconRefresh: "view-refresh-symbolic"
     property string iconSave: "document-save-symbolic"
+    property string iconHistory: "view-history"
     property string iconSearch: "edit-find-symbolic"
     property string iconShare: "emblem-shared-symbolic"
     property string iconStart: "media-playback-start-symbolic"
