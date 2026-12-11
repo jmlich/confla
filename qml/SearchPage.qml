@@ -5,11 +5,14 @@ import "functions.js" as F
 PageEmptyPL {
     id: page
     //% "Search"
-    title: qsTrId("search-page-header")
+    title: (placeName !== "") ? placeName : qsTrId("search-page-header")
 
     property alias query: searchField.text
     property int currentTime: Math.floor(new Date().getTime() / 1000)
     readonly property int resultCount: resultsModel.count
+    // a regular expression of room names from the map; empty searches all rooms
+    property string roomPattern: ""
+    property string placeName: ""
 
     onPageStatusActivating: updateResults()
     onPageStatusActive: searchField.forceActiveFocus()
@@ -41,7 +44,7 @@ PageEmptyPL {
         wrapMode: Text.Wrap
         color: styler.themeSecondaryColor
         font.pixelSize: styler.themeFontSizeMedium
-        visible: F.searchText(page.query).trim().length >= 2 && resultsModel.count === 0
+        visible: (page.roomPattern !== "" || F.searchText(page.query).trim().length >= 2) && resultsModel.count === 0
         //% "No talks found"
         text: qsTrId("search-page-no-results")
     }
@@ -105,18 +108,32 @@ PageEmptyPL {
         }
     }
 
+    function searchAll() {
+        roomPattern = "";
+        placeName = "";
+        app.pages.push(page);
+    }
+
+    function searchPlace(name, pattern) {
+        roomPattern = pattern;
+        placeName = name;
+        query = "";
+        app.pages.push(page);
+    }
+
     function updateResults() {
         currentTime = Math.floor(new Date().getTime() / 1000);
         resultsModel.clear();
-        if (F.searchText(query).trim().length < 2) {
+        if (roomPattern === "" && F.searchText(query).trim().length < 2) {
             return;
         }
 
+        var room = new RegExp("^(" + roomPattern + ")$");
         var events = schedulePage.events;
         var found = [];
         for (var i = 0; i < events.count; i++) {
             var item = events.get(i);
-            if (F.matchesSearch(item.search_text, query)) {
+            if ((roomPattern === "" || room.test(item.room)) && F.matchesSearch(item.search_text, query)) {
                 found.push(item);
             }
         }

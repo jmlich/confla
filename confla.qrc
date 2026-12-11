@@ -8,7 +8,6 @@
         <file>qml/MapPage.qml</file>
         <file>qml/PhotoDetailPage.qml</file>
         <file>qml/PinchMap.qml</file>
-        <file>qml/PlaceDetailPage.qml</file>
         <file>qml/RssItemDelegate.qml</file>
         <file>qml/ScheduleDelegate.qml</file>
         <file>qml/ScheduleGridDelegate.qml</file>

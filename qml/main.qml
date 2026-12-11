@@ -63,18 +63,6 @@ ApplicationWindowPL {
 
         MapPage {
             id: mapPage
-            onShowDetail: {
-                placesDetailPage.name = name;
-                placesDetailPage.description = description;
-                placesDetailPage.image = icon;
-                placesDetailPage.lat = lat;
-                placesDetailPage.lon = lon;
-                app.pages.push(placesDetailPage)
-            }
-        }
-
-        PlaceDetailPage {
-            id: placesDetailPage
         }
 
         PhotoDetailPage {
