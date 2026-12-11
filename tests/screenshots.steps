@@ -5,7 +5,7 @@ size 400 760
 wait 2000
 js conferenceListPage.showPastConferences = true
 js dataSource.updateUI()
-wait 500
+wait 4000
 shot 01-conference-list
 
 # FOSDEM: pentabarf XML
@@ -134,3 +134,22 @@ js photoDetailPage.addr = "https://www.openalt.cz/2026/assets/images/openalt-map
 js app.pages.push(photoDetailPage)
 wait 3000
 shot 15-openalt-floor-plan
+js app.pages.pop()
+wait 500
+
+# favorites, and avatars from the pretalx API (network)
+js (function(titles) { var s = dataSource.data.sessions; for (var i = 0; i < s.length; i++) if (titles.indexOf(s[i].title) !== -1) schedulePage.addToFavorites(String(s[i].session_id)); })(["Intro", "Jak funguje Unicode", "Redrose Linux"])
+js dataSource.download_pretalx_speakers("https://talks.openalt.cz/api/events/openalt-2026/speakers/", dataSource.data.url)
+wait 5000
+js (function() { if (schedulePage.favoritesModel.length !== 3) throw new Error("favorites: " + schedulePage.favoritesModel.length) })()
+js schedulePage.filter_favorites = true
+js schedulePage.updateFilter()
+js app.pages.push(schedulePage)
+wait 1500
+shot 16-openalt-favorites
+js app.pages.pop()
+wait 500
+js (function(title) { var d = dataSource.data; for (var i = 0; i < d.sessions.length; i++) { var s = d.sessions[i]; if (s.title !== title) continue; eventDetailPage.talkName = s.title; eventDetailPage.description = s.description; eventDetailPage.startTime = Qt.formatTime(new Date(s.event_start * 1000), "hh:mm"); eventDetailPage.endTime = Qt.formatTime(new Date(s.event_end * 1000), "hh:mm"); eventDetailPage.room = s.room; eventDetailPage.roomColor = s.room_color; eventDetailPage.tags = s.tags_str; eventDetailPage.session_id = s.session_id; eventDetailPage.inFavorites = true; eventDetailPage.um.clear(); var speakers = JSON.parse(s.speakers); for (var j = 0; j < speakers.length; j++) eventDetailPage.um.append(dataSource.getSpeakerDetail(speakers[j])); } })("Jak funguje Unicode")
+js app.pages.push(eventDetailPage)
+wait 3000
+shot 17-openalt-talk-avatars
