@@ -20,7 +20,7 @@
     </message>
     <message id="section-header-links">
         <location filename="../qml/ConferenceDetailPage.qml" line="127"/>
-        <location filename="../qml/EventDetailPage.qml" line="268"/>
+        <location filename="../qml/EventDetailPage.qml" line="289"/>
         <source>Links</source>
         <translation>Links</translation>
     </message>
@@ -56,17 +56,17 @@
         <translation>Confla</translation>
     </message>
     <message id="conference-list-page-menu-hide-past">
-        <location filename="../qml/ConferenceListPage.qml" line="18"/>
+        <location filename="../qml/ConferenceListPage.qml" line="19"/>
         <source>Hide past conferences</source>
         <translation>Vergangene Konferenzen ausblenden</translation>
     </message>
     <message id="conference-list-page-menu-show-past">
-        <location filename="../qml/ConferenceListPage.qml" line="20"/>
+        <location filename="../qml/ConferenceListPage.qml" line="21"/>
         <source>Show past conferences</source>
         <translation>Vergangene Konferenzen anzeigen</translation>
     </message>
     <message id="conference-list-page-list-is-empty">
-        <location filename="../qml/ConferenceListPage.qml" line="36"/>
+        <location filename="../qml/ConferenceListPage.qml" line="37"/>
         <source>List of conferences is empty</source>
         <translation>Die Konferenzliste ist leer</translation>
     </message>
@@ -76,27 +76,27 @@
         <translation>Vortrag</translation>
     </message>
     <message id="event-link-slides">
-        <location filename="../qml/EventDetailPage.qml" line="52"/>
+        <location filename="../qml/EventDetailPage.qml" line="55"/>
         <source>Slides</source>
         <translation>Folien</translation>
     </message>
     <message id="remove-from-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="232"/>
+        <location filename="../qml/EventDetailPage.qml" line="253"/>
         <source>Remove from favorites</source>
         <translation>Aus Favoriten entfernen</translation>
     </message>
     <message id="add-to-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="235"/>
+        <location filename="../qml/EventDetailPage.qml" line="256"/>
         <source>Add to favorites</source>
         <translation>Zu Favoriten hinzufügen</translation>
     </message>
     <message id="open-feedback-form">
-        <location filename="../qml/EventDetailPage.qml" line="252"/>
+        <location filename="../qml/EventDetailPage.qml" line="273"/>
         <source>Leave your feedback here</source>
         <translation>Feedback geben</translation>
     </message>
     <message id="event-talk-web-page">
-        <location filename="../qml/EventDetailPage.qml" line="281"/>
+        <location filename="../qml/EventDetailPage.qml" line="302"/>
         <source>Talk web page</source>
         <translation>Webseite des Vortrags</translation>
     </message>
@@ -158,6 +158,16 @@
         <source>Places</source>
         <translation>Orte</translation>
     </message>
+    <message id="map-place-talks">
+        <location filename="../qml/MapPage.qml" line="102"/>
+        <source>Talks here</source>
+        <translation>Vorträge hier</translation>
+    </message>
+    <message id="map-place-navigate">
+        <location filename="../qml/MapPage.qml" line="109"/>
+        <source>Navigate</source>
+        <translation>Navigieren</translation>
+    </message>
     <message id="photo-page-title">
         <location filename="../qml/PhotoDetailPage.qml" line="13"/>
         <source>Map</source>
@@ -214,12 +224,12 @@
         <translation>Suchen</translation>
     </message>
     <message id="search-page-placeholder">
-        <location filename="../qml/SearchPage.qml" line="26"/>
+        <location filename="../qml/SearchPage.qml" line="27"/>
         <source>Title, speaker, room or track</source>
         <translation>Titel, Sprecher, Raum oder Track</translation>
     </message>
     <message id="search-page-no-results">
-        <location filename="../qml/SearchPage.qml" line="49"/>
+        <location filename="../qml/SearchPage.qml" line="50"/>
         <source>No talks found</source>
         <translation>Keine Vorträge gefunden</translation>
     </message>
