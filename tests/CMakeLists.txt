@@ -5,7 +5,8 @@ add_executable(tst_qml qml/tst_qml.cpp ${CMAKE_SOURCE_DIR}/confla.qrc ${CMAKE_SO
 target_compile_definitions(tst_qml PRIVATE QUICK_TEST_SOURCE_DIR="${CMAKE_CURRENT_SOURCE_DIR}/qml"
     TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data" FLAVOR="${FLAVOR}")
 target_link_libraries(tst_qml PRIVATE Qt${QT_MAJOR}::Qml Qt${QT_MAJOR}::QuickTest)
-add_test(NAME tst_qml COMMAND tst_qml)
+# Text for the log, JUnit XML with one result per test function for CI
+add_test(NAME tst_qml COMMAND tst_qml -o -,txt -o ${CMAKE_CURRENT_BINARY_DIR}/tst_qml-junit.xml,junitxml)
 # The expected times are in UTC; the parser must not depend on the time zone of the phone.
 set_tests_properties(tst_qml PROPERTIES ENVIRONMENT "TZ=America/New_York;LC_ALL=C.UTF-8;QT_QPA_PLATFORM=offscreen")
 
