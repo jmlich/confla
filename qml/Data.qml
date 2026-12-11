@@ -415,6 +415,80 @@ Item {
                               })
     }
 
+    function xmlUnescape(text) {
+        return text.replace(/&(#x[0-9a-fA-F]+|#[0-9]+|lt|gt|amp|quot|apos);/g, function(all, entity) {
+            switch (entity) {
+            case "lt":
+                return "<"
+            case "gt":
+                return ">"
+            case "amp":
+                return "&"
+            case "quot":
+                return "\""
+            case "apos":
+                return "'"
+            }
+            var code = (entity.charAt(1) === "x") ? parseInt(entity.substring(2), 16) : parseInt(entity.substring(1), 10)
+            if (code > 0xFFFF) {
+                code -= 0x10000
+                return String.fromCharCode(0xD800 + (code >> 10), 0xDC00 + (code & 0x3FF))
+            }
+            return String.fromCharCode(code)
+        })
+    }
+
+    // Qt fills responseXML only for an XML content type, archive.fosdem.org sends application/octet-stream.
+    // Gives the parts of the DOM that xmlToJSON reads.
+    function parseXml(text) {
+        // XML parsers normalize the line ends
+        text = text.replace(/\r\n?/g, "\n")
+        var documentNode = { "nodeName": "#document", "nodeType": 9, "nodeValue": null, "childNodes": [] }
+        var stack = [documentNode]
+        // CDATA, comment, processing instruction, doctype, end tag, start tag, text
+        var tokens = /<!\[CDATA\[([\s\S]*?)\]\]>|<!--[\s\S]*?-->|<\?[\s\S]*?\?>|<!DOCTYPE[^>]*>|<\/([^\s>]+)\s*>|<([^\s>\/]+)((?:\s+[^\s=\/>]+\s*=\s*(?:"[^"]*"|'[^']*'))*)\s*(\/?)>|([^<]+)/g
+        var attributeTokens = /([^\s=]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g
+        var m
+        while ((m = tokens.exec(text)) !== null) {
+            var parent = stack[stack.length - 1]
+            if (m[1] !== undefined) {
+                parent.childNodes.push({ "nodeName": "#cdata-section", "nodeType": 4, "nodeValue": m[1], "childNodes": [] })
+            } else if (m[2] !== undefined) {
+                if (stack.length > 1) {
+                    stack.pop()
+                }
+            } else if (m[3] !== undefined) {
+                var node = { "nodeName": m[3], "nodeType": 1, "nodeValue": null, "childNodes": [], "attributes": [] }
+                var a
+                attributeTokens.lastIndex = 0
+                while ((a = attributeTokens.exec(m[4])) !== null) {
+                    node.attributes.push({ "nodeName": a[1], "nodeValue": xmlUnescape(a[2] !== undefined ? a[2] : a[3]) })
+                }
+                parent.childNodes.push(node)
+                if (m[5] !== "/") {
+                    stack.push(node)
+                }
+            } else if (m[6] !== undefined) {
+                parent.childNodes.push({ "nodeName": "#text", "nodeType": 3, "nodeValue": xmlUnescape(m[6]), "childNodes": [] })
+            }
+        }
+        for (var i = 0; i < documentNode.childNodes.length; i++) {
+            if (documentNode.childNodes[i].nodeType === 1) {
+                documentNode.documentElement = documentNode.childNodes[i]
+                break
+            }
+        }
+        return documentNode
+    }
+
+    // frab XML, also from servers without an XML content type
+    function parseSchedule(text, xml) {
+        if (!xml || !xml.documentElement) {
+            xml = parseXml(text)
+        }
+        return xmlToJSON(xml)
+    }
+
 
     function download_conference(conf_data) {
 
@@ -432,7 +506,7 @@ Item {
                     console.log("conferenceDetailPage.url " + conferenceDetailPage.url)
                     console.log("conf_data['url'] " + conf_data['url'])
                     // if (conferenceDetailPage.url === conf_data['url'] ) { // update UI only when showing same page
-                    var obj = JSON.parse(xmlToJSON(http.responseXML))
+                    var obj = JSON.parse(parseSchedule(http.responseText, http.responseXML))
                     for (var key in conf_data) {
                         obj[key] = conf_data[key]
                     }
