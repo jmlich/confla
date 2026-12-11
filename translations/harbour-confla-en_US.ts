@@ -24,13 +24,18 @@
         <source>Favorites</source>
         <translation>Favorites</translation>
     </message>
+    <message id="section-search">
+        <location filename="../qml/ConferenceDetailPage.qml" line="169"/>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="163"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="180"/>
         <source>Upcoming talks</source>
         <translation>Upcoming talks</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="208"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="225"/>
         <source>News</source>
         <translation>News</translation>
     </message>
@@ -164,23 +169,28 @@
         <source>Show as list</source>
         <translation>Show as list</translation>
     </message>
+    <message id="schedule-page-menu-search">
+        <location filename="../qml/SchedulePage.qml" line="34"/>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
     <message id="event-detail-title">
         <location filename="../qml/EventDetailPage.qml" line="8"/>
         <source>Talk</source>
         <translation>Talk</translation>
     </message>
     <message id="remove-from-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="204"/>
+        <location filename="../qml/EventDetailPage.qml" line="209"/>
         <source>Remove from favorites</source>
         <translation>Remove from favorites</translation>
     </message>
     <message id="add-to-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="207"/>
+        <location filename="../qml/EventDetailPage.qml" line="212"/>
         <source>Add to favorites</source>
         <translation>Add to favorites</translation>
     </message>
     <message id="open-feedback-form">
-        <location filename="../qml/EventDetailPage.qml" line="224"/>
+        <location filename="../qml/EventDetailPage.qml" line="229"/>
         <source>Leave your feedback here</source>
         <translation>Leave your feedback here</translation>
     </message>
@@ -189,6 +199,21 @@
         <source>List of conferences is empty</source>
         <oldsource>List of conferences is not present in cache</oldsource>
         <translation>List of conferences is empty</translation>
+    </message>
+    <message id="search-page-header">
+        <location filename="../qml/SearchPage.qml" line="8"/>
+        <source>Search</source>
+        <translation>Search</translation>
+    </message>
+    <message id="search-page-placeholder">
+        <location filename="../qml/SearchPage.qml" line="23"/>
+        <source>Title, speaker, room or track</source>
+        <translation>Title, speaker, room or track</translation>
+    </message>
+    <message id="search-page-no-results">
+        <location filename="../qml/SearchPage.qml" line="46"/>
+        <source>No talks found</source>
+        <translation>No talks found</translation>
     </message>
 </context>
 </TS>

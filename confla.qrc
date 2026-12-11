@@ -13,6 +13,7 @@
         <file>qml/ScheduleDelegate.qml</file>
         <file>qml/ScheduleGridDelegate.qml</file>
         <file>qml/SchedulePage.qml</file>
+        <file>qml/SearchPage.qml</file>
         <file>qml/SectionHeader.qml</file>
         <file>qml/functions.js</file>
         <file>qml/images/blank_boy.png</file>
