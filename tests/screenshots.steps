@@ -97,3 +97,14 @@ js (function() { var n = searchPage.resultCount; if (n !== 1) throw new Error("s
 js searchPage.query = "AW1.120"
 js searchPage.updateResults()
 js (function() { var n = searchPage.resultCount; if (n !== 4) throw new Error("search for a room found " + n) })()
+
+# a tap on a place only selects it, as PinchMap does on a tap; its row shows Details and Navigate
+js app.pages.showRoot()
+wait 1000
+js app.pages.push(mapPage)
+wait 3000
+js (function() { var m = mapPage.mapWidget; var i = m.places.count - 1; var p = m.places.get(i); m.selectedIndex = i; m.mapItemClicked(p.name, p.description, p.icon, p.lat, p.lon) })()
+wait 1000
+js (function() { if (app.pages.currentItem !== mapPage) throw new Error("a tap on a place opened another page") })()
+js (function() { var m = mapPage.mapWidget; if (m.selectedIndex !== m.places.count - 1) throw new Error("the place was not selected: " + m.selectedIndex) })()
+shot 11-fosdem-map-selected

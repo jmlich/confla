@@ -120,6 +120,16 @@
         <source>Places</source>
         <translation>Místa</translation>
     </message>
+    <message id="map-place-details">
+        <location filename="../qml/MapPage.qml" line="96"/>
+        <source>Details</source>
+        <translation>Podrobnosti</translation>
+    </message>
+    <message id="map-place-navigate">
+        <location filename="../qml/MapPage.qml" line="103"/>
+        <source>Navigate</source>
+        <translation>Navigovat</translation>
+    </message>
     <message id="image-status-ready">
         <location filename="../qml/PinchMap.qml" line="335"/>
         <source>Ready</source>
@@ -151,12 +161,11 @@
         <translation>Místo</translation>
     </message>
     <message id="show-on-map">
-        <location filename="../qml/PlaceDetailPage.qml" line="101"/>
         <source>Show on Map</source>
-        <translation>Ukázat na mapě</translation>
+        <translation type="vanished">Ukázat na mapě</translation>
     </message>
     <message id="navigate-to">
-        <location filename="../qml/PlaceDetailPage.qml" line="115"/>
+        <location filename="../qml/PlaceDetailPage.qml" line="99"/>
         <source>Navigate to</source>
         <translation>Navigovat do</translation>
     </message>

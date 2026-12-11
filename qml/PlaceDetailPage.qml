@@ -11,8 +11,6 @@ PagePL {
     property double lat
     property double lon
 
-    signal showOnMap();
-
 
     Item {
         width: page.width
@@ -93,23 +91,9 @@ PagePL {
         }
 
         ButtonPL {
-            id: showOnMapButton
-            anchors.topMargin: styler.themePaddingLarge
-            anchors.top: description_label.bottom
-            anchors.horizontalCenter: parent.horizontalCenter
-            //% "Show on Map"
-            text: qsTrId("show-on-map")
-
-            onClicked: {
-                showOnMap();
-            }
-
-        }
-
-        ButtonPL {
             id: navigateToButton
             anchors.topMargin: styler.themePaddingLarge
-            anchors.top: showOnMapButton.bottom
+            anchors.top: description_label.bottom
             anchors.horizontalCenter: parent.horizontalCenter
             //% "Navigate to"
             text: qsTrId("navigate-to")
