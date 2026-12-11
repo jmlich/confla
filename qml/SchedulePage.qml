@@ -56,9 +56,12 @@ PageEmptyPL {
     property int slot_first: filter_start;
     property int slot_last: filter_end;
     property int slot_length: 1800; // time in seconds
-    property int slot_height: 0.8*dpiy;
-    property int slot_width: 4*dpix;
-    property int header_width: 0.8*dpix;
+    // pinch or Ctrl + mouse wheel, saved in the settings
+    property real zoom: 1
+    property int slot_height: 0.8*dpiy*zoom;
+    property int slot_width: 4*dpix*zoom;
+    property int header_width: 0.8*dpix*zoom;
+    property int header_font_size: Math.round(styler.themeFontSizeExtraSmall * zoom)
 
     property int slot_count: Math.ceil((slot_last - slot_first)/slot_length);
 
@@ -109,7 +112,7 @@ PageEmptyPL {
                 Text {
                     anchors.centerIn: parent;
                     text: model.name;
-                    font.pixelSize: styler.themeFontSizeExtraSmall;
+                    font.pixelSize: header_font_size;
                     color: styler.themeSecondaryColor
                 }
             }
@@ -128,13 +131,14 @@ PageEmptyPL {
                 Text {
                     anchors.centerIn: parent;
                     text: F.format_time(model.event_start);
-                    font.pixelSize: styler.themeFontSizeExtraSmall;
+                    font.pixelSize: header_font_size;
                     color: styler.themeSecondaryColor
                 }
             }
         }
 
         Repeater {
+            id: talkRepeater
             model: filteredEventModel
             delegate: ScheduleGridDelegate {
                 x: header_width + slot_width * roomToIndex(model.room_short)
@@ -151,6 +155,7 @@ PageEmptyPL {
                 title: model.title
                 currentTimestamp: currentTime;
                 inFavorites: isInFavorites(model.session_id);
+                fontScale: zoom
 
 
                 onClicked: {
@@ -205,10 +210,82 @@ PageEmptyPL {
                     id: nowLabel
                     anchors.centerIn: parent
                     text: F.format_time(currentTime)
-                    font.pixelSize: styler.themeFontSizeExtraSmall
+                    font.pixelSize: header_font_size
                     color: F.textColorOn(parent.color)
                 }
             }
+        }
+
+        // touch: one finger flicks the grid or taps a talk, two fingers zoom; the mouse goes to the talks
+        MultiPointTouchArea {
+            id: touchArea
+            z: 2
+            width: Math.max(gridView.contentWidth, gridView.width)
+            height: Math.max(gridView.contentHeight, gridView.height)
+            mouseEnabled: false
+            maximumTouchPoints: 2
+
+            property int pointCount: 0
+            property bool tap: false
+            property real startZoom: 1
+            property real startDistance: 1
+
+            onPressed: tap = (pointCount === 0 && touchPoints.length === 1)
+            onCanceled: {
+                tap = false;
+                if (pointCount === 2) {
+                    endPinch();
+                }
+                pointCount = 0;
+            }
+            onReleased: {
+                if (tap) {
+                    var talk = talkAt(touchPoints[0].x, touchPoints[0].y);
+                    if (talk !== null) {
+                        talk.clicked();
+                    }
+                }
+                tap = false;
+            }
+            onTouchUpdated: {
+                if (touchPoints.length === 2) {
+                    var a = touchPoints[0];
+                    var b = touchPoints[1];
+                    var distance = Math.max(1, Math.sqrt((a.x - b.x) * (a.x - b.x) + (a.y - b.y) * (a.y - b.y)));
+                    if (pointCount !== 2) {
+                        tap = false;
+                        startZoom = zoom;
+                        startDistance = distance;
+                        gridView.interactive = false;
+                    } else {
+                        setZoom(startZoom * distance / startDistance, (a.x + b.x) / 2 - gridView.contentX,
+                                (a.y + b.y) / 2 - gridView.contentY);
+                    }
+                } else if (pointCount === 2) {
+                    endPinch();
+                }
+                pointCount = touchPoints.length;
+            }
+
+            function endPinch() {
+                gridView.interactive = true;
+                gridView.returnToBounds();
+                saveZoom();
+            }
+        }
+    }
+
+    MouseArea {
+        anchors.fill: gridView
+        visible: gridView.visible
+        acceptedButtons: Qt.NoButton
+        onWheel: {
+            if (!(wheel.modifiers & Qt.ControlModifier)) {
+                wheel.accepted = false;
+                return;
+            }
+            setZoom(zoom * Math.pow(1.1, wheel.angleDelta.y / 120), wheel.x, wheel.y);
+            saveZoom();
         }
     }
 
@@ -476,6 +553,38 @@ PageEmptyPL {
 
     }
 
+
+    function talkAt(x, y) {
+        for (var i = 0; i < talkRepeater.count; i++) {
+            var talk = talkRepeater.itemAt(i);
+            if (x >= talk.x && x < talk.x + talk.width && y >= talk.y && y < talk.y + talk.height) {
+                return talk;
+            }
+        }
+        return null;
+    }
+
+    // keeps the point x, y of the grid view in place
+    function setZoom(value, x, y) {
+        var newZoom = Math.max(0.5, Math.min(3, value));
+        var factor = newZoom / zoom;
+        var newX = (gridView.contentX + x) * factor - x;
+        var newY = (gridView.contentY + y) * factor - y;
+        zoom = newZoom;
+        gridView.contentX = Math.max(0, Math.min(newX, gridView.contentWidth - gridView.width));
+        gridView.contentY = Math.max(0, Math.min(newY, gridView.contentHeight - gridView.height));
+    }
+
+    function saveZoom() {
+        dataSource.configSet("schedule_zoom", String(zoom));
+    }
+
+    Component.onCompleted: {
+        var saved = parseFloat(dataSource.configGet("schedule_zoom", "1"));
+        if (saved >= 0.5 && saved <= 3) {
+            zoom = saved;
+        }
+    }
 
     function updateCurrentTime() {
         currentTime = (fixedTime > 0) ? fixedTime : Math.floor(new Date().getTime()/1000);
