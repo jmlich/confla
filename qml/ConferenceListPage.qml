@@ -19,6 +19,7 @@ PageListPL {
                       qsTrId("conference-list-page-menu-hide-past") :
                       //% "Show past conferences"
                       qsTrId("conference-list-page-menu-show-past")
+            iconSource: styler.iconHistory
             onClicked: {
                 page.showPastConferences = !page.showPastConferences
                 dataSource.configSet("show_past_conferences", page.showPastConferences ? "true" : "false")

@@ -71,6 +71,7 @@ QtObject {
     property string iconPreferences: "image://theme/icon-m-developer-mode"
     property string iconRefresh: "image://theme/icon-m-refresh"
     property string iconSave: "image://theme/icon-m-acknowledge"
+    property string iconHistory: "image://theme/icon-m-history"
     property string iconSearch: "image://theme/icon-m-search"
     property string iconShare: "image://theme/icon-m-share"
     property string iconStart: "image://theme/icon-m-play"
