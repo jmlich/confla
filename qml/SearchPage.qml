@@ -8,7 +8,8 @@ PageEmptyPL {
     title: (placeName !== "") ? placeName : qsTrId("search-page-header")
 
     property alias query: searchField.text
-    property int currentTime: Math.floor(new Date().getTime() / 1000)
+    // the time of the schedule page, which tests can fix
+    readonly property int currentTime: schedulePage.currentTime
     readonly property int resultCount: resultsModel.count
     // a regular expression of room names from the map; empty searches all rooms
     property string roomPattern: ""
@@ -122,7 +123,7 @@ PageEmptyPL {
     }
 
     function updateResults() {
-        currentTime = Math.floor(new Date().getTime() / 1000);
+        schedulePage.updateCurrentTime();
         resultsModel.clear();
         if (roomPattern === "" && F.searchText(query).trim().length < 2) {
             return;
