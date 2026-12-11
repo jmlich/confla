@@ -20,9 +20,9 @@ Choose the platform with `FLAVOR`: `kirigami`, `uuitk` (Ubuntu Touch), `silica` 
 `qtcontrols`. The `kirigami` flavor builds with Qt 6 and Kirigami 6; the other flavors build with Qt 5.
 
 ```
-mkdir build && cd build
-cmake -DFLAVOR=kirigami ..
-make
+cmake .. -G Ninja -DFLAVOR=kirigami -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON
+cmake --build .
+ctest --output-on-failure
 ```
 
 For Ubuntu Touch, run `clickable build`.
