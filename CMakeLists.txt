@@ -160,5 +160,12 @@ install(FILES "icons/scalable/harbour-confla.svg"
 #install(FILES "harbour-confla.appdata.xml"
 #    DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/metainfo")
 
+# Off by default, so that the packages do not need the Qt Test modules.
+option(BUILD_TESTING "Build the tests" OFF)
+if(BUILD_TESTING)
+    enable_testing()
+    add_subdirectory(tests)
+endif()
+
 file(WRITE "${CMAKE_BINARY_DIR}/QtCreatorDeployment.txt"
     "${CMAKE_INSTALL_PREFIX}\n${CMAKE_BINARY_DIR}/harbour-confla:bin\n")

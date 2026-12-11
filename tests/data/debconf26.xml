@@ -1,0 +1,832 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<schedule>
+  <generator name="wafer" version="0.16.1" />
+  <version />
+  <conference>
+    <title>DebConf26</title>
+      
+        
+          <start>2026-07-13</start>
+        
+        
+          <end>2026-07-26</end>
+        
+        <days>13</days>
+      
+    <timeslot_duration>00:15</timeslot_duration>
+    <base_url>https://debconf26.debconf.org</base_url>
+    <time_zone_name>America/Argentina/Cordoba</time_zone_name>
+    <acronym>debconf26</acronym>
+  </conference>
+  
+    <day date="2026-07-13" start="2026-07-13T06:00:00+00:00" end="2026-07-14T05:59:59+00:00" index="1">
+      
+        <room name="Elsewhere">
+          
+            
+              
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  <event id="73" guid="5f063f51-077b-d23b-72f8-d19a722dbe26">
+                    <date>2026-07-13T15:00:00+00:00</date>
+                    <start>12:00</start>
+                    
+                      <duration>02:00</duration>
+                    
+                    <room>Elsewhere</room>
+                    <track>No Track</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-73-lunch</slug>
+                    
+                      <title>Lunch</title>
+                      <type />
+                      
+                        <description />
+                      
+                      <recording>
+                        <optout>true</optout>
+                      </recording>
+                    
+                    <url>https://debconf26.debconf.org/schedule/lunch/</url>
+                  </event>
+                
+              
+            
+          
+            
+              
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+    </day>
+  
+    <day date="2026-07-14" start="2026-07-14T06:00:00+00:00" end="2026-07-15T05:59:59+00:00" index="2">
+      
+        <room name="Elsewhere">
+          
+            
+              
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  <event id="75" guid="c9826567-9df9-9928-aa65-ae7bc34e2dc7">
+                    <date>2026-07-14T15:00:00+00:00</date>
+                    <start>12:00</start>
+                    
+                      <duration>02:00</duration>
+                    
+                    <room>Elsewhere</room>
+                    <track>No Track</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-75-lunch</slug>
+                    
+                      <title>Lunch</title>
+                      <type />
+                      
+                        <description />
+                      
+                      <recording>
+                        <optout>true</optout>
+                      </recording>
+                    
+                    <url>https://debconf26.debconf.org/schedule/lunch/</url>
+                  </event>
+                
+              
+            
+          
+            
+              
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+    </day>
+  
+    <day date="2026-07-15" start="2026-07-15T06:00:00+00:00" end="2026-07-16T05:59:59+00:00" index="3">
+      
+        <room name="Elsewhere">
+          
+            
+              
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  <event id="77" guid="8b70466b-3cf3-3a29-8232-4c1623fab594">
+                    <date>2026-07-15T15:00:00+00:00</date>
+                    <start>12:00</start>
+                    
+                      <duration>02:00</duration>
+                    
+                    <room>Elsewhere</room>
+                    <track>No Track</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-77-lunch</slug>
+                    
+                      <title>Lunch</title>
+                      <type />
+                      
+                        <description />
+                      
+                      <recording>
+                        <optout>true</optout>
+                      </recording>
+                    
+                    <url>https://debconf26.debconf.org/schedule/lunch/</url>
+                  </event>
+                
+              
+            
+          
+            
+              
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+    </day>
+  
+    <day date="2026-07-16" start="2026-07-16T06:00:00+00:00" end="2026-07-17T05:59:59+00:00" index="4">
+      
+        <room name="Elsewhere">
+          
+            
+              
+              
+                
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  <event id="79" guid="c03d6aac-5ebb-e07a-1327-2b4bfb111952">
+                    <date>2026-07-16T15:00:00+00:00</date>
+                    <start>12:00</start>
+                    
+                      <duration>02:00</duration>
+                    
+                    <room>Elsewhere</room>
+                    <track>No Track</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-79-lunch</slug>
+                    
+                      <title>Lunch</title>
+                      <type />
+                      
+                        <description />
+                      
+                      <recording>
+                        <optout>true</optout>
+                      </recording>
+                    
+                    <url>https://debconf26.debconf.org/schedule/lunch/</url>
+                  </event>
+                
+              
+                
+              
+            
+          
+            
+              
+              
+                
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+        </day>
+  
+    <day date="2026-07-17" start="2026-07-17T06:00:00+00:00" end="2026-07-18T05:59:59+00:00" index="5">
+      
+        <room name="Elsewhere">
+          
+            
+              
+              
+                
+                  
+                  <event id="378" guid="fb124990-82eb-4dbc-ca80-e60773a9a528">
+                    <date>2026-07-17T13:00:00+00:00</date>
+                    <start>10:00</start>
+                    
+                      <duration>02:00</duration>
+                    
+                    <room>Elsewhere</room>
+                    <track>No Track</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-378-debian-debconf-for-newcomers</slug>
+                    
+                      <title>Debian &amp; Debconf for newcomers</title>
+                      <type />
+                      
+                        <description />
+                      
+                      <recording>
+                        <optout>true</optout>
+                      </recording>
+                    
+                    <url>https://debconf26.debconf.org/schedule/debian-debconf-for-newcomers/</url>
+                  </event>
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+    </day>
+  
+    <day date="2026-07-18" start="2026-07-18T06:00:00+00:00" end="2026-07-19T05:59:59+00:00" index="6">
+      
+        <room name="Elsewhere">
+          
+            
+              
+              
+                
+                  
+                  <event id="384" guid="bdc6a99d-3cd0-480c-3af7-933a085ae473">
+                    <date>2026-07-18T13:00:00+00:00</date>
+                    <start>10:00</start>
+                    
+                      <duration>02:00</duration>
+                    
+                    <room>Elsewhere</room>
+                    <track>No Track</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-384-debian-debconf-for-newcomers</slug>
+                    
+                      <title>Debian &amp; Debconf for newcomers</title>
+                      <type />
+                      
+                        <description />
+                      
+                      <recording>
+                        <optout>true</optout>
+                      </recording>
+                    
+                    <url>https://debconf26.debconf.org/schedule/debian-debconf-for-newcomers/</url>
+                  </event>
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+    </day>
+  
+    <day date="2026-07-19" start="2026-07-19T06:00:00+00:00" end="2026-07-20T05:59:59+00:00" index="7">
+      
+        <room name="Elsewhere">
+          
+            
+              
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  <event id="85" guid="f69daf03-51de-cf6e-c26a-8d3b4cf92f8a">
+                    <date>2026-07-19T15:00:00+00:00</date>
+                    <start>12:00</start>
+                    
+                      <duration>02:00</duration>
+                    
+                    <room>Elsewhere</room>
+                    <track>No Track</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-85-lunch</slug>
+                    
+                      <title>Lunch</title>
+                      <type />
+                      
+                        <description />
+                      
+                      <recording>
+                        <optout>true</optout>
+                      </recording>
+                    
+                    <url>https://debconf26.debconf.org/schedule/lunch/</url>
+                  </event>
+                
+              
+            
+          
+            
+              
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+    </day>
+  
+    <day date="2026-07-20" start="2026-07-20T06:00:00+00:00" end="2026-07-21T05:59:59+00:00" index="8">
+      
+        <room name="Aula Magna - FADU">
+          
+            
+              
+              
+                
+                  
+                  <event id="122" guid="1f39d991-0cde-98d0-73fa-59f1eff05bc4">
+                    <date>2026-07-20T13:00:00+00:00</date>
+                    <start>10:00</start>
+                    
+                      <duration>00:20</duration>
+                    
+                    <room>Aula Magna - FADU</room>
+                    <track>Introduction to Free Software &amp; Debian</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-122-welcome-to-debconf-26</slug>
+                    
+                      
+                        <title>Welcome to DebConf 26!</title>
+                        
+                        
+                        
+                          <description>The DebConf organisation team welcomes you to the 27th edition of the yearly Debian community conference!</description>
+                        
+                        <type>Short talk (20 minutes)</type>
+                        <persons>
+                          
+                            
+                            
+                              <person id="4">Leonardo Martinez</person>
+                            
+                          
+                            
+                            
+                              <person id="44">Santiago Ruano Rincón</person>
+                            
+                          
+                            
+                            
+                              <person id="40">Martin bayo</person>
+                            
+                          
+                            
+                            
+                              <person id="49">Gunnar Wolf</person>
+                            
+                          
+                            
+                            
+                              <person id="42">Pablo Gonzalez</person>
+                            
+                          
+                            
+                            
+                              <person id="47">Mariano Kunte</person>
+                            
+                          
+                            
+                            
+                              <person id="115">Emmanuel Arias</person>
+                            
+                          
+                        </persons>
+                        <recording>
+                          
+                            <optout>false</optout>
+                            <license>DebConf Video License (MIT-like)</license>
+                          
+                        </recording>
+                      
+                    
+                    <url>https://debconf26.debconf.org/talks/113-welcome-to-debconf-26/</url>
+                  </event>
+                
+              
+                
+              
+                
+              
+                
+              
+                
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+        </day>
+  
+    <day date="2026-07-21" start="2026-07-21T06:00:00+00:00" end="2026-07-22T05:59:59+00:00" index="9">
+      
+        <room name="Aula Magna - FADU">
+          
+            
+              
+              
+                
+                  
+                  <event id="252" guid="e0b87e06-1841-4e3a-a0bd-e720f0284672">
+                    <date>2026-07-21T13:00:00+00:00</date>
+                    <start>10:00</start>
+                    
+                      <duration>00:20</duration>
+                    
+                    <room>Aula Magna - FADU</room>
+                    <track>Human Factors</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-252-whats-not-in-the-readme-soft-skills-for-contributors</slug>
+                    
+                      
+                        <title>What's not in the README: Soft Skills for Contributors</title>
+                        
+                        
+                        
+                          <type>Long talk (45 minutes)</type>
+                        <persons>
+                          
+                            
+                            
+                              <person id="45">Daniel Lenharo de Souza</person>
+                            
+                          
+                        </persons>
+                        <recording>
+                          
+                            <optout>false</optout>
+                            <license>DebConf Video License (MIT-like)</license>
+                          
+                        </recording>
+                      
+                    
+                    <url>https://debconf26.debconf.org/talks/38-whats-not-in-the-readme-soft-skills-for-contributors/</url>
+                  </event>
+                
+              
+                
+              
+                
+              
+                
+              
+                
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+        </day>
+  
+    <day date="2026-07-22" start="2026-07-22T06:00:00+00:00" end="2026-07-23T05:59:59+00:00" index="10">
+      
+        <room name="Aula Magna - FADU">
+          
+            
+          
+            
+          
+        </room>
+      
+        </day>
+  
+    <day date="2026-07-23" start="2026-07-23T06:00:00+00:00" end="2026-07-24T05:59:59+00:00" index="11">
+      
+        <room name="Aula Magna - FADU">
+          
+            
+              
+              
+                
+              
+                
+                  
+                  <event id="329" guid="3fe94e8b-8427-3ddf-5afb-d18b715e2ed2">
+                    <date>2026-07-23T13:00:00+00:00</date>
+                    <start>10:00</start>
+                    
+                      <duration>00:45</duration>
+                    
+                    <room>Aula Magna - FADU</room>
+                    <track>Artificial intelligence &amp; Debian</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-329-edge-machine-learning-en-pequenos-dispositivos-con-debian</slug>
+                    
+                      
+                        <title>Edge Machine Learning en pequeños dispositivos con Debian</title>
+                        
+                        
+                        
+                          <type>Long talk (45 minutes)</type>
+                        <persons>
+                          
+                            
+                            
+                              <person id="229">Roni Bandini</person>
+                            
+                          
+                        </persons>
+                        <recording>
+                          
+                            <optout>false</optout>
+                            <license>DebConf Video License (MIT-like)</license>
+                          
+                        </recording>
+                      
+                    
+                    <url>https://debconf26.debconf.org/talks/23-edge-machine-learning-en-pequenos-dispositivos-con-debian/</url>
+                  </event>
+                
+              
+                
+              
+                
+              
+                
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+        </day>
+  
+    <day date="2026-07-24" start="2026-07-24T06:00:00+00:00" end="2026-07-25T05:59:59+00:00" index="12">
+      
+        <room name="Aula Magna - FADU">
+          
+            
+              
+              
+                
+                  
+                  <event id="177" guid="d6fda291-9149-0c3b-1453-7a82fbdc2c62">
+                    <date>2026-07-24T13:00:00+00:00</date>
+                    <start>10:00</start>
+                    
+                      <duration>00:20</duration>
+                    
+                    <room>Aula Magna - FADU</room>
+                    <track>Introduction to Free Software &amp; Debian</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-177-abstraction-leaks-why-understanding-linux-internals-still-matters</slug>
+                    
+                      
+                        <title>Abstraction Leaks: Why Understanding Linux Internals Still Matters</title>
+                        
+                        
+                        
+                          <type>Short talk (20 minutes)</type>
+                        <persons>
+                          
+                            
+                            
+                              <person id="358">Valentin Torassa Colombero</person>
+                            
+                          
+                        </persons>
+                        <recording>
+                          
+                            <optout>false</optout>
+                            <license>DebConf Video License (MIT-like)</license>
+                          
+                        </recording>
+                      
+                    
+                    <url>https://debconf26.debconf.org/talks/75-abstraction-leaks-why-understanding-linux-internals-still-matters/</url>
+                  </event>
+                
+              
+                
+              
+                
+              
+                
+              
+                
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+        </day>
+  
+    <day date="2026-07-25" start="2026-07-25T06:00:00+00:00" end="2026-07-26T05:59:59+00:00" index="13">
+      
+        <room name="Aula Magna - FADU">
+          
+            
+              
+              
+                
+              
+                
+              
+                
+              
+                
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  <event id="183" guid="8e7fc663-4b97-57d7-3bd5-b6cf6ce64f33">
+                    <date>2026-07-25T14:00:00+00:00</date>
+                    <start>11:00</start>
+                    
+                      <duration>00:20</duration>
+                    
+                    <room>Aula Magna - FADU</room>
+                    <track>Introduction to Free Software &amp; Debian</track>
+                    
+                    
+                    <abstract />
+                    <subtitle />
+                    <slug>debconf26-183-chicken-egg-or-gomod-solving-go-circular-build-dependencies-in-debian</slug>
+                    
+                      
+                        <title>Chicken, Egg, or go.mod? Solving Go Circular Build-Dependencies in Debian</title>
+                        
+                        
+                        
+                          <type>Short talk (20 minutes)</type>
+                        <persons>
+                          
+                            
+                            
+                              <person id="23">Andrew Lee</person>
+                            
+                          
+                        </persons>
+                        <recording>
+                          
+                            <optout>false</optout>
+                            <license>DebConf Video License (MIT-like)</license>
+                          
+                        </recording>
+                      
+                    
+                    <url>https://debconf26.debconf.org/talks/88-chicken-egg-or-gomod-solving-go-circular-build-dependencies-in-debian/</url>
+                  </event>
+                
+              
+                
+              
+                
+              
+                
+              
+            
+          
+            
+              
+              
+                
+                  
+                  </room>
+      
+        </day>
+  
+</schedule>
