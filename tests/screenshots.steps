@@ -1,0 +1,76 @@
+# Screenshot steps for the UI, see src/screenshotsteps.h.
+# The menu in tests/data lists samples of FOSDEM 2026, 40C3, Bratislava OpenCamp 2026 and PyCon FR 2026.
+# Only the map needs the network, for the OpenStreetMap tiles.
+size 400 760
+wait 2000
+js conferenceListPage.showPastConferences = true
+js dataSource.updateUI()
+wait 500
+shot 01-conference-list
+
+# FOSDEM: pentabarf XML
+js conferenceListPage.openConference(conferenceListPage.conferenceAt(0).url)
+wait 2000
+shot 02-fosdem-conference
+
+# as the button of the first day
+js schedulePage.filter_favorites = false
+js schedulePage.filter_start = dataSource.data.days[0]
+js schedulePage.filter_end = dataSource.data.days[0] + 24 * 3600
+js schedulePage.updateFilter()
+js app.pages.push(schedulePage)
+wait 1500
+shot 03-fosdem-schedule-grid
+js app.pages.pop()
+wait 500
+
+# HTML abstract, speaker biography from the separate list of persons.
+# As the talk in the conference page; its reload() keeps speakers as JSON text for the ListModel.
+js (function(title) { var d = dataSource.data; for (var i = 0; i < d.sessions.length; i++) { var s = d.sessions[i]; if (s.title !== title) continue; eventDetailPage.talkName = s.title; eventDetailPage.description = s.description; eventDetailPage.startTime = Qt.formatTime(new Date(s.event_start * 1000), "hh:mm"); eventDetailPage.endTime = Qt.formatTime(new Date(s.event_end * 1000), "hh:mm"); eventDetailPage.room = s.room; eventDetailPage.roomColor = s.room_color; eventDetailPage.tags = s.tags_str; eventDetailPage.session_id = s.session_id; eventDetailPage.um.clear(); var speakers = JSON.parse(s.speakers); for (var j = 0; j < speakers.length; j++) eventDetailPage.um.append(dataSource.getSpeakerDetail(speakers[j])); } })("Welcome to FOSDEM 2026")
+js app.pages.push(eventDetailPage)
+wait 1500
+shot 04-fosdem-talk-html
+js app.pages.pop()
+wait 500
+
+# AW building and H.* have the same location in the menu
+js app.pages.push(mapPage)
+wait 3000
+shot 05-fosdem-map
+js app.pages.showRoot()
+wait 1000
+
+# 40C3: frab XML with events after midnight
+js conferenceListPage.openConference(conferenceListPage.conferenceAt(1).url)
+wait 2000
+js schedulePage.filter_favorites = false
+js schedulePage.filter_start = dataSource.data.days[0]
+js schedulePage.filter_end = dataSource.data.days[0] + 24 * 3600
+js schedulePage.updateFilter()
+js app.pages.push(schedulePage)
+wait 1500
+shot 06-40c3-schedule-grid
+js app.pages.showRoot()
+wait 1000
+
+# Bratislava OpenCamp: pretalx with Markdown and without tracks
+js conferenceListPage.openConference(conferenceListPage.conferenceAt(2).url)
+wait 2000
+js (function(title) { var d = dataSource.data; for (var i = 0; i < d.sessions.length; i++) { var s = d.sessions[i]; if (s.title !== title) continue; eventDetailPage.talkName = s.title; eventDetailPage.description = s.description; eventDetailPage.startTime = Qt.formatTime(new Date(s.event_start * 1000), "hh:mm"); eventDetailPage.endTime = Qt.formatTime(new Date(s.event_end * 1000), "hh:mm"); eventDetailPage.room = s.room; eventDetailPage.roomColor = s.room_color; eventDetailPage.tags = s.tags_str; eventDetailPage.session_id = s.session_id; eventDetailPage.um.clear(); var speakers = JSON.parse(s.speakers); for (var j = 0; j < speakers.length; j++) eventDetailPage.um.append(dataSource.getSpeakerDetail(speakers[j])); } })("Otvorený svet smart hodiniek")
+js app.pages.push(eventDetailPage)
+wait 1500
+shot 07-opencamp-talk-markdown
+js app.pages.showRoot()
+wait 1000
+
+# PyCon FR: iCalendar
+js conferenceListPage.openConference(conferenceListPage.conferenceAt(3).url)
+wait 2000
+shot 08-pyconfr-conference
+js schedulePage.filter_favorites = false
+js schedulePage.filter_start = dataSource.data.days[0]
+js schedulePage.filter_end = dataSource.data.days[0] + 24 * 3600
+js schedulePage.updateFilter()
+js app.pages.push(schedulePage)
+wait 1500
+shot 09-pyconfr-schedule-grid
