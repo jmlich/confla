@@ -8,6 +8,9 @@ PageEmptyPL {
 //    allowedOrientations: Orientation.All
 
     property alias addr: imageItem.source
+    // Kirigami shows the header with the back button only for a page with a title
+    //% "Map"
+    title: qsTrId("photo-page-title")
 
 
 //    BusyIndicator {
@@ -130,6 +133,11 @@ PageEmptyPL {
 
             MouseArea {
                 anchors.fill: parent;
+                onWheel: {
+                    var factor = (wheel.angleDelta.y > 0) ? 1.25 : 0.8;
+                    imageItem.scale = Math.max(pinchArea.minScale, Math.min(pinchArea.maxScale, imageItem.scale * factor));
+                    imageFlickable.returnToBounds()
+                }
                 onClicked: {
                     var targetScale = 0.5*(pinchArea.maxScale-pinchArea.minScale) + pinchArea.minScale
                     bounceBackAnimation.to = (( imageItem.scale-pinchArea.minScale) > 0.5) ? pinchArea.minScale : targetScale;

@@ -145,6 +145,7 @@ PagePL {
                 onClicked: {
                     // venue maps open in the photo viewer, the rest in the browser
                     if (model.type.indexOf("image/") === 0) {
+                        photoDetailPage.title = model.title;
                         photoDetailPage.addr = model.url;
                         app.pages.push(photoDetailPage)
                     } else {
