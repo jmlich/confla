@@ -5,7 +5,7 @@ import "functions.js" as F
 ListItemPL {
 
     id: scheduleDelegate
-    contentHeight: Math.max(startTimeLabel.height + endTimeLabel.height + roomLabel.height + styler.themePaddingMedium, roomLabel.height, titleLabel.height) + 2 * styler.themePaddingMedium
+    contentHeight: Math.max(startTimeLabel.height + endTimeLabel.height + roomLabel.height, roomLabel.height, titleLabel.height) + 2 * styler.themePaddingMedium
 
     property int startTime;
     property int endTime;
@@ -53,6 +53,7 @@ ListItemPL {
         anchors.left: parent.left;
         anchors.top: startTimeLabel.bottom
         anchors.margins: styler.themePaddingMedium
+        anchors.topMargin: 0
         textFormat: Text.RichText;
 
     }
@@ -65,6 +66,7 @@ ListItemPL {
         anchors.left: parent.left;
         anchors.top: endTimeLabel.bottom;
         anchors.margins: styler.themePaddingMedium
+        anchors.topMargin: 0
         textFormat: Text.RichText;
 
     }
