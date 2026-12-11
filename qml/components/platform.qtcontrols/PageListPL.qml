@@ -21,6 +21,7 @@ import QtQuick.Controls 2.2
 import "."
 
 Page {
+    property string titleIcon // shown only on Kirigami
     id: page
     header: HeaderBarImpl {
         page: page
