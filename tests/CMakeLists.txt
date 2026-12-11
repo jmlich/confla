@@ -10,6 +10,16 @@ add_test(NAME tst_qml COMMAND tst_qml -o -,txt -o ${CMAKE_CURRENT_BINARY_DIR}/ts
 # The expected times are in UTC; the parser must not depend on the time zone of the phone.
 set_tests_properties(tst_qml PROPERTIES ENVIRONMENT "TZ=America/New_York;LC_ALL=C.UTF-8;QT_QPA_PLATFORM=offscreen")
 
+# Network cache: QML images are kept in the disk cache, XMLHttpRequest downloads are not.
+find_package(Qt${QT_MAJOR} REQUIRED COMPONENTS Network Test)
+add_executable(tst_networkcache cpp/tst_networkcache.cpp ${CMAKE_SOURCE_DIR}/src/customnetworkaccessmanager.cpp
+    ${CMAKE_SOURCE_DIR}/src/networkaccessmanagerfactory.cpp)
+target_include_directories(tst_networkcache PRIVATE ${CMAKE_SOURCE_DIR}/src)
+target_compile_definitions(tst_networkcache PRIVATE IMAGE_FILE="${CMAKE_SOURCE_DIR}/qml/images/noimage.png")
+target_link_libraries(tst_networkcache PRIVATE Qt${QT_MAJOR}::Quick Qt${QT_MAJOR}::Network Qt${QT_MAJOR}::Test)
+add_test(NAME tst_networkcache COMMAND tst_networkcache)
+set_tests_properties(tst_networkcache PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
 # UI screenshots: the app starts without a screen with the menu from tests/data, opens the pages from
 # screenshots.steps and saves them to screenshots/NAME.png. A QML error on any page fails the test.
 # With xvfb-run the app draws with OpenGL (Mesa llvmpipe); the offscreen platform skips shader effects.
