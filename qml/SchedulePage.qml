@@ -266,7 +266,7 @@ PageEmptyPL {
             for (var i = 0; i < eventModel.count; i++) {
                 var item = eventModel.get(i);
 
-                if (item.event_start > filter_start && item.event_start < filter_end) {
+                if (item.event_start >= filter_start && item.event_start < filter_end) {
 
                     var idx = -1;
                     for (var j = 0; j < rooms.length; j++) {
