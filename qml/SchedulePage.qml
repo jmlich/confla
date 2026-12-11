@@ -360,6 +360,8 @@ PageEmptyPL {
             }
         }
 
+        // an open schedule shows the update without going back
+        updateFilter();
     }
 
     function reloadFavorites(f) {
