@@ -41,6 +41,16 @@
         <oldsource>DevConf</oldsource>
         <translation>Confla</translation>
     </message>
+    <message id="conference-list-page-menu-hide-past">
+        <location filename="../qml/ConferenceListPage.qml" line="18"/>
+        <source>Hide past conferences</source>
+        <translation>Hide past conferences</translation>
+    </message>
+    <message id="conference-list-page-menu-show-past">
+        <location filename="../qml/ConferenceListPage.qml" line="20"/>
+        <source>Show past conferences</source>
+        <translation>Show past conferences</translation>
+    </message>
     <message id="format-days-countdown" numerus="yes">
         <location filename="../qml/functions.js" line="37"/>
         <source>%n days</source>
@@ -160,22 +170,22 @@
         <translation>Talk</translation>
     </message>
     <message id="remove-from-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="203"/>
+        <location filename="../qml/EventDetailPage.qml" line="204"/>
         <source>Remove from favorites</source>
         <translation>Remove from favorites</translation>
     </message>
     <message id="add-to-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="206"/>
+        <location filename="../qml/EventDetailPage.qml" line="207"/>
         <source>Add to favorites</source>
         <translation>Add to favorites</translation>
     </message>
     <message id="open-feedback-form">
-        <location filename="../qml/EventDetailPage.qml" line="223"/>
+        <location filename="../qml/EventDetailPage.qml" line="224"/>
         <source>Leave your feedback here</source>
         <translation>Leave your feedback here</translation>
     </message>
     <message id="conference-list-page-list-is-empty">
-        <location filename="../qml/ConferenceListPage.qml" line="19"/>
+        <location filename="../qml/ConferenceListPage.qml" line="36"/>
         <source>List of conferences is empty</source>
         <oldsource>List of conferences is not present in cache</oldsource>
         <translation>List of conferences is empty</translation>
