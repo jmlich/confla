@@ -54,7 +54,7 @@ QtObject {
     // icon sizes
     property real themeIconSizeLarge: units.gridUnit*6
     property real themeIconSizeMedium: units.gridUnit*4
-    property real themeIconSizeSmall: units.gridUnit*2
+    property real themeIconSizeSmall: units.gridUnit*3
 
     // used icons
     property string iconBluetooth: "image://theme/bluetooth-active"
