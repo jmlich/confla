@@ -23,7 +23,7 @@ PageEmptyPL {
         pageActive: page.visible;
 
         onMapItemClicked: {
-            showDetail(name, description, icon, lat, lon);
+            placesList.positionViewAtIndex(map.selectedIndex, ListView.Contain);
         }
     }
 
@@ -38,6 +38,7 @@ PageEmptyPL {
     }
 
     ListView {
+        id: placesList
         anchors.top: map.bottom;
         anchors.left: parent.left;
         anchors.right: parent.right;
@@ -86,6 +87,24 @@ PageEmptyPL {
                     font.pixelSize: styler.themeFontSizeSmall
                     wrapMode: Text.Wrap;
                     text: model.description;
+                }
+                Row {
+                    visible: index === map.selectedIndex
+                    spacing: styler.themePaddingMedium
+                    ButtonPL {
+                        //% "Details"
+                        text: qsTrId("map-place-details")
+                        onClicked: {
+                            showDetail(model.name, model.description, model.icon, model.lat, model.lon);
+                        }
+                    }
+                    ButtonPL {
+                        //% "Navigate"
+                        text: qsTrId("map-place-navigate")
+                        onClicked: {
+                            Qt.openUrlExternally("geo:" + model.lat + "," + model.lon)
+                        }
+                    }
                 }
             }
             onClicked: {

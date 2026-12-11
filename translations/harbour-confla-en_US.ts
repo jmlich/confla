@@ -119,6 +119,16 @@
         <source>Places</source>
         <translation>Places</translation>
     </message>
+    <message id="map-place-details">
+        <location filename="../qml/MapPage.qml" line="96"/>
+        <source>Details</source>
+        <translation>Details</translation>
+    </message>
+    <message id="map-place-navigate">
+        <location filename="../qml/MapPage.qml" line="103"/>
+        <source>Navigate</source>
+        <translation>Navigate</translation>
+    </message>
     <message id="image-status-ready">
         <location filename="../qml/PinchMap.qml" line="335"/>
         <source>Ready</source>
@@ -150,12 +160,11 @@
         <translation>Place</translation>
     </message>
     <message id="show-on-map">
-        <location filename="../qml/PlaceDetailPage.qml" line="101"/>
         <source>Show on Map</source>
-        <translation>Show on Map</translation>
+        <translation type="vanished">Show on Map</translation>
     </message>
     <message id="navigate-to">
-        <location filename="../qml/PlaceDetailPage.qml" line="115"/>
+        <location filename="../qml/PlaceDetailPage.qml" line="99"/>
         <source>Navigate to</source>
         <translation>Navigate to</translation>
     </message>
