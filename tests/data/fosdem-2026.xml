@@ -1,0 +1,687 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<schedule>
+  <version>latest</version>
+  <conference>
+    <acronym>fosdem-2026</acronym>
+    <title>FOSDEM 2026</title>
+    <subtitle />
+    <venue>ULB (Université Libre de Bruxelles)</venue>
+    <city>Brussels</city>
+    <start>2026-01-31</start>
+    <end>2026-02-01</end>
+    <days>2</days>
+    <day_change>09:00:00</day_change>
+    <timeslot_duration>00:05:00</timeslot_duration>
+    <base_url>https://fosdem.org/2026/schedule/</base_url>
+    <time_zone_name>Europe/Brussels</time_zone_name>
+  </conference>
+  <tracks>
+    <track online_qa="false" slug="main">Main Track</track>
+    <track online_qa="false" slug="main_k">Main Track (K-building)</track>
+    <track online_qa="false" slug="ai">AI Plumbers</track>
+    <track online_qa="false" slug="avg">Audio, Video &amp; Graphics Creation</track>
+    <track online_qa="false" slug="bioinformatics">Bioinformatics &amp; Computational Biology</track>
+    <track online_qa="false" slug="bof">BOF/Unconference</track>
+    <track online_qa="false" slug="browser-and-web-platform">Browser and web platform</track>
+    <track online_qa="false" slug="bsd-illumos-bhyve-openzfs">BSD, illumos, bhyve, OpenZFS</track>
+    <track online_qa="false" slug="building-europes-public-digital-infrastructure">Building Europe’s Public Digital Infrastructure</track>
+    <track online_qa="false" slug="collaboration-and-content-management">Collaboration and content management</track>
+    <track online_qa="false" slug="community">Community</track>
+    <track online_qa="false" slug="confidential-computing">Confidential Computing</track>
+    <track online_qa="false" slug="containers">Containers</track>
+    <track online_qa="false" slug="cra-in-practice">CRA in practice</track>
+    <track online_qa="false" slug="databases">Databases</track>
+    <track online_qa="false" slug="decentralised-communication">Decentralised Communication</track>
+    <track online_qa="false" slug="decentralized-internet-and-privacy">Decentralized Internet and Privacy</track>
+    <track online_qa="false" slug="declarative-and-minimalistic-computing">Declarative and Minimalistic Computing</track>
+    <track online_qa="false" slug="dev-random">/dev/random</track>
+    <track online_qa="false" slug="distributions">Distributions</track>
+    <track online_qa="false" slug="dns">DNS</track>
+    <track online_qa="false" slug="ebpf">eBPF</track>
+    <track online_qa="false" slug="educational">Educational</track>
+    <track online_qa="false" slug="embedded-mobile-and-automotive">Embedded, Mobile and Automotive</track>
+    <track online_qa="false" slug="energy">Energy</track>
+    <track online_qa="false" slug="foss-on-mobile">FOSS on Mobile</track>
+    <track online_qa="false" slug="libre-chip-fpga-and-vlsi-devroom">FPGA and VLSI</track>
+    <track online_qa="false" slug="funding-the-foss-ecosystem">Funding the FOSS Ecosystem</track>
+    <track online_qa="false" slug="gaming-and-vr-devroom">Gaming and VR devroom</track>
+    <track online_qa="false" slug="gcc-gnu-toolchain">GCC (GNU Toolchain)</track>
+    <track online_qa="false" slug="geospatial">Geospatial</track>
+    <track online_qa="false" slug="go">Go</track>
+    <track online_qa="false" slug="graphics">Graphics</track>
+    <track online_qa="false" slug="hpc-big-data-data-science">HPC, Big Data &amp; Data Science</track>
+    <track online_qa="false" slug="identity-and-access-management">Identity and Access Management</track>
+    <track online_qa="false" slug="junior">Junior</track>
+    <track online_qa="false" slug="kernel">Kernel</track>
+    <track online_qa="false" slug="legal">Legal &amp; Policy</track>
+    <track online_qa="false" slug="llvm">LLVM</track>
+    <track online_qa="false" slug="local-first">Local-First, sync engines, CRDTs</track>
+    <track online_qa="false" slug="microkernel">Microkernel and Component-Based OS</track>
+    <track online_qa="false" slug="modern-email">Modern Email</track>
+    <track online_qa="false" slug="music-production">Music Production</track>
+    <track online_qa="false" slug="network">Network</track>
+    <track online_qa="false" slug="nix-and-nixos">Nix and NixOS</track>
+    <track online_qa="false" slug="open-hardware-and-cadcam">Open Hardware and CAD/CAM</track>
+    <track online_qa="false" slug="open-media-devroom">Open Media devroom</track>
+    <track online_qa="false" slug="open-research">Open Research</track>
+    <track online_qa="false" slug="design">Open Source Design</track>
+    <track online_qa="false" slug="open-source-digital-forensics">Open Source Digital Forensics</track>
+    <track online_qa="false" slug="open-source-eu-policy">Open Source &amp; EU Policy</track>
+    <track online_qa="false" slug="package-management">Package Management</track>
+    <track online_qa="false" slug="plan9">Plan 9</track>
+    <track online_qa="false" slug="python">Python</track>
+    <track online_qa="false" slug="railways-and-open-transport">Railways and Open Transport</track>
+    <track online_qa="false" slug="retrocomputing">Retrocomputing</track>
+    <track online_qa="false" slug="risc-v">RISC-V</track>
+    <track online_qa="false" slug="robotics-and-simulation">Robotics and Simulation</track>
+    <track online_qa="false" slug="rust">Rust</track>
+    <track online_qa="false" slug="sboms-and-supply-chains">SBOMS and supply chains</track>
+    <track online_qa="false" slug="search">Search</track>
+    <track online_qa="false" slug="security">Security</track>
+    <track online_qa="false" slug="social-web">Social Web</track>
+    <track online_qa="false" slug="sdr-dsp">Software Defined Radio(SDR)/Digital Signal Processing(DSP)</track>
+    <track online_qa="false" slug="software-defined-storage">Software Defined Storage</track>
+    <track online_qa="false" slug="software-performance">Software Performance</track>
+    <track online_qa="false" slug="testing-and-continuous-delivery">Testing and Continuous Delivery</track>
+    <track online_qa="false" slug="tool-the-docs">Tool the Docs</track>
+    <track online_qa="false" slug="translations">Translations</track>
+    <track online_qa="false" slug="virtualization-and-cloud-infrastructure">Virtualization and Cloud Infrastructure</track>
+    <track online_qa="false" slug="workshop">Workshops</track>
+  </tracks>
+  <persons>
+    <person id="2">
+      <name>FOSDEM Staff</name>
+      <slug>fosdem_staff</slug>
+      <biography />
+      <extended_biography />
+    </person>
+    <person id="1324">
+      <name>Richard "RichiH" Hartmann</name>
+      <slug>richard_richih_hartmann</slug>
+      <biography>&lt;p&gt;Richard "RichiH" Hartmann is the Director of Community at Grafana Labs, a member of the Office of the CTO of Grafana Labs, Prometheus team member, OpenMetrics founder, OpenTelemetry member, CNCF Technical Oversight Committee member, CNCF Governing Board member, and more. He also leads, organizes, or helps run various conferences from hundreds to 18,000 attendess, including KubeCon, PromCon, FOSDEM, DENOG, DebConf, and Chaos Communication Congress. In the past, he made mainframe databases work, ISP backbones run, kept the largest IRC network on Earth running, and designed and built a datacenter from scratch. Go through his talks, podcasts, interviews, and articles at &lt;a href="https://github.com/RichiH/talks"&gt;https://github.com/RichiH/talks&lt;/a&gt; or follow him on Mastodon at &lt;a href="https://chaos.social/@RichiH"&gt;https://chaos.social/@RichiH&lt;/a&gt; for musings on the intersection of technology and society.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="1795">
+      <name>James Bottomley</name>
+      <slug>james_bottomley</slug>
+      <biography>&lt;p&gt;James Bottomley is a Partner Architect at Microsoft where he works on
+Linux and allied technologies.  He is also Linux Kernel maintainer of
+the SCSI subsystem. He has been a Director on the Board of the Linux
+Foundation and Chair of its Technical Advisory Board. He went to
+university at Cambridge for both his undergraduate and doctoral
+degrees after which he joined AT&amp;amp;T Bell labs to work on Distributed
+Lock Manager technology for clustering. In 2000 he helped found
+SteelEye Technology, a High availability company for Linux and
+Windows, becoming Vice President and CTO.  He joined Novell in 2008 as
+a Distinguished Engineer at Novell's SUSE Labs, Parallels (later Odin)
+in 2011 as CTO of Server Virtualization, IBM Research in 2016 and
+Microsoft in 2024.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="3281">
+      <name>Edward Betts</name>
+      <slug>edward_betts</slug>
+      <biography />
+      <extended_biography />
+    </person>
+    <person id="3480">
+      <name>Joe Knapper</name>
+      <slug>joe_knapper</slug>
+      <biography>&lt;p&gt;Joe is a Post-Doctoral Researcher at the University of Glasgow, working on the automation and accessibility of open microscopy. He is one of the core developers of the OpenFlexure Microscope; his work to automate malaria diagnosis using the microscope earned him his PhD in 2023. He has supported deployments in Tanzania, Brazil, and Rwanda, helping build local capacity to use and adapt the technology. Alongside his research, Joe promotes the OpenFlexure Project through conferences and collaborations, including presenting at the College of American Pathologists Foundation House of Delegates Meeting.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="3527">
+      <name>Alexander Zaitsev</name>
+      <slug>alexander_zaitsev</slug>
+      <biography>&lt;p&gt;CTO, architect, software engineer (mostly C++/Rust), a little bit DevOps&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="3893">
+      <name>Ilya Zverev</name>
+      <slug>ilya_zverev</slug>
+      <biography>&lt;p&gt;Has been doing OpenStreetMap for fifteen years, and open source for even longer than that. Loves to go outside and map. Written couple editors and much more stuff, including a long-running news blog on OSM. Live-tweeting this conference to Telegram.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="3994">
+      <name>YASH PANCHAL</name>
+      <slug>yash_panchal</slug>
+      <biography>&lt;p&gt;Yash is an SDET III at Percona, with a background in System administration, DevOps and QA. &lt;/p&gt;
+&lt;p&gt;In his spare time, he breaks GPUs by stress-testing memory and compute limits for efficiently running new AI models.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="4874">
+      <name>Kurt Garloff</name>
+      <slug>kurt_garloff</slug>
+      <biography>&lt;p&gt;Kurt Garloff - after his university life as physicist - has spent his professional life in the Open Source IT world. He started as Linux kernel
+developer and had the privilege to build up SUSE Labs as team lead, department and engineering manager. He is convinced that importnat base technology should be developed collabratively and openly to achieve transparency, innovation, and trust.&lt;/p&gt;
+&lt;p&gt;After many years at SUSE, he has spent the last 14 years as part of the Open Infrastructure Community, building cloud (and later container) infrastructure, last not least as head achitect for Open Telekom Cloud at T-Systems.&lt;/p&gt;
+&lt;p&gt;He was co-creator of the Sovereign Cloud Stack (SCS) project in late 2019.
+The SCS project received funding from the German goverment from 2021-24, technically lead by Kurt. SCS has the vision of achieving a high level of digital sovereignty by creating joint technical standards (for easy provider switching and provider federation), a production-grade openly developed open source reference implementation and joint knowledge building especially around operational processes. SCS standardization is supported by meanwhile 18 organziations in OSBA's Forum SCS Standards and the reference implementation is used by more than half a dozen public clouds plus some private installations. Kurt supports this with his own company S7n Cloud Services GmbH.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="4875">
+      <name>Michiel Leenaars</name>
+      <slug>michiel_leenaars</slug>
+      <biography>&lt;p&gt;Michiel Leenaars (1972, Netherlands) is Director of Strategy at NLnet foundation, the oldest and currently probably largest FOSS funder in Europe. He currently leads &lt;a href="https://nlnet.nl/NGI0"&gt;NGI Zero&lt;/a&gt;, a family of research programmes including &lt;a href="https://nlnet.nl/entrust"&gt;NGI0 Entrust&lt;/a&gt;,&amp;nbsp;&lt;a href="https://nlnet.nl/core"&gt;NGI0 Core&lt;/a&gt; and &lt;a href="https://nlnet.nl/commonsfund"&gt;NGI0 Commons Fund&lt;/a&gt;, part of the &lt;a href="https://ngi.eu/"&gt;Next Generation Internet&lt;/a&gt; initiative. Together these represent over 1 million hours of FOSS development. At NLnet Leenaars is responsible for defining and initiating short term and long term policies and managing strategic activities within the NLnet foundation, and acts as its spokesperson to the press and society. He has a background in Physics at &lt;a href="http://www.tue.nl/" target="_blank" rel="noopener"&gt;Technische Universiteit Eindhoven&lt;/a&gt; and Theory and history of literature/Visual and verbal communication at &lt;a href="http://www.uvt.nl/" target="_blank" rel="noopener"&gt;Tilburg University&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Michiel Leenaars is active in a number of national and international organisations, such as &lt;a href="https://commonsconservancy.org/"&gt;The Commons Conservancy&lt;/a&gt; (chair), &lt;a href="https://edsger.eu"&gt;Edgser Institute&lt;/a&gt; (chair), &lt;a href="http://www.opendocsociety.org/"&gt;OpenDoc Society&lt;/a&gt;(vice-chair), and &lt;a href="http://www.petities.nl/"&gt;Petities.nl&lt;/a&gt; foundation (treasurer). He is co-founder and board member of &lt;a href="https://technologycommons.org/"&gt;Technology Commons Trust&lt;/a&gt;. In 2022 he was awarded the &lt;a href="https://nlnet.nl/news/2022/20220510-NLUUG_Award.html"&gt;NLUUG Lifetime Achievement Award&lt;/a&gt;.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="5257">
+      <name>Marga Manterola</name>
+      <slug>marga_manterola</slug>
+      <biography>&lt;p&gt;Marga Manterola has worked in Open Source for over 25 years. A long-time Debian Developer and former member of its Technical Committee, she has contributed to OSS projects like Flatcar Container Linux, Inspektor Gadget, and Cilium. She’s held engineering and leadership roles at Google, Kinvolk, Microsoft, and Isovalent, and now works at Igalia. Her background spans system administration, software development, and community governance.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="5264">
+      <name>Alexandre Daubois</name>
+      <slug>alexandre_daubois</slug>
+      <biography>&lt;p&gt;Alexandre is the CTO at Les-Tilleuls.coop and a leading figure in the PHP ecosystem.&lt;/p&gt;
+&lt;p&gt;A major player in the open-source world, he is an active member of the Symfony and FrankenPHP Core Teams and a core maintainer of the PHP language itself. His expertise in crafting robust, high-quality code is distilled in his book, "Clean Code in PHP".&lt;/p&gt;
+&lt;p&gt;As an international speaker at conferences like SymfonyLive and ForumPHP, Alexandre shares his deep insights on topics ranging from cybersecurity to object-oriented programming theory, all connected by a common thread: designing maintainable software for the decades to come.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="5311">
+      <name>Erin Kalousková</name>
+      <slug>erin_kalouskova</slug>
+      <biography>&lt;p&gt;A girl who likes (doing obscure stuff with) computers. Currently working in Turris Team @CZ.NIC&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="5708">
+      <name>Aleix Pol</name>
+      <slug>aleix_pol</slug>
+      <biography>&lt;p&gt;Aleix Pol is the KDE e.V. President and has been a FOSS developer for many moons.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="5729">
+      <name>Sal Kimmich</name>
+      <slug>sal_kimmich</slug>
+      <biography>&lt;p&gt;Sal Kimmich is a privacy and security subject-matter expert and open-source developer and mentor. They’ve led security-by-design across cloud, HPC, and AI: embedding ISO 27001 practices, OpenSSF methods, and confidential computing into real projects. Their work spans developer advocacy at Sonatype, technical direction at GadflyAI, and a privacy advisory role with OurWorlds. Sal became an open source nerd during their years working with NeuroDebian and bash scripting into supercomputers at the U.S. National Institutes of Health. Current recognitions include UK Top 50 Open Source Contributor (2023), a shortlist for Security Woman of the Year (2024), and avid member of the Stone Club UK.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="6227">
+      <name>Soulaine Theocharides</name>
+      <slug>soulaine_theocharides</slug>
+      <biography>&lt;p&gt;Soulaine is a software developer at Naturalis Biodiversity Center in Leiden, the Netherlands. There, she works on the Distributed System of Scientific Collections, or DiSSCo. With a background in biology and software engineering, she was drawn to the project from Canada and has been working on DiSSCo for nearly four years. Outside development work, she spends her free time cycling, reading about weird nature, and butchering the Dutch language.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    <person id="6485">
+      <name>Ben Cerveny</name>
+      <slug>ben_cerveny</slug>
+      <biography>&lt;p&gt;For over 25 years, Ben Cerveny has worked as an executive, strategist, and designer in the context of operating systems, media applications, web services, products, the built environment, and digital games.&lt;/p&gt;
+&lt;p&gt;Before founding the Foundation for Public Code, he was a Design Fellow at Samsung, leading a project on room-scale programmable environments. Previously, he helped design the massively multiplayer game that became Flickr [and also named it], founded the Experience Design Lab at Frogdesign, and was cofounder and CEO of Bloom Studios, whose data visualization iPad app Planetary was acquired by the Smithsonian Institution.&lt;/p&gt;</biography>
+      <extended_biography />
+    </person>
+    </persons>
+  <day index="1" date="2026-01-31" start="2026-01-31T09:00:00+01:00" end="2026-02-01T08:59:00+01:00">
+    <room name="Janson" slug="janson">
+      <event guid="9c3ebb8c-7716-5130-b9fe-ff8544f5636d" id="8376">
+        <date>2026-01-31T09:30:00+01:00</date>
+        <start>09:30</start>
+        <duration>00:20</duration>
+        <room>Janson</room>
+        <slug>SFKNTZ-welcome_to_fosdem_2026</slug>
+        <url>https://fosdem.org/2026/schedule/event/SFKNTZ-welcome_to_fosdem_2026/</url>
+        <title>Welcome to FOSDEM 2026</title>
+        <subtitle />
+        <track slug="main">Main Track</track>
+        <type>maintrack</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;FOSDEM welcome and opening talk.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/SFKNTZ/feedback/</feedback_url>
+        <persons>
+          <person id="2">FOSDEM Staff</person>
+          <person id="1324">Richard "RichiH" Hartmann</person>
+        </persons>
+        <attachments>
+          <attachment type="slides" href="https://fosdem.org/2026/events/attachments/SFKNTZ-welcome_to_fosdem_2026/slides/266646/2026-01-3_k4oppqv.pdf">Talk slides</attachment>
+        </attachments>
+        </event>
+      <event guid="8ce3ffa3-2053-5f4d-8fc4-f223e5859a53" id="7886">
+        <date>2026-01-31T10:00:00+01:00</date>
+        <start>10:00</start>
+        <duration>00:50</duration>
+        <room>Janson</room>
+        <slug>FE7ULY-foss-in-times-of-war-scarcity-and-ai</slug>
+        <url>https://fosdem.org/2026/schedule/event/FE7ULY-foss-in-times-of-war-scarcity-and-ai/</url>
+        <title>FOSS in times of war, scarcity and (adversarial) AI</title>
+        <subtitle />
+        <track slug="main">Main Track</track>
+        <type>maintrack</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;We need to talk about war. And we need to talk about companies building bots that propose to rewrite our source code. And about the people behind both, and how we preserve what is great about FOSS while avoiding disruption. How do geopolitical conflicts on the one hand and the risk of bot-generated (adversarial) code on the other influence the global community working together on Free and Open Source software?&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;The immense corpus of free and open source software created by a global community of researchers and engineers, developers, architects and designers is an impressive achievement of human collaboration at an unprecedented scale. An even bigger circle of users, translators, writers, creatives, civil society advocates, public servants and private sector stakeholders has helped to further develop and spread this technological Gesamtkunstwerk far and wide - with the help of the internet and the web. With individual freedoms and user empowerment at its center, these jointly created digital public goods have removed many economic and societal barriers for a large part of the world's population. Users are not just allowed to benefit from technology, but each and every user can in principle actively help shape it. On top of the FOSS ecosystem our global economy has been propelled to unprecedented levels.&lt;/p&gt;
+&lt;p&gt;Much of this incredible growth was achieved within a (relatively) calm geopolitical situation, in the wake of the cold war which ended in the very same year that also saw the genesis of the World Wide Web at CERN in Switzerland. Economists, philosophers and other observers at the time spoke of the 'end of history' and expected no more big conflicts at the superpower level. We could now globalise the economy and all work together. The flood of innovation taking place all around us promised a bright future for all, with room for altruism and collaboration. In retrospect it certainly was an ideal situation for an optimistic and constructive global movement like the FOSS community to take over the helm.&lt;/p&gt;
+&lt;p&gt;But apart from the fact that under the surface that narrative was already flawed (with some actors like the USA having a double agenda, as the Snowden and Shadowbrokers revelations exposed) history didn't end. To some ironic extent we are now becoming victim of our own success. In recent years we've seen geopolitical stability punctured by war effort levering low cost technology that includes heaps of FOSS. Social media powered by FOSS infrastructure promote disinformation and have successfully stirred large scale polarisation. Within some of the largest and most populous countries on the planet authoritarian regimes have successfully used technology to break oppression in a new race towards totalitarianism. While for instance Europe has tried to regulate 'dual use' technology, "any use" technology (which our libre licenses guarantee) has escaped our attention. Even in countries which had stable non-authoritarian regimes there is a visible technology-assisted relapse towards anti-democratic movements. On the back of a tech stack which consists of FOSS with a thin crust of proprietary special sauce, unprecedented private capital (sometimes referred to as 'hypercapitalism') is interfering with global politics at an alarming rate. Apart from the direct democratic disbalance the resulting oligarchy is giving rise to overt nepotism, corruption and a new global protectorate for predatory business models and unethical extractive behaviour. Expecting peace in cyberspace any time soon is probably naive, and free and open source technology stands to make up for a significant part of the battleground.&lt;/p&gt;
+&lt;p&gt;At the same time we are facing other challenges, such as climate change and an imminent scarcity of non-renewable resources. We have more people living on the surface of the planet than ever before, and they are consuming more raw materials and more energy than ever. This won't go on indefinitely. And right at that point we see an army of next generation Trojan horses galloping through the gates of our global commons villages, accelerating our use of both. Generative pre-trained transformers (also known as Large Language Models) kindly offer to take cumbersome and boring coding work off our hands. They can liberate us from responsibility and allow us to do other things or move even faster.&lt;/p&gt;
+&lt;p&gt;But is it really wise to accept this apparent gift, or should we be a little more suspicious? Just as it has proven way too easy for AI to poison the web with fake content, our software supply chain is vulnerable to manipulation. The attack surface is immense. Due to the inherent complexity of software it is easier to achieve and harder to detect manipulation before it is too late. While many talented and committed people have spent years reverse engineering binary blobs to avoid the associated risks, those blobs were at least isolated and clearly marked. AI is the ultimate black box and it introduces significantly more uncertainty: it rewrites the truth from the inside.&lt;/p&gt;
+&lt;p&gt;AI in its current form has no actual sense of truth or ethics. Like with Russian roulette, once in a while the models completely bork up and create phantom code and real risk - and that is even in a best case scenario, without assuming malicious intent and manipulation from the outside. In an adversarial scenario (and this adversity can come from traditional nation state actors with non-aligned interests but also from corporate or even private individuals with some determination - like Cambridge Analytica illustrated so vividly) manipulation only requires subtle changes. At the frantic scale at which any available learning content is ingested from the internet these days one can expect targeted adversarial training to manipulate specific code with subtle triggers to go unnoticed.&lt;/p&gt;
+&lt;p&gt;As a community we have spent billions of hours of careful coding and software engineering to make free and open source technology as trustworthy as it is today. Geopolitical conflict is an incentive to hollow out that trust. AI is an additional leap of faith, and if you look at the forces driving its adoption and their interests, are we really sure those black boxes are safe to invite into our trusted coding base? It is clear that the end game of AI coding is not a healthy FOSS ecosystem, but its total displacement. The threat of machine crafted and man-crafted malicious code in war-time FOSS are equally realistic. Perhaps we can find a middle ground, where we combine some of AI and human skill - and add enough checks and balances, and a variety of assurances through compartementalisation, formal and symbolical proofs and other traditional means of quality assurance.&lt;/p&gt;
+&lt;p&gt;This talk is an open exploration of some of the challenges the FOSS community will have in the years ahead, working towards a hopeful notion of maximal defendable FOSS.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/FE7ULY/feedback/</feedback_url>
+        <persons>
+          <person id="4875">Michiel Leenaars</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      </room>
+    <room name="K.1.105 (La Fontaine)" slug="k1105">
+      <event guid="147c4628-4d64-5dc0-b4f9-1a989d090edc" id="7022">
+        <date>2026-01-31T10:30:00+01:00</date>
+        <start>10:30</start>
+        <duration>00:25</duration>
+        <room>K.1.105 (La Fontaine)</room>
+        <slug>BTMDHW-wayland-is-fun</slug>
+        <url>https://fosdem.org/2026/schedule/event/BTMDHW-wayland-is-fun/</url>
+        <title>Wayland compositors for fun and profit</title>
+        <subtitle />
+        <track slug="main_k">Main Track (K-building)</track>
+        <type>maintrack</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;Linux desktop is moving to a new era, ditching complex software spaghetti with years of tech debt with… a protocol? That's it? And you expect some compositor projects replace the almighty X server? Replace just the X server? When the protocol's the limit, we can do far more and far more fun stuff!&lt;/p&gt;
+&lt;p&gt;We'll explore some more-or-less obscure uses for Wayland compositors and an embedded case study how simple task of porting DOOM to a router ended up with making it run basically all modern Linux desktop apps with it for free, with Rust.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/BTMDHW/feedback/</feedback_url>
+        <persons>
+          <person id="5311">Erin Kalousková</person>
+        </persons>
+        <attachments>
+          <attachment type="slides" href="https://fosdem.org/2026/events/attachments/BTMDHW-wayland-is-fun/slides/266664/main_vuwjnxz.pdf">Slides</attachment>
+        </attachments>
+        </event>
+      <event guid="365c30fd-6fcd-5572-996a-3a7a50da1b19" id="7728">
+        <date>2026-01-31T11:00:00+01:00</date>
+        <start>11:00</start>
+        <duration>00:50</duration>
+        <room>K.1.105 (La Fontaine)</room>
+        <slug>GWT99L-kde_at_30_still_looking_ahead</slug>
+        <url>https://fosdem.org/2026/schedule/event/GWT99L-kde_at_30_still_looking_ahead/</url>
+        <title>KDE at 30: Still looking ahead</title>
+        <subtitle />
+        <track slug="main_k">Main Track (K-building)</track>
+        <type>maintrack</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;In 2026 the KDE project will turn 30, an extraordinary milestone in such a fast-paced ecosystem. &lt;/p&gt;
+&lt;p&gt;In this talk, we'll explore the challenges we have faced over the years and how the KDE community has adapted to stay relevant, continuing to deliver a good experience for people to use on their computers ranging across laptops, mobiles and even gaming consoles.&lt;/p&gt;
+&lt;p&gt;After glancing through our historical context, we'll discuss what's in store for KDE today and how we’re preparing for a bright and sustainable future in the evolving Free Software landscape.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/GWT99L/feedback/</feedback_url>
+        <persons>
+          <person id="5708">Aleix Pol</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      </room>
+    <room name="H.1301 (Cornil)" slug="h1301">
+      <event guid="7cbff5fc-c86c-52e6-bbba-9d2f6161efcd" id="10010">
+        <date>2026-01-31T10:30:00+01:00</date>
+        <start>10:30</start>
+        <duration>00:05</duration>
+        <room>H.1301 (Cornil)</room>
+        <slug>GDWSMK-geospatial_devroom_welcome</slug>
+        <url>https://fosdem.org/2026/schedule/event/GDWSMK-geospatial_devroom_welcome/</url>
+        <title>Geospatial devroom welcome</title>
+        <subtitle />
+        <track slug="geospatial">Geospatial</track>
+        <type>devroom</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;Welcome to the Geospatial devroom&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/GDWSMK/feedback/</feedback_url>
+        <persons>
+          <person id="3281">Edward Betts</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      <event guid="7d14ffeb-11cb-5ea9-8075-ab77c4f0ff14" id="8967">
+        <date>2026-01-31T10:35:00+01:00</date>
+        <start>10:35</start>
+        <duration>00:35</duration>
+        <room>H.1301 (Cornil)</room>
+        <slug>BDSKNU-gis-plugins</slug>
+        <url>https://fosdem.org/2026/schedule/event/BDSKNU-gis-plugins/</url>
+        <title>GIS are in the plugins</title>
+        <subtitle />
+        <track slug="geospatial">Geospatial</track>
+        <type>devroom</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;PyQGIS. A not so well guarded secret in the most popular open-source geospatial system. You struggle doing a thing, and then open this one panel... And turns out, every single thing that you can click on, is available for programmatic calls. Load data, style it and process, prepare layouts for exporting, add panels and interactive modes, even add games using the GIS user interface. Everything.&lt;/p&gt;
+&lt;p&gt;Geospatial is hard. Software is hard. Making a new software for a one-time or an obscure process would be prohibitively complex. So no wonder many people turn towards QGIS for its extensive plugin capabilities. But what if we need to make something for the mobile?&lt;/p&gt;
+&lt;p&gt;This talk is about Every Door plugins. Every Door is an OpenStreetMap editor for going outside and collecting data. It's been custom designed for the OSM schema. But turns out, we've got thousands other services and processes on top of OSM, and many people would like "just one more button" or a panel. Let's see what has changed in Every Door over the winter that enables you to do so.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/BDSKNU/feedback/</feedback_url>
+        <persons>
+          <person id="3893">Ilya Zverev</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      </room>
+    <room name="AW1.120" slug="aw1120">
+      <event guid="596813a6-7598-5537-a253-43892acbf150" id="9371">
+        <date>2026-01-31T10:30:00+01:00</date>
+        <start>10:30</start>
+        <duration>00:25</duration>
+        <room>AW1.120</room>
+        <slug>PTH7CP-dpi-for-the-world</slug>
+        <url>https://fosdem.org/2026/schedule/event/PTH7CP-dpi-for-the-world/</url>
+        <title>Digital Public Infrastructure for the World</title>
+        <subtitle />
+        <track slug="building-europes-public-digital-infrastructure">Building Europe’s Public Digital Infrastructure</track>
+        <type>devroom</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;Digital Public Infrastructure is needed for resilient societies in Europe, but not just there: All over the world, government and civil society offer digital services to their constituencies. And increasingly, they have become aware of the risks that come with using infrastructure owned by a few large companies under a jurisdiction that traditionally was not necessarily ranking their interests very high and these days have become rather unpredictable. The judges and employees of the International Criminal Court are making this very visible, losing their digital life due to being sanctioned.&lt;/p&gt;
+&lt;p&gt;This session shows how the GovStack [1] initiative empowers government and societies by openly specifying building blocks for such services, thus avoiding the dependencies.
+The presenter has contributed to the cloud building block [2]. Naturally, the specifications also need implementations which can be qualified for the GovMarket [3], with a strong preference for Open Source solutions.&lt;/p&gt;
+&lt;p&gt;The presenter will present the specifications and will also provide insight into the OSS implementation for the cloud building block.
+He can report on cloud trainings in African countries and work done with GIZ, ITU and UNICC to empower these countries to create modern IT without falling into the dependency trap that European countries by and large have fallen into.&lt;/p&gt;
+&lt;p&gt;[1] https://govstack.global/
+[2] https://cloud.govstack.global/
+[3] https://govstack.global/our-offerings/govmarket/&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/PTH7CP/feedback/</feedback_url>
+        <persons>
+          <person id="4874">Kurt Garloff</person>
+        </persons>
+        <attachments>
+          <attachment type="slides" href="https://fosdem.org/2026/events/attachments/PTH7CP-dpi-for-the-world/slides/266670/fosdem26-_ku12ko5.pdf">Presentation PDF</attachment>
+        </attachments>
+        </event>
+      <event guid="363b5888-b040-57c3-9b7f-d28ed10a61c5" id="8849">
+        <date>2026-01-31T11:00:00+01:00</date>
+        <start>11:00</start>
+        <duration>00:25</duration>
+        <room>AW1.120</room>
+        <slug>KD9VFB-the_public_product_organization_as_a_vehicle_for_international_collaboration_ste</slug>
+        <url>https://fosdem.org/2026/schedule/event/KD9VFB-the_public_product_organization_as_a_vehicle_for_international_collaboration_ste/</url>
+        <title>The Public Product Organization as a Vehicle for International Collaboration &amp; Stewardship for DPI</title>
+        <subtitle />
+        <track slug="building-europes-public-digital-infrastructure">Building Europe’s Public Digital Infrastructure</track>
+        <type>devroom</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;&lt;b&gt;Digital public products need sustainable vehicles&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;https://www.publiccode.net/public-product-organizations&lt;/p&gt;
+&lt;p&gt;For almost 10 years, the Foundation for Public Code has been working with public administrations and their partners to better develop public digital infrastructure together.  Through many collaborations between cities., states, and other public institutions, we have come to realize that all projects that hope to become sustainable implementations in the context of the public sector would benefit from a well formed nonprofit vehicle that has a strong governance model, financial model, community practice, open license, and continuous integration process.  We have been working with multiple members state governments in the European Union, and with several in the European commission, on defining a legal form for a new type of NGO that we call the public product organization.  &lt;/p&gt;
+&lt;p&gt;The PPO, a non-profit vehicle built specifically to develop and steward an open digital public asset [like a software product, dataset, content database, or machine learning model] would become the hub for collaborations among a constellation of public and private partners and establish a strong governance model, provide context and support for a community of practice, and maintain access to an array of developers who could take on specific work packages set out in a shared roadmap, or do bespoke implementations for specific local administrations.&lt;/p&gt;
+&lt;p&gt;We believe that building the policy infrastructure to enable the easy creation of vehicles that allow for this type of collaboration will unlock an economy that thrives based on the contribution of a huge network of small software development studios across Europe.  By enabling the creation of an NGO subtype that is specifically qualified to serve as a steward of digital assets, we can de-risk institutional engagement with open source options in procurement, and begin to design sustainable funding mechanisms that support a newly flourishing ecosystem of digital public infrastructure.&lt;/p&gt;
+&lt;p&gt;The Foundation for Public Code have served in the process of the creation of products, born from the pioneering work of teams in public administrations and their vendors, who have created some of the most celebrated digital public infrastructure in Europe.  In the past, we have called ourselves "codebase doulas", helping products move out of a development cycle funded by a single public institution, which leaves them vulnerable to political change and less capable of engaging with an array of partners at peer administrations.  Now we are helping guide projects toward realization as fully collaborative nonprofit stewardship vehicles.  Projects like Decidim [https://decidim.org/], X Road [https://x-road.global/], DIIA [https://expo.diia.gov.ua/], and Gov.UK Notify [https://www.notifications.service.gov.uk/]&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/KD9VFB/feedback/</feedback_url>
+        <persons>
+          <person id="6485">Ben Cerveny</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      </room>
+    </day>
+  <day index="2" date="2026-02-01" start="2026-02-01T09:00:00+01:00" end="2026-02-02T08:59:00+01:00">
+    <room name="Janson" slug="janson">
+      <event guid="0642b629-9b0f-5caa-9ae8-742eebf80ec5" id="6895">
+        <date>2026-02-01T09:00:00+01:00</date>
+        <start>09:00</start>
+        <duration>00:50</duration>
+        <room>Janson</room>
+        <slug>L3BK7S-free-as-in-burned-out</slug>
+        <url>https://fosdem.org/2026/schedule/event/L3BK7S-free-as-in-burned-out/</url>
+        <title>Free as in Burned Out: Who Really Pays for Open Source?</title>
+        <subtitle />
+        <track slug="main">Main Track</track>
+        <type>maintrack</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;Open Source powers nearly everything in our digital lives, from web servers to smartphones. In many ways, we could say Open Source has "won". But can we really celebrate that victory when so many maintainers are burning out, while users and companies continue to depend on their unpaid labor?
+The current sustainability models, from corporate sponsorships to paid support, often fall short, leaving creators overwhelmed and users with unrealistic expectations.
+In this talk, we’ll take a critical look at how Open Source has been funded (or not funded), why many existing models are failing, and what new paths we might explore to ensure the long-term health of the ecosystem.
+We’ll dissect funding approaches like donations, sponsorships, and open core, and ask some uncomfortable questions: Why are we still relying on volunteers to power global infrastructure? Is it time for an Open Source tax? Would paying volunteers actually motivate or demotivate them?
+This is not just a talk about money. It’s a call to radically rethink what sustainability really means for Open Source, and how we can build a future that doesn’t run on burnout.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/L3BK7S/feedback/</feedback_url>
+        <persons>
+          <person id="5257">Marga Manterola</person>
+        </persons>
+        <attachments>
+          <attachment type="slides" href="https://fosdem.org/2026/events/attachments/L3BK7S-free-as-in-burned-out/slides/267214/freeasinb_we32gjc.pdf">Slides</attachment>
+        </attachments>
+        </event>
+      <event guid="0c3e9ae5-e5fa-57e4-92af-75fd8babd0b0" id="7875">
+        <date>2026-02-01T10:00:00+01:00</date>
+        <start>10:00</start>
+        <duration>00:50</duration>
+        <room>Janson</room>
+        <slug>9QVUEC-strategy_for_trusting_your_employer_in_open_source_a_historical_approach</slug>
+        <url>https://fosdem.org/2026/schedule/event/9QVUEC-strategy_for_trusting_your_employer_in_open_source_a_historical_approach/</url>
+        <title>Strategy for Trusting your Employer in Open Source: a Historical Approach</title>
+        <subtitle />
+        <track slug="main">Main Track</track>
+        <type>maintrack</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;In today's world everyone just gets open source ... at least you don't
+have to explain what it is any more.  However, the way a corporation
+runs is based on transaction needs rather than deep philosophical
+beliefs, so Open Source and your place within a corporation (and often
+your value to it) depend on your ability to translate between these
+two positions.  This talk aims to equip modern open source developers
+with the ability to navigate this translation effectively.  And,
+although the transaction nature means trust is fleeting, constantly
+adjusting to the transactional needs can build fleeting trust into a
+longer term reliance.&lt;/p&gt;
+&lt;p&gt;Although Linux isn't the first open source project, it is the first
+one to begin successfully co-opting corporations into its development
+model. In the beginning Linux was a wholly volunteer operation that
+leaked into corporate data centres via subversive means.  When the
+leak became a flood those in charge of the data centres reluctantly
+blessed Linux deployment to avoid being swept away.  This meant that
+all the ancillary producers (drivers for hardware, databases,
+industrial applications etc.) all had to come to Linux on its own
+terms (which we, the Linux community hadn't actually thought about at
+the time).  It also meant that relationships that began completely
+antagonistically usually ended up being harmonious (yesterday's enemy
+almost always became today's friend). The result was a years long
+somewhat collaborative project to develop rules of engagement between
+open source projects and corporations.&lt;/p&gt;
+&lt;p&gt;This talk will cover three things that came out of these rules of
+engagement:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;agency: a corporation deals with open source through its developers
+at the code face.  They are empowered to make decisions on its behalf
+way beyond any proprietary developer ever was and this empowerment
+changes the internal as well as external dynamics of employer to
+employee interaction.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Mutual Development: As an open source contributor you become
+responsible for deciding what's best for the project (and persuading
+your employer to agree).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Strategic misalignment: although corporations understand that they
+have to do open source, internally there's often an uneven penetration
+of how to do it.  Thus a significant part of a good open source
+employees time is spent doing internal alignment to make sure internal
+lack of comprehension doesn't get it the way of sound execution.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;We'll give examples of how to leverage these rules, an understanding
+of which will allow you to build a shifting transactional trust
+between you want your employer.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/9QVUEC/feedback/</feedback_url>
+        <persons>
+          <person id="1795">James Bottomley</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      </room>
+    <room name="K.1.105 (La Fontaine)" slug="k1105">
+      <event guid="7ec53b6a-7ca7-5a11-adf9-3b2120e3bad1" id="6907">
+        <date>2026-02-01T09:00:00+01:00</date>
+        <start>09:00</start>
+        <duration>00:50</duration>
+        <room>K.1.105 (La Fontaine)</room>
+        <slug>FVFEAM-know_your_enemies_live_exploit_of_a_php_engine_security_breach</slug>
+        <url>https://fosdem.org/2026/schedule/event/FVFEAM-know_your_enemies_live_exploit_of_a_php_engine_security_breach/</url>
+        <title>Know Your Enemies: Live Exploit of a PHP Engine Security Breach</title>
+        <subtitle />
+        <track slug="main_k">Main Track (K-building)</track>
+        <type>maintrack</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;All programming languages have their foundations: the engine that interprets your code and makes everything run. In PHP, this is the Zend Engine, a critical piece of software that powers millions of applications worldwide. When everything works, you don’t even think about it. You deploy to production, and the engine does its magic behind the scenes.&lt;/p&gt;
+&lt;p&gt;But what happens when something goes wrong in that core? What if a subtle bug opens the door to a full security breach? Suddenly, the invisible foundation becomes the most important part of the story.&lt;/p&gt;
+&lt;p&gt;Let’s shine a light on two such cases: a recent, real vulnerability in the PHP engine (which has since been patched), and a backdoor that, just a few years ago, actually made it into the release candidate and allowed remote code execution. We’ll walk through how each issue could be exploited and, most importantly, what lessons developers can draw from them. And yes, there will be live, local, sandboxed demos of both exploits in action. Ready to dive in?&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/FVFEAM/feedback/</feedback_url>
+        <persons>
+          <person id="5264">Alexandre Daubois</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      <event guid="90d6f0c9-8ea6-56e4-848f-2741547dc78a" id="7958">
+        <date>2026-02-01T10:00:00+01:00</date>
+        <start>10:00</start>
+        <duration>00:50</duration>
+        <room>K.1.105 (La Fontaine)</room>
+        <slug>NS7DF7-hidden-life-of-infrastructure</slug>
+        <url>https://fosdem.org/2026/schedule/event/NS7DF7-hidden-life-of-infrastructure/</url>
+        <title>The Hidden Life of Infrastructure: How Control Moves Through Code, Chips, and Nations</title>
+        <subtitle />
+        <track slug="main_k">Main Track (K-building)</track>
+        <type>maintrack</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;This talk is about how risk and control moves through the computational stack, from transistors to firmware, from chip monopolies to satellite networks, from invisible maintainers to AI accelerators. We'll walk through the failures that mattered: Heartbleed. Log4Shell. Spectre. The Garmin ransomware attack. The XZ backdoor. Not because they broke things, but because they showed us where power actually lives, and how fragile those concentrations really are.&lt;/p&gt;
+&lt;p&gt;Every one of those failures revealed something: how physical constraints shape digital power, how a single unpaid maintainer can hold up half the internet, how optimization culture erodes resilience. They showed us that nations, economies, and individual freedom now depend on infrastructure most people will never see.&lt;/p&gt;
+&lt;p&gt;But here's the thing: Open Source built that infrastructure. And Open Source can reshape it.
+This is about understanding where we are, how we got here, and what it means to build systems that distribute power instead of concentrating it. Because the people who write the code should be the ones who decide how it works, and who it works for.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/NS7DF7/feedback/</feedback_url>
+        <persons>
+          <person id="5729">Sal Kimmich</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      </room>
+    <room name="H.1301 (Cornil)" slug="h1301">
+      <event guid="684f0743-0873-532e-aa61-980585a68f4e" id="9115">
+        <date>2026-02-01T09:00:00+01:00</date>
+        <start>09:00</start>
+        <duration>00:50</duration>
+        <room>H.1301 (Cornil)</room>
+        <slug>TYX3FF-accessible_software_performance</slug>
+        <url>https://fosdem.org/2026/schedule/event/TYX3FF-accessible_software_performance/</url>
+        <title>Accessible software performance</title>
+        <subtitle />
+        <track slug="software-performance">Software Performance</track>
+        <type>devroom</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;Nowadays, in the software industry, we already have a lot of ways to improve performance of our applications: compilers become better and better each year in the optimization field, we have a lot of tools like Linux perf and Intel VTune to analyze performance. Even algorithms are still improving in various domains! But how many of these improvements are actually adopted in the industry, and how difficult it is to adopt them in reality? That's an interesting question!&lt;/p&gt;
+&lt;p&gt;In this talk, I want to show you:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Why accessibility of software performance matters&lt;/li&gt;
+&lt;li&gt;How various software optimization approaches are different from the adoption easiness perspective: from different compiler optimizations to semi-automatic optimizations to a manual approach&lt;/li&gt;
+&lt;li&gt;What things can be improved and how&lt;/li&gt;
+&lt;li&gt;Many related open-source examples from my practice&lt;/li&gt;
+&lt;li&gt;Share with you an idea behind the "Software performance" devroom&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I hope after the talk you get an interesting perspective on software performance to think about.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/TYX3FF/feedback/</feedback_url>
+        <persons>
+          <person id="3527">Alexander Zaitsev</person>
+        </persons>
+        <attachments>
+          <attachment type="slides" href="https://fosdem.org/2026/events/attachments/TYX3FF-accessible_software_performance/slides/267226/fosdem_20_eeud2fx.pdf">Slides</attachment>
+        </attachments>
+        </event>
+      <event guid="1892aa79-35f3-5791-a6c7-b986695d0368" id="9257">
+        <date>2026-02-01T09:50:00+01:00</date>
+        <start>09:50</start>
+        <duration>00:40</duration>
+        <room>H.1301 (Cornil)</room>
+        <slug>BBYZLU-gpu-performance-monitoring</slug>
+        <url>https://fosdem.org/2026/schedule/event/BBYZLU-gpu-performance-monitoring/</url>
+        <title>Beyond nvidia-smi: Tools for Real GPU Performance Metrics</title>
+        <subtitle />
+        <track slug="software-performance">Software Performance</track>
+        <type>devroom</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;Relying only on nvidia-smi is like measuring highway usage by checking if any car is present, not how many lanes are full. &lt;/p&gt;
+&lt;p&gt;This talk reveals the metrics nvidia-smi doesn't show and introduces open source tools that expose actual GPU efficiency metrics.&lt;/p&gt;
+&lt;p&gt;We'll cover:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Why GPU Utilization is not same as GPU Efficiency.&lt;/li&gt;
+&lt;li&gt;Deep dive into relevant key metrics: SM metrics, Tensor Core metrics, Memory metrics explained.&lt;/li&gt;
+&lt;li&gt;Practical gpu profiling and monitoring setup.&lt;/li&gt;
+&lt;li&gt;Identifying bottlenecks in inference workloads.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Attendees will leave understanding how to identify underutilized GPU and discover real optimization opportunities across inference workloads.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/BBYZLU/feedback/</feedback_url>
+        <persons>
+          <person id="3994">YASH PANCHAL</person>
+        </persons>
+        <attachments>
+          <attachment type="slides" href="https://fosdem.org/2026/events/attachments/BBYZLU-gpu-performance-monitoring/slides/267271/beyond_nv_fxjpcvs.pdf">Slides</attachment>
+        </attachments>
+        </event>
+      </room>
+    <room name="AW1.120" slug="aw1120">
+      <event guid="6b343a4c-5d17-547a-a3b3-0909f5fd1f2c" id="8754">
+        <date>2026-02-01T09:00:00+01:00</date>
+        <start>09:00</start>
+        <duration>00:30</duration>
+        <room>AW1.120</room>
+        <slug>B7NQDY-openflexure-research</slug>
+        <url>https://fosdem.org/2026/schedule/event/B7NQDY-openflexure-research/</url>
+        <title>From printers and Python to pondlife and pathology: research into and using the OpenFlexure Microscope</title>
+        <subtitle />
+        <track slug="open-research">Open Research</track>
+        <type>devroom</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;The OpenFlexure Microscope is an open source, laboratory-grade robotic microscope, used by a diverse community including academic researchers, engineers, educators, pathologists and hobbyists (https://openflexure.org/, https://openflexure.discourse.group/). Users from over 60 countries have developed and used the device for everything ranging from exploring their garden's wildlife, to training medical students to diagnose cancer. Joe presents his experience as an academic member of the OpenFlexure development team for the last eight years. While his work focuses on the medical applications of the Microscope, research is planned and prioritised to benefit all members of the community. Development of the OpenFlexure software has enabled smart microscopy on the OpenFlexure Microscope, with automated sample identification, smart path planning and image processing, bringing novel research techniques such as digital pathology into new environments which traditionally lack the infrastructure to support them (https://gitlab.com/openflexure/openflexure-microscope-server, https://gitlab.com/openflexure/openflexure-microscope). The research builds on FOSS software and libraries, including Arduino and OpenCV, and extends open science by improving access to essential hardware. This is reflected in the range of OpenFlexure publications from outside the core development team, including peer reviewed articles in the fields of engineering, machine learning, medicine and social science.&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/B7NQDY/feedback/</feedback_url>
+        <persons>
+          <person id="3480">Joe Knapper</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      <event guid="49c2ac9a-9a87-50ef-98af-c441fac0f875" id="8333">
+        <date>2026-02-01T09:30:00+01:00</date>
+        <start>09:30</start>
+        <duration>00:30</duration>
+        <room>AW1.120</room>
+        <slug>7WCLWM-dissco-community-curation</slug>
+        <url>https://fosdem.org/2026/schedule/event/7WCLWM-dissco-community-curation/</url>
+        <title>Community Curation of Natural Science Collections with DiSSCo</title>
+        <subtitle />
+        <track slug="open-research">Open Research</track>
+        <type>devroom</type>
+        <language>en</language>
+        <abstract>&lt;p&gt;At the current rate of digitization, it is estimated that it would take hundreds of years to fully digitize the natural science collections of Europe. In the face of the biodiversity crisis, we urgently need to scale up digitization to equip researchers with the tools to tackle this challenge. &lt;/p&gt;
+&lt;p&gt;The Distributed System of Scientific Collections, DiSSCo, is a fully open source European infrastructure that is bringing together over 300 institutions into a unified, digital natural science collection. DiSSCo harmonizes data into one data model and enables sharing human expertise and machine services across institutions. &lt;/p&gt;
+&lt;p&gt;Through annotating specimen records on the platform, experts from around the world can contribute to curation and enhancement of data. Most crucially, taxonomists, whose expertise is highly specialized and sought after, can easily share their knowledge and improve specimen data across institutions. &lt;/p&gt;
+&lt;p&gt;Leveraging a shared data model, machine agents can further improve and enhance specimen data, through linking to other infrastructures, georeferencing, and even label transcription. Instead of being confined to a single institution, services adapted for DiSSCo can be applied to any specimen in Europe, breaking institutional silos and furthering collaboration. &lt;/p&gt;
+&lt;p&gt;These efforts culminate in a digital extended specimen, which acts as a “digital twin” to the physical object, with links to publications, genetic sequences, and other related information. &lt;/p&gt;
+&lt;p&gt;This presentation gives an overview of the progress of the DiSSCo infrastructure, collaboration with researchers and collection managers, and the future of DiSSCo’s development. &lt;/p&gt;
+&lt;p&gt;https://disscover.dissco.eu/ 
+https://github.com/diSSCo&lt;/p&gt;</abstract>
+        <description />
+        <feedback_url>https://pretalx.fosdem.org/fosdem-2026/talk/7WCLWM/feedback/</feedback_url>
+        <persons>
+          <person id="6227">Soulaine Theocharides</person>
+        </persons>
+        <attachments>
+        </attachments>
+        </event>
+      </room>
+    </day>
+</schedule>

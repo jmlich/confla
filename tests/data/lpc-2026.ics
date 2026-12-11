@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CERN//INDICO//EN
+BEGIN:VEVENT
+SUMMARY:Amortizing CPU wakeup costs
+DTSTART:20261006T150500Z
+DTEND:20261006T152500Z
+DTSTAMP:20261211T151200Z
+UID:indico-contribution-2579@lpc.events
+DESCRIPTION:Speakers: Samuel Wu (Google)\n\nTransitioning a CPU into and o
+ ut of idle has a non-negligible energy overhead. During low-utilization st
+ ates\, frequent background wakeups repeatedly pay this "wakeup tax." Becau
+ se the Energy Model only prices active OPP power and not idle-state transi
+ tion costs\, EAS defaults to spreading tasks across a cluster rather than 
+ packing them.\n\nPrototyping with sched_ext on a Pixel 9 running Linux 7.1
+  as a proof-of-concept\, we measure the power and latency tradeoffs of bat
+ ching non-urgent wakeups onto already-active CPUs. We show that reducing i
+ dle exits measurably lowers CPU power\, and that the tail-latency penalty 
+ of packing comes from committing tasks to a specific CPU at wakeup time. D
+ eferring CPU selection until dispatch time achieves the same power savings
+  at a fraction of the latency cost.\n\nDiscussion points:\n\n- Energy Awar
+ e Scheduling: Should the Energy Model expose an idle-exit cost term\, or r
+ ely on a low-utilization packing heuristic?\n- Cluster-scoped deferral: Ca
+ n we support cluster-scoped task push-pull (similar to RT pushable tasks) 
+ instead of committing at select_task_rq()? Would this make it easier to ba
+ tch?\n- Classifying latency-tolerance: What task QoS hints and system-stat
+ e signals should govern wakeup deferral?\n\nhttps://lpc.events/event/20/co
+ ntributions/2579/
+LOCATION:"Club A" (Prague Congress Centre)
+URL:https://lpc.events/event/20/contributions/2579/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Synx: Cross-core synchronization
+DTSTART:20261007T153500Z
+DTEND:20261007T160000Z
+DTSTAMP:20261211T151200Z
+UID:indico-contribution-2507@lpc.events
+DESCRIPTION:Speakers: Pravin Kumar Ravi (Qualcomm Innovation Center\, Inc.
+ )\n\n## Abstract\n\nModern SoCs increasingly run parts of a single pipelin
+ e (AI/ML\,\nvision\, camera\, graphics\, sensors) across a mix of Linux dr
+ ivers\nand firmwares on remote processors (NPUs and AI processors\, ISPs\,
+ \ncompanion cores). Coordinating that pipeline requires\nsynchronization o
+ bjects that can be created\, synchronously or\nasynchronously waited on\, 
+ signaled\, and released by *any*\nparticipant core\, Linux and non-Linux\,
+  with lifetime tracked\nsomewhere no single core owns outright.\n\n`dma_fe
+ nce` solves the local version of this problem well\, but its\nlifetime and
+  callback model assumes a single kernel's view of the\nworld. We've develo
+ ped Synx\, a global handle/refcount table for\nthis exact cross-processor 
+ case\, and posted an RFC to dri-devel\nand linux-arm-msm describing the mo
+ del and the specific properties\ndma-fence doesn't currently cover (refer 
+ supporting links).\n\nLetting any two remote processors signal each other 
+ directly\,\nwithout routing through the Linux host\, cuts latency and avoi
+ ds an\nunnecessary CPU wake-up. The solution has shown power and\nperforma
+ nce benefits in the last few generations of Qualcomm\nmobile and XR chipse
+ ts\, and is gathering more use cases\,\nspecifically ones involving AI pip
+ elines.\n\nChristian König redirects us to solve remote signaling in\nuse
+ rspace: a userspace fence/signaling point model based on\ndma-buf\, citing
+  XE's userspace wait support\, `eventfd`\, and ROCm\nevents as precedent\,
+  with possible common ground centered around\n`eventfd`.\n\n## Discussion 
+ points\n\n(Supposed to evolve as email thread develops)\n- the viability o
+ f a userspace vs. kernel-space fence model\n- the current remote-signaling
+  solutions from other vendors\n- scope as standalone or extend current fra
+ mework. Define\n  interfaces.\n- model the subsystem crash recovery and cl
+ eanup\n\n## Key people\n\n- Bartosz Golaszewski\n- Dmitry Baryshkov\, Srin
+ ivas Kandagatla (Driver Core MC\; also\n  Qualcomm colleagues who reviewed
+  Synx internally)\n- Christian König (engaged on the RFC thread)\n- Faith
+  Ekstrand / Xe authors (cited by König)\n\n## Supporting links\n- https:/
+ /lore.kernel.org/dri-devel/5f90bb35-994e-48bd-bf49-3001dcefa2ee@amd.com/\n
+ - https://lore.kernel.org/linux-arm-msm/20260806051915.2234481-1-pravinku@
+ quicinc.com/\n- formatted duplicate @ https://lore.kernel.org/dri-devel/20
+ 260806051915.2234481-1-pravinku@quicinc.com/\n\nhttps://lpc.events/event/2
+ 0/contributions/2507/
+LOCATION:"Club B+C" (Prague Congress Centre)
+URL:https://lpc.events/event/20/contributions/2507/
+END:VEVENT
+END:VCALENDAR
