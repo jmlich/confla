@@ -39,6 +39,7 @@ PageListPL {
         id: delegate
         contentHeight: Math.max(delegateText.paintedHeight, icon.height) + 2*styler.themePaddingMedium;
 
+        // the same square for every conference, also without a logo
         Image {
             id: icon;
             anchors.top: parent.top;
@@ -46,7 +47,11 @@ PageListPL {
             anchors.topMargin: styler.themePaddingMedium;
             anchors.leftMargin: styler.themePaddingMedium;
             width: styler.themeIconSizeLarge
+            height: styler.themeIconSizeLarge
+            sourceSize.width: styler.themeIconSizeLarge
+            sourceSize.height: styler.themeIconSizeLarge
             fillMode: Image.PreserveAspectFit
+            asynchronous: true
 
             source: (model.icon !== undefined) ? model.icon : "";
         }
