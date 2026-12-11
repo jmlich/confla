@@ -13,6 +13,8 @@ Item {
     property variant data;
     property variant currentConference; // menu entry of the open conference, data adds the parsed schedule
     property int lastUpdate: 0
+    // increase when the parser output changes, so that the cached schedules are parsed again
+    property int parserVersion: 2
     property string status: "idle"
 
     //    property variant secondPage
@@ -118,7 +120,8 @@ Item {
 
         var cache_version = configGet(conf_data['url']+"/version", 'INVALID_version');
 
-        if (cached.sessions === undefined || cached.room_order === undefined || parseInt(conf_data['version'], 10) !== parseInt(cache_version, 10)) {
+        if (cached.sessions === undefined || cached.room_order === undefined || cached.parser !== parserVersion
+                || parseInt(conf_data['version'], 10) !== parseInt(cache_version, 10)) {
             console.error("init_conference " + conf_data['version'] + " -> " + cache_version)
 
             download_conference(conf_data);
@@ -192,6 +195,29 @@ Item {
             return first
         }
         return first + "\n\n" + second
+    }
+
+    // for schedules without track colors, e.g. FOSDEM; light enough for black text
+    property var trackPalette: ["#e57373", "#64b5f6", "#81c784", "#ffb74d", "#ba68c8", "#4dd0e1", "#f06292",
+        "#aed581", "#7986cb", "#ffd54f", "#4db6ac", "#a1887f"]
+
+    // the same color for the same name, also after a schedule update
+    function paletteColor(name) {
+        var hash = 0
+        for (var i = 0; i < name.length; i++) {
+            hash = (hash * 31 + name.charCodeAt(i)) % 1000003
+        }
+        return trackPalette[hash % trackPalette.length]
+    }
+
+    // the color of the track, a palette color for a track without color or for the room of an event without track
+    function eventColor(tracks, track, room) {
+        for (var t = 0; t < tracks.length; ++t) {
+            if (tracks[t].name === track && tracks[t].color !== "") {
+                return tracks[t].color
+            }
+        }
+        return paletteColor(track !== "" ? track : room)
     }
 
     // "00:30", "0:30" or "00:30:00" to seconds
@@ -380,13 +406,7 @@ Item {
                     }
                     var event_end = event_start + durationSeconds(duration)
 
-                    var color = "#000000"
-                    for (var t = 0; t < tracks.length; ++t) {
-                        if (tracks[t].name === track && tracks[t].color !== "") {
-                            color = tracks[t].color
-                            break
-                        }
-                    }
+                    var color = eventColor(tracks, track, roomName)
 
                     sessions.push({
                                       "session_id": session_id,
@@ -536,7 +556,7 @@ Item {
                                   "duration": twoDigits(Math.floor(length / 60)) + ":" + twoDigits(length % 60),
                                   "room": room,
                                   "room_short": room,
-                                  "room_color": "#000000",
+                                  "room_color": eventColor(tracks, track, room),
                               })
                 event = null
                 continue
@@ -703,6 +723,7 @@ Item {
                     console.log("conf_data['url'] " + conf_data['url'])
                     // if (conferenceDetailPage.url === conf_data['url'] ) { // update UI only when showing same page
                     var obj = JSON.parse(parseSchedule(http.responseText, http.responseXML))
+                    obj.parser = parserVersion
                     for (var key in conf_data) {
                         obj[key] = conf_data[key]
                     }
