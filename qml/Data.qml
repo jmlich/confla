@@ -14,7 +14,7 @@ Item {
     property variant currentConference; // menu entry of the open conference, data adds the parsed schedule
     property int lastUpdate: 0
     // increase when the parser output changes, so that the cached schedules are parsed again
-    property int parserVersion: 2
+    property int parserVersion: 3
     property string status: "idle"
 
     //    property variant secondPage
@@ -174,6 +174,25 @@ Item {
         return text
     }
 
+    // <links><link href="...">title</link></links> and <attachments><attachment type="slides" href="...">
+    function nodeLinks(node, links) {
+        for (var i = 0; i < node.childNodes.length; ++i) {
+            var child = node.childNodes[i]
+            if (child.nodeName !== "link" && child.nodeName !== "attachment") {
+                continue
+            }
+            var href = nodeAttribute(child, "href")
+            if (href === "") {
+                continue
+            }
+            links.push({
+                           "title": nodeText(child).trim(),
+                           "url": href,
+                           "type": (child.nodeName === "attachment") ? nodeAttribute(child, "type") : ""
+                       })
+        }
+    }
+
     function nodeAttribute(node, name) {
         if (!node.attributes) {
             return ""
@@ -328,6 +347,9 @@ Item {
                     var description = ""
                     var track = ""
                     var person_ids = []
+                    var url = ""
+                    var feedback_url = ""
+                    var links = []
                     var session_id = nodeAttribute(eventNode, "id")
 
                     for (var l = 0; l < eventNode.childNodes.length; ++l) {
@@ -354,6 +376,16 @@ Item {
                             break
                         case "duration":
                             duration = nodeText(eventChild)
+                            break
+                        case "url":
+                            url = nodeText(eventChild).trim()
+                            break
+                        case "feedback_url":
+                            feedback_url = nodeText(eventChild).trim()
+                            break
+                        case "links":
+                        case "attachments":
+                            nodeLinks(eventChild, links)
                             break
                         case "persons":
                             for (var m = 0; m < eventChild.childNodes.length; ++m) {
@@ -423,6 +455,9 @@ Item {
                                       "room": roomName,
                                       "room_short": roomName,
                                       "room_color": color,
+                                      "url": url,
+                                      "feedback_url": feedback_url,
+                                      "links": links,
                                   })
                 }
             }
@@ -557,6 +592,9 @@ Item {
                                   "room": room,
                                   "room_short": room,
                                   "room_color": eventColor(tracks, track, room),
+                                  "url": (event.url !== undefined) ? event.url : "",
+                                  "feedback_url": "",
+                                  "links": [],
                               })
                 event = null
                 continue
@@ -585,6 +623,9 @@ Item {
                 break
             case "CATEGORIES":
                 event.track = icsUnescape(value).split(",")[0]
+                break
+            case "URL":
+                event.url = value
                 break
             case "DTSTART":
                 event.start = icsTime(value)
