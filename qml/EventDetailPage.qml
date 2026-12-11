@@ -122,7 +122,7 @@ PagePL {
 
                     text: model.name
                     color: styler.themePrimaryColor
-                    font.pixelSize: styler.themeFontSizeMedium
+                    font.pixelSize: styler.themeFontSizeLarge
                     wrapMode: Text.WordWrap
 
                 }
