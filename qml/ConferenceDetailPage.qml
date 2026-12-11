@@ -249,6 +249,10 @@ PagePL {
 
                     eventDetailPage.tags = model.tags_str;
                     eventDetailPage.session_id = model.session_id;
+                    eventDetailPage.eventEnd = parseInt(model.event_end, 10);
+                    eventDetailPage.talkUrl = model.url;
+                    eventDetailPage.feedbackUrl = model.feedback_url;
+                    eventDetailPage.links = JSON.parse(model.links);
                     eventDetailPage.inFavorites = schedulePage.isInFavorites(model.session_id);
                     app.pages.push(eventDetailPage);
                 }
@@ -377,6 +381,12 @@ PagePL {
                     }
 
                     item.tags_str = F.make_tags_str(obj)
+
+                    if ((typeof item.links) != (typeof "")) {
+                        item.links = JSON.stringify(item.links !== undefined ? item.links : []);
+                    }
+                    item.url = (item.url !== undefined) ? item.url : "";
+                    item.feedback_url = (item.feedback_url !== undefined) ? item.feedback_url : "";
 
                     currentEvents.append(item)
                     j++;

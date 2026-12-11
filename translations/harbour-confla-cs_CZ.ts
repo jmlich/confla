@@ -21,43 +21,44 @@
         <translation>Zobrazit proběhlé konference</translation>
     </message>
     <message id="conference-page-menu-search">
-        <location filename="../qml/ConferenceDetailPage.qml" line="16"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="17"/>
         <source>Search</source>
         <translation>Hledat</translation>
     </message>
     <message id="section-header-about">
-        <location filename="../qml/ConferenceDetailPage.qml" line="30"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="40"/>
         <source>About</source>
         <translation>O konferenci</translation>
     </message>
     <message id="section-about-places">
-        <location filename="../qml/ConferenceDetailPage.qml" line="98"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="108"/>
         <source>Important Places</source>
         <oldsource>Places</oldsource>
         <translation>Důležitá místa</translation>
     </message>
     <message id="section-header-schedule">
-        <location filename="../qml/ConferenceDetailPage.qml" line="149"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="159"/>
         <source>Schedule</source>
         <translation>Program</translation>
     </message>
     <message id="section-favorites">
-        <location filename="../qml/ConferenceDetailPage.qml" line="189"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="199"/>
         <source>Favorites</source>
         <translation>Oblíbené</translation>
     </message>
     <message id="section-header-links">
-        <location filename="../qml/ConferenceDetailPage.qml" line="116"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="126"/>
+        <location filename="../qml/EventDetailPage.qml" line="268"/>
         <source>Links</source>
         <translation>Odkazy</translation>
     </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="207"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="217"/>
         <source>Upcoming talks</source>
         <translation>Nadcházející přednášky</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="252"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="266"/>
         <source>News</source>
         <translation>Novinky</translation>
     </message>
@@ -194,20 +195,30 @@
         <source>Talk</source>
         <translation>Přednáška</translation>
     </message>
+    <message id="event-link-slides">
+        <location filename="../qml/EventDetailPage.qml" line="52"/>
+        <source>Slides</source>
+        <translation>Prezentace</translation>
+    </message>
     <message id="remove-from-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="209"/>
+        <location filename="../qml/EventDetailPage.qml" line="232"/>
         <source>Remove from favorites</source>
         <translation>Odstranit z oblíbených</translation>
     </message>
     <message id="add-to-favorites">
-        <location filename="../qml/EventDetailPage.qml" line="212"/>
+        <location filename="../qml/EventDetailPage.qml" line="235"/>
         <source>Add to favorites</source>
         <translation>Přidat do oblíbených</translation>
     </message>
     <message id="open-feedback-form">
-        <location filename="../qml/EventDetailPage.qml" line="229"/>
+        <location filename="../qml/EventDetailPage.qml" line="252"/>
         <source>Leave your feedback here</source>
         <translation>Dejte nám zpětnou vazbu</translation>
+    </message>
+    <message id="event-talk-web-page">
+        <location filename="../qml/EventDetailPage.qml" line="281"/>
+        <source>Talk web page</source>
+        <translation>Webová stránka přednášky</translation>
     </message>
     <message id="conference-list-page-list-is-empty">
         <location filename="../qml/ConferenceListPage.qml" line="36"/>

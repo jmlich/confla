@@ -153,3 +153,15 @@ js (function(title) { var d = dataSource.data; for (var i = 0; i < d.sessions.le
 js app.pages.push(eventDetailPage)
 wait 3000
 shot 17-openalt-talk-avatars
+
+# a FOSDEM talk after its end: the feedback form, the talk web page, slides, video and chat.
+# Without the speakers, so that the links fit on the screen.
+js app.pages.showRoot()
+wait 1000
+js conferenceListPage.openConference(conferenceListPage.conferenceAt(0).url)
+wait 2000
+js (function(title) { var d = dataSource.data; for (var i = 0; i < d.sessions.length; i++) { var s = d.sessions[i]; if (s.title !== title) continue; eventDetailPage.talkName = s.title; eventDetailPage.description = s.description; eventDetailPage.startTime = Qt.formatTime(new Date(s.event_start * 1000), "hh:mm"); eventDetailPage.endTime = Qt.formatTime(new Date(s.event_end * 1000), "hh:mm"); eventDetailPage.room = s.room; eventDetailPage.roomColor = s.room_color; eventDetailPage.tags = s.tags_str; eventDetailPage.session_id = s.session_id; eventDetailPage.eventEnd = s.event_end; eventDetailPage.talkUrl = s.url; eventDetailPage.feedbackUrl = s.feedback_url; eventDetailPage.links = JSON.parse(s.links); eventDetailPage.um.clear(); } })("Welcome to FOSDEM 2026")
+js app.pages.push(eventDetailPage)
+wait 1500
+shot 18-fosdem-talk-links
+js (function() { function find(item, text) { if (item.text === text && item.visible) return item; for (var i = 0; i < item.children.length; i++) { var found = find(item.children[i], text); if (found) return found; } return null; } var texts = ["Leave your feedback here", "Links", "Talk web page", "Talk slides", "Video recording (AV1/WebM)", "Chat room(web)"]; for (var i = 0; i < texts.length; i++) { if (!find(eventDetailPage, texts[i])) throw new Error("not visible on the talk page: " + texts[i]); } })()

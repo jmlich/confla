@@ -22,6 +22,11 @@ PagePL {
     property bool inFavorites: false;
 
     property string session_id;
+    property int eventEnd
+    property string talkUrl
+    property string feedbackUrl
+    property var links: []
+    property int currentTime: Math.floor(new Date().getTime() / 1000)
 
     signal addToFavorites(string session_id);
     signal removeFromFavorites(string session_id);
@@ -29,6 +34,24 @@ PagePL {
 
     ListModel {
         id: usersModel;
+    }
+
+    Timer {
+        interval: 60000
+        running: true
+        repeat: true
+        onTriggered: currentTime = Math.floor(new Date().getTime() / 1000)
+    }
+
+    function linkTitle(link) {
+        if (link.title !== "") {
+            return link.title
+        }
+        if (link.type === "slides") {
+            //% "Slides"
+            return qsTrId("event-link-slides")
+        }
+        return link.url
     }
 
 
@@ -223,15 +246,63 @@ PagePL {
 
         ButtonPL {
             anchors.horizontalCenter: parent.horizontalCenter
-            visible: (conferenceDetailPage.feedback_url !== '')
+            visible: (feedbackUrl !== "" || conferenceDetailPage.feedback_url !== '') && eventEnd <= currentTime
 
             //% "Leave your feedback here"
             text: qsTrId("open-feedback-form")
             onClicked: {
+                if (feedbackUrl !== "") {
+                    Qt.openUrlExternally(feedbackUrl)
+                    return
+                }
                 var link = conferenceDetailPage.feedback_url;
                 link = link.replace(/\{url_id\}/, conferenceDetailPage.url_id)
                 link = link.replace(/\{session_id\}/, session_id)
                 Qt.openUrlExternally( link )
+            }
+        }
+
+        SectionHeader {
+            id: linksHeader
+            //% "Links"
+            text: qsTrId("section-header-links")
+            visible: talkUrl !== "" || links.length > 0
+        }
+
+        ListItemPL {
+            id: talkUrlItem
+            contentHeight: talkUrlText.paintedHeight + styler.themePaddingLarge
+            visible: talkUrl !== ""
+            Text {
+                id: talkUrlText
+                x: styler.themePaddingLarge
+                width: parent.width - 2 * styler.themePaddingLarge
+                //% "Talk web page"
+                text: qsTrId("event-talk-web-page")
+                anchors.verticalCenter: parent.verticalCenter
+                color: talkUrlItem.highlighted ? styler.themeHighlightColor : styler.themePrimaryColor
+                wrapMode: Text.Wrap
+                font.pixelSize: styler.themeFontSizeMedium
+            }
+            onClicked: Qt.openUrlExternally(talkUrl)
+        }
+
+        Repeater {
+            model: links
+            delegate: ListItemPL {
+                id: linkDelegate
+                contentHeight: linkDelegateText.paintedHeight + styler.themePaddingLarge
+                Text {
+                    id: linkDelegateText
+                    x: styler.themePaddingLarge
+                    width: parent.width - 2 * styler.themePaddingLarge
+                    text: linkTitle(modelData)
+                    anchors.verticalCenter: parent.verticalCenter
+                    color: linkDelegate.highlighted ? styler.themeHighlightColor : styler.themePrimaryColor
+                    wrapMode: Text.Wrap
+                    font.pixelSize: styler.themeFontSizeMedium
+                }
+                onClicked: Qt.openUrlExternally(modelData.url)
             }
         }
 
