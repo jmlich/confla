@@ -102,6 +102,7 @@ js (function() { var m = mapPage.mapWidget; if (m.selectedIndex !== m.places.cou
 js (function() { var m = mapPage.mapWidget; for (var i = 0; i < m.places.count; i++) if (m.places.get(i).name === "AW building, H") mapPage.showTalksAt(i); })()
 wait 1500
 js (function() { if (app.pages.currentItem !== searchPage || searchPage.resultCount !== 8) throw new Error("talks in AW building, H: " + searchPage.resultCount) })()
+js (function() { var m = mapPage.mapWidget; for (var i = 0; i < m.places.count; i++) { var p = m.places.get(i); if (p.name === "AW building, H" && p.location !== "https://nav.fosdem.org/l/aw1120") throw new Error("c3nav of AW building, H: " + p.location) } })()
 
 # OpenAlt: links, floor plan and rooms with floors from the menu
 js app.pages.showRoot()
