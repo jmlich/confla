@@ -9,6 +9,23 @@ PageListPL {
 
     signal selectConference(variant conf_data, bool replace );
 
+    property bool showPastConferences: false
+
+    pageMenu: PageMenuPL {
+        PageMenuItemPL {
+            text: page.showPastConferences ?
+                      //% "Hide past conferences"
+                      qsTrId("conference-list-page-menu-hide-past") :
+                      //% "Show past conferences"
+                      qsTrId("conference-list-page-menu-show-past")
+            onClicked: {
+                page.showPastConferences = !page.showPastConferences
+                dataSource.configSet("show_past_conferences", page.showPastConferences ? "true" : "false")
+                dataSource.updateUI()
+            }
+        }
+    }
+
     ListModel {
         id: conferencesListModel;
     }
@@ -69,7 +86,7 @@ PageListPL {
         }
     }
 
-    // opens the conference when it is still in the list, ended conferences are not listed
+    // opens the conference when it is still in the list, ended conferences are listed only on request
     function openConference(url) {
         for (var i = 0; i < conferencesListModel.count; i++) {
             if (conferencesListModel.get(i).url === url) {
@@ -104,7 +121,7 @@ PageListPL {
 
                 var now = new Date();
 
-                if (endDate < now) {
+                if (endDate < now && !showPastConferences) {
                     // console.log("SKIP " + conf.title + " (in past " + endDate + ")")
                     continue;
                 }

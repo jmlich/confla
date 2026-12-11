@@ -56,6 +56,7 @@ Item {
     }
 
     function init_data() {
+        conferenceListPage.showPastConferences = (configGet("show_past_conferences", "false") === "true");
         read_cache();
         check_updates();
 
