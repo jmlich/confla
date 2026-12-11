@@ -88,6 +88,7 @@ PageListPL {
             "title": item.title,
             "version": item.version,
             "rooms": JSON.parse(item.rooms),
+            "c3nav_base": item.c3nav_base,
             "links": JSON.parse(item.links),
         }
     }
@@ -108,6 +109,14 @@ PageListPL {
             return conf.metadata.links
         }
         return []
+    }
+
+    // the indoor navigation of FOSDEM and CCC, rooms with a c3nav_slug open in it
+    function conferenceC3navBase(conf) {
+        if (conf.metadata !== undefined && conf.metadata.c3nav_base !== undefined) {
+            return conf.metadata.c3nav_base
+        }
+        return ""
     }
 
     // Giggity keeps room locations in metadata.rooms, some menu entries have them at the top level
@@ -147,6 +156,7 @@ PageListPL {
                     "version": conf.version,
                     // ListModel would turn an array into a nested model, keep it as JSON
                     "rooms": JSON.stringify(conferenceRooms(conf)),
+                    "c3nav_base": conferenceC3navBase(conf),
                     "links": JSON.stringify(conferenceLinks(conf)),
                 }
 
@@ -161,6 +171,7 @@ PageListPL {
                     "title": conf.title,
                     "version": conf.version,
                     "rooms": conferenceRooms(conf),
+                    "c3nav_base": conferenceC3navBase(conf),
                     "links": conferenceLinks(conf),
                 }
 

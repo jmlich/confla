@@ -26,6 +26,9 @@ PagePL {
     property string talkUrl
     property string feedbackUrl
     property var links: []
+    // c3nav indoor navigation, or a map, from the rooms of the Giggity menu
+    readonly property string roomLocation: (dataSource.data !== undefined)
+        ? F.roomLocation(dataSource.data.rooms, dataSource.data.c3nav_base, room) : ""
     property int currentTime: Math.floor(new Date().getTime() / 1000)
 
     signal addToFavorites(string session_id);
@@ -90,13 +93,31 @@ PagePL {
 
         }
 
-        Text {
-            id: roomLabel
+        Item {
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.margins: styler.themePaddingMedium;
-            color: styler.themeSecondaryColor
-            font.pixelSize: styler.themeFontSizeSmall
+            height: Math.max(roomLabel.height, roomButton.visible ? roomButton.height : 0)
+
+            Text {
+                id: roomLabel
+                anchors.left: parent.left
+                anchors.right: roomButton.left
+                anchors.verticalCenter: parent.verticalCenter
+                color: styler.themeSecondaryColor
+                font.pixelSize: styler.themeFontSizeSmall
+            }
+
+            IconButtonPL {
+                id: roomButton
+                objectName: "roomNavigateButton"
+                anchors.right: parent.right
+                anchors.verticalCenter: parent.verticalCenter
+                visible: page.roomLocation !== ""
+                iconName: styler.iconMyPosition
+                iconHeight: styler.themeIconSizeSmall
+                onClicked: Qt.openUrlExternally(page.roomLocation)
+            }
         }
 
 

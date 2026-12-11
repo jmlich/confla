@@ -472,3 +472,25 @@ function matchesSearch(text, query) {
     }
     return true;
 }
+
+// Where a schedule room is, as Giggity finds it: the first menu room whose name, a regular expression,
+// matches. A room with a c3nav_slug opens in the indoor navigation, others on a map. Empty when unknown.
+function roomLocation(rooms, c3navBase, roomName) {
+    if (rooms === undefined || roomName === "") {
+        return "";
+    }
+    for (var i = 0; i < rooms.length; i++) {
+        var room = rooms[i];
+        if (!new RegExp("^(" + room.name + ")$").test(roomName)) {
+            continue;
+        }
+        if (room.c3nav_slug !== undefined && c3navBase) {
+            return c3navBase + "/l/" + room.c3nav_slug;
+        }
+        if (room.latlon !== undefined) {
+            var name = (room.show_name !== undefined) ? room.show_name + " (" + roomName + ")" : roomName;
+            return "geo:0,0?q=" + room.latlon[0] + "," + room.latlon[1] + "(" + encodeURIComponent(name) + ")";
+        }
+    }
+    return "";
+}

@@ -26,6 +26,7 @@
 						"type": "image/png"
 					}
 				],
+				"c3nav_base": "https://nav.fosdem.org",
 				"rooms": [
 					{
 						"name": "Janson",
