@@ -19,6 +19,14 @@ protected:
         // Qt 6 follows redirects by default, e.g. fosdem.org/2026 -> archive.fosdem.org/2026
         new_req.setAttribute(QNetworkRequest::FollowRedirectsAttribute, true);
 #endif
+        // Only the QML image loader allows HTTP pipelining. Images may come from the cache even when they are old,
+        // so they load offline too. XMLHttpRequest (the menu and the schedules) always asks the server.
+        if (req.attribute(QNetworkRequest::HttpPipeliningAllowedAttribute).toBool()) {
+            new_req.setAttribute(QNetworkRequest::CacheLoadControlAttribute, QNetworkRequest::PreferCache);
+        } else {
+            new_req.setAttribute(QNetworkRequest::CacheLoadControlAttribute, QNetworkRequest::AlwaysNetwork);
+            new_req.setAttribute(QNetworkRequest::CacheSaveControlAttribute, false);
+        }
         QNetworkReply *reply = QNetworkAccessManager::createRequest( op, new_req, outgoingData );
         return reply;
     }
