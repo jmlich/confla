@@ -159,8 +159,42 @@ Item {
         http.send()
     }
 
+    // text of an element, also when it is empty or split into text and CDATA nodes
+    function nodeText(node) {
+        var text = ""
+        for (var i = 0; i < node.childNodes.length; ++i) {
+            var child = node.childNodes[i]
+            if (child.nodeType === 3 || child.nodeType === 4) {
+                text += child.nodeValue
+            }
+        }
+        return text
+    }
+
+    function nodeAttribute(node, name) {
+        if (!node.attributes) {
+            return ""
+        }
+        for (var a = 0; a < node.attributes.length; ++a) {
+            if (node.attributes[a].nodeName === name) {
+                return node.attributes[a].nodeValue
+            }
+        }
+        return ""
+    }
+
+    // "00:30", "0:30" or "00:30:00" to seconds
+    function durationSeconds(duration) {
+        var parts = duration.split(":")
+        if (parts.length < 2) {
+            return 0
+        }
+        return parseInt(parts[0], 10) * 3600 + parseInt(parts[1], 10) * 60
+    }
+
+    // frab XML, from pretalx, pentabarf (FOSDEM, DebConf), frab (CCC), OSEM and others
     function xmlToJSON(xml) {
-        var doc = xml.documentElement
+        var doc = xml ? xml.documentElement : null
 
         if (!doc) {
             console.error("Invalid XML document")
@@ -170,274 +204,215 @@ Item {
         var sessions = []
         var days = []
         var users = []
+        var user_ids = {}
         var tracks = []
         var room_order = [] // rooms as the conference orders them in the XML
-
+        var biographies = {} // FOSDEM lists the speakers with their biographies after the days
 
         for (var i = 0; i < doc.childNodes.length; ++i) {
             var dayNode = doc.childNodes[i]
-            if (dayNode.nodeName === "conference") {
+            if (dayNode.nodeName === "persons") {
                 for (var j = 0; j < dayNode.childNodes.length; ++j) {
-                    var trackNode = dayNode.childNodes[j]
-                    if (trackNode.nodeName !== "track")
+                    var personNode = dayNode.childNodes[j]
+                    if (personNode.nodeName !== "person") {
                         continue
-
-                    var name = ""
-                    var slug = ""
-                    var color = ""
-
-                    if (trackNode.attributes && trackNode.attributes.length > 0) {
-                        for (var a = 0; a < trackNode.attributes.length; ++a) {
-                            var attr = trackNode.attributes[a]
-                            switch (attr.nodeName) {
-                            case "name":
-                                name = attr.nodeValue
-                                break
-                            case "slug":
-                                slug = attr.nodeValue
-                                break
-                            case "color":
-                                color = attr.nodeValue
-                                break
-                            }
+                    }
+                    for (var c = 0; c < personNode.childNodes.length; ++c) {
+                        if (personNode.childNodes[c].nodeName === "biography") {
+                            biographies[nodeAttribute(personNode, "id")] = nodeText(personNode.childNodes[c])
                         }
                     }
-
-                    tracks.push({
-                                    name: name,
-                                    slug: slug,
-                                    color: color
-                                })
                 }
             }
-            if (dayNode.nodeName === "tracks") {
+            // tracks are in <conference> or in <tracks>
+            if (dayNode.nodeName === "conference" || dayNode.nodeName === "tracks") {
                 for (var j = 0; j < dayNode.childNodes.length; ++j) {
                     var trackNode = dayNode.childNodes[j]
-                    if (trackNode.nodeName !== "track")
+                    if (trackNode.nodeName !== "track") {
                         continue
-
-                    var name = ""
-                    var slug = ""
-                    var color = ""
-
-                    name = trackNode.firstChild.nodeValue
-
-                    if (trackNode.attributes && trackNode.attributes.length > 0) {
-                        for (var a = 0; a < trackNode.attributes.length; ++a) {
-                            var attr = trackNode.attributes[a]
-                            switch (attr.nodeName) {
-                            case "color":
-                                color = attr.nodeValue
-                                break
-                            }
-                        }
                     }
-
+                    var trackName = nodeAttribute(trackNode, "name")
+                    if (trackName === "") {
+                        trackName = nodeText(trackNode)
+                    }
                     tracks.push({
-                                    name: name,
-                                    slug: slug,
-                                    color: color
+                                    name: trackName,
+                                    slug: nodeAttribute(trackNode, "slug"),
+                                    color: nodeAttribute(trackNode, "color")
                                 })
                 }
             }
 
+            if (dayNode.nodeName !== "day") {
+                continue
+            }
 
-            if (dayNode.nodeName === "day") {
-                var dayDate = ""
-                if (dayNode.attributes && dayNode.attributes.length > 0) {
-                    for (var a = 0; a < dayNode.attributes.length; ++a) {
-                        if (dayNode.attributes[a].nodeName === "date") {
-                            dayDate = dayNode.attributes[a].nodeValue
-                            break
-                        }
-                    }
+            var dayDate = nodeAttribute(dayNode, "date")
+            var dayStart = nodeAttribute(dayNode, "start")
+            if (dayDate === "") {
+                console.log("SKIP day without date " + dayStart)
+                continue
+            }
+            var dayStartTime
+            if (dayStart !== "") {
+                dayStartTime = Math.floor(new Date(dayStart).getTime() / 1000)
+            } else {
+                // midnight of the phone's time zone, as the events without <date>
+                var dateParts = dayDate.split("-")
+                dayStartTime = Math.floor(new Date(parseInt(dateParts[0], 10), parseInt(dateParts[1], 10) - 1,
+                                                   parseInt(dateParts[2], 10)).getTime() / 1000)
+            }
+            days.push(dayStartTime)
+            // the 40C3 schedule has an event before the start of its day
+            var dayFirstTime = dayStartTime
+
+            for (var j = 0; j < dayNode.childNodes.length; ++j) {
+                var roomNode = dayNode.childNodes[j]
+                if (roomNode.nodeName !== "room") {
+                    continue
                 }
 
-                // Extract day start timestamp
-                var dayStart = ""
-                if (dayNode.attributes && dayNode.attributes.length > 0) {
-                    for (var a = 0; a < dayNode.attributes.length; ++a) {
-                        if (dayNode.attributes[a].nodeName === "start") {
-                            dayStart = dayNode.attributes[a].nodeValue
-                            break
-                        }
-                    }
+                var roomName = nodeAttribute(roomNode, "name")
+                if (room_order.indexOf(roomName) === -1) {
+                    room_order.push(roomName)
                 }
 
-                if (dayDate == 0 ) {
-                    console.log("SKIP " +title + " invalid date " + dayStart + " " +dayDate)
-                    continue;
-                }
-
-                if (!dayStart) {
-                    dayStart = new Date(dayDate).toISOString()
-                }
-                days.push(Math.floor(new Date(dayStart).getTime() / 1000))
-
-
-
-                for (var j = 0; j < dayNode.childNodes.length; ++j) {
-                    var roomNode = dayNode.childNodes[j]
-                    if (roomNode.nodeName !== "room") {
+                for (var k = 0; k < roomNode.childNodes.length; ++k) {
+                    var eventNode = roomNode.childNodes[k]
+                    if (eventNode.nodeName !== "event") {
                         continue
                     }
 
-                    var roomName = ""
-                    if (roomNode.attributes && roomNode.attributes.length > 0) {
-                        for (var a = 0; a < roomNode.attributes.length; ++a) {
-                            if (roomNode.attributes[a].nodeName === "name") {
-                                roomName = roomNode.attributes[a].nodeValue
-                                break
-                            }
-                        }
-                    }
+                    var title = ""
+                    var date = ""
+                    var start = ""
+                    var duration = ""
+                    var abstractText = ""
+                    var description = ""
+                    var track = ""
+                    var person_ids = []
+                    var session_id = nodeAttribute(eventNode, "id")
 
-                    if (room_order.indexOf(roomName) === -1) {
-                        room_order.push(roomName)
-                    }
+                    for (var l = 0; l < eventNode.childNodes.length; ++l) {
+                        var eventChild = eventNode.childNodes[l]
 
-                    for (var k = 0; k < roomNode.childNodes.length; ++k) {
-                        var eventNode = roomNode.childNodes[k]
-                        if (eventNode.nodeName !== "event") {
-                            continue
-                        }
-
-                        var title = ""
-                        var start = ""
-                        var duration = ""
-                        var description = ""
-                        var track = ""
-                        var persons = []
-                        var person_ids = []
-                        var session_id = ""
-                        if (eventNode.attributes && eventNode.attributes.length > 0) {
-                            for (var a = 0; a < eventNode.attributes.length; ++a) {
-                                if (eventNode.attributes[a].nodeName === "id") {
-                                    session_id = eventNode.attributes[a].nodeValue
-                                    break
+                        switch (eventChild.nodeName) {
+                        case "title":
+                            title = nodeText(eventChild)
+                            break
+                        case "track":
+                            track = nodeText(eventChild)
+                            break
+                        case "abstract":
+                            abstractText = nodeText(eventChild)
+                            break
+                        case "description":
+                            description = nodeText(eventChild)
+                            break
+                        case "date":
+                            date = nodeText(eventChild)
+                            break
+                        case "start":
+                            start = nodeText(eventChild)
+                            break
+                        case "duration":
+                            duration = nodeText(eventChild)
+                            break
+                        case "persons":
+                            for (var m = 0; m < eventChild.childNodes.length; ++m) {
+                                var p = eventChild.childNodes[m]
+                                if (p.nodeName !== "person") {
+                                    continue
                                 }
-                            }
-                        }
-
-                        for (var l = 0; l < eventNode.childNodes.length; ++l) {
-                            var eventChild = eventNode.childNodes[l]
-
-                            switch (eventChild.nodeName) {
-                            case "title":
-                                title = eventChild.firstChild.nodeValue
-                                break
-                            case "track":
-                                track = eventChild.childNodes.length > 0 ? eventChild.firstChild.nodeValue : ""
-                                break
-                            case "abstract":
-                                description = eventChild.childNodes.length > 0 ? eventChild.firstChild.nodeValue : ""
-                                break
-                            case "start":
-                                start = eventChild.firstChild.nodeValue
-                                break
-                            case "duration":
-                                duration = eventChild.firstChild.nodeValue
-                                break
-                            case "persons":
-                                for (var m = 0; m < eventChild.childNodes.length; ++m) {
-                                    var person_name = ""
-                                    var person_id = ""
-                                    var company = ""
-                                    var avatar = ""
-                                    var bio = ""
-
-                                    var p = eventChild.childNodes[m]
-                                    if (p.nodeName === "person" && p.firstChild) {
-                                        person_name = p.firstChild.nodeValue
-                                        if (p.attributes && p.attributes.length > 0) {
-                                            for (var n = 0; n < p.attributes.length; ++n) {
-                                                if (p.attributes[n].nodeName === "id") {
-                                                    person_ids.push(p.attributes[n].nodeValue)
-                                                    person_id = p.attributes[n].nodeValue
-                                                }
-                                                if (p.attributes[n].nodeName === "organization") {
-                                                    company = p.attributes[n].nodeValue
-                                                }
-                                                if (p.attributes[n].nodeName === "thumbnail") {
-                                                    avatar = p.attributes[n].nodeValue
-                                                }
-                                                if (p.attributes[n].nodeName === "bio") {
-                                                    bio = p.attributes[n].nodeValue
-                                                }
-
-                                            }
-                                        }
-                                        users.push({
-                                                       "username":person_id,
-                                                       "name": person_name,
-                                                       "avatar": avatar,
-                                                       "company": company,
-                                                       "position": "",
-                                                       "bio": bio,
-                                                   }) // fixme unique
-                                    }
+                                var person_name = nodeText(p)
+                                var person_id = nodeAttribute(p, "id")
+                                if (person_id === "") {
+                                    person_id = person_name
                                 }
-                                break
-
+                                person_ids.push(person_id)
+                                if (user_ids[person_id] === true) {
+                                    continue
+                                }
+                                user_ids[person_id] = true
+                                users.push({
+                                               "username": person_id,
+                                               "name": person_name,
+                                               "avatar": nodeAttribute(p, "thumbnail"),
+                                               "company": nodeAttribute(p, "organization"),
+                                               "position": "",
+                                               "bio": nodeAttribute(p, "bio"),
+                                           })
                             }
+                            break
                         }
-
-                        var event_start = Math.floor(new Date(dayDate + "T" + start + ":00").getTime() / 1000);
-                        var parts = duration.split(":");
-                        var hours = parseInt(parts[0], 10);
-                        var minutes = parseInt(parts[1], 10);
-                        var event_end = event_start + (hours * 3600 + minutes * 60);
-                        var color = "#000000"
-                        for (var t = 0; t < tracks.length; ++t) {
-                            if (tracks[t].name === track) {
-                                color = tracks[t].color
-                                break
-                            }
-                        }
-
-
-                        var item = {
-                            "session_id": session_id,
-                            "title": title,
-                            "speakers": person_ids,
-                            "description": description,
-                            "track": track,
-                            "tags": [track],
-                            "start": start,
-                            "day": dayDate,
-                            "event_start": event_start,
-                            "event_end": event_end,
-                            "duration": duration,
-                            "room": roomName,
-                            "room_short": roomName,
-                            "room_color": color,
-                        }
-
-                        sessions.push(item)
-
                     }
+
+                    // HH:MM:SS from some generators
+                    start = start.substring(0, 5)
+                    var event_start
+                    if (date !== "") {
+                        // with the time zone, also right after midnight
+                        event_start = Math.floor(new Date(date).getTime() / 1000)
+                    } else {
+                        event_start = Math.floor(new Date(dayDate + "T" + start + ":00").getTime() / 1000)
+                        // after midnight, but still in the conference day
+                        if (event_start < dayStartTime) {
+                            event_start += 24 * 3600
+                        }
+                    }
+                    if (isNaN(event_start)) {
+                        console.log("SKIP " + title + " invalid start " + date + " " + start)
+                        continue
+                    }
+                    if (date !== "" && event_start < dayFirstTime) {
+                        dayFirstTime = event_start
+                    }
+                    var event_end = event_start + durationSeconds(duration)
+
+                    var color = "#000000"
+                    for (var t = 0; t < tracks.length; ++t) {
+                        if (tracks[t].name === track && tracks[t].color !== "") {
+                            color = tracks[t].color
+                            break
+                        }
+                    }
+
+                    sessions.push({
+                                      "session_id": session_id,
+                                      "title": title,
+                                      "speakers": person_ids,
+                                      "description": (abstractText !== "") ? abstractText : description,
+                                      "track": track,
+                                      "tags": [track],
+                                      "start": start,
+                                      "day": dayDate,
+                                      "event_start": event_start,
+                                      "event_end": event_end,
+                                      "duration": duration,
+                                      "room": roomName,
+                                      "room_short": roomName,
+                                      "room_color": color,
+                                  })
                 }
+            }
+            days[days.length - 1] = dayFirstTime
+        }
 
+        for (var u = 0; u < users.length; ++u) {
+            if (users[u].bio === "" && biographies[users[u].username] !== undefined) {
+                users[u].bio = biographies[users[u].username]
             }
         }
-
-        var data_struct = {
-            // "about" : "",
-            "days": days,
-            // "rss": [],
-            "sessions": sessions,
-            "users": users,
-            "tracks": tracks,
-            "room_order": room_order,
-            // "venueMap": [],
-        }
-
-// console.log(JSON.stringify(data_struct, null, 2))
 
         console.log("sessions.length: " + sessions.length)
 
-        return JSON.stringify(data_struct)
-
+        return JSON.stringify({
+                                  "days": days,
+                                  "sessions": sessions,
+                                  "users": users,
+                                  "tracks": tracks,
+                                  "room_order": room_order,
+                              })
     }
 
 
