@@ -18,6 +18,7 @@
 
 import QtQuick 2.0
 import Sailfish.Silica 1.0
+import "../../functions.js" as F
 
 // Cover is Sailfish OS specific and, as a result,
 // is implemented here.
@@ -26,6 +27,53 @@ CoverBackground {
     id: cover
 
     property bool active: status === Cover.Active
+    // for tests: the time of the upcoming talks instead of now, as SchedulePage.fixedTime
+    property int fixedTime: 0
+    readonly property bool hasTalks: talksModel.count > 0
+
+    // the next talks of the open conference
+    function updateTalks() {
+        talksModel.clear();
+        var d = dataSource.data;
+        if (d === undefined || d.sessions === undefined) {
+            return;
+        }
+        var now = (fixedTime > 0) ? fixedTime : Math.floor(new Date().getTime() / 1000);
+        for (var i = 0; i < d.sessions.length && talksModel.count < 3; i++) {
+            var s = d.sessions[i];
+            if (parseInt(s.event_start, 10) > now) {
+                talksModel.append({
+                    "time": F.format_time(s.event_start),
+                    "room": (s.room_short !== undefined) ? s.room_short : "",
+                    "title": s.title
+                });
+            }
+        }
+        conferenceLabel.text = (d.title !== undefined) ? d.title : "";
+    }
+
+    onActiveChanged: {
+        if (active) {
+            updateTalks();
+        }
+    }
+    onFixedTimeChanged: updateTalks()
+
+    Connections {
+        target: dataSource
+        onDataChanged: updateTalks()
+    }
+
+    Timer {
+        interval: 60000
+        repeat: true
+        running: cover.active
+        onTriggered: updateTalks()
+    }
+
+    ListModel {
+        id: talksModel
+    }
 
     Image {
         // Background icon
@@ -34,7 +82,7 @@ CoverBackground {
         opacity: 0.1
         smooth: true
         source: "image://theme/icon-m-watch"
-        visible: !cover.showNarrative
+        visible: !cover.hasTalks
         width: 1.5 * parent.width
     }
 
@@ -50,7 +98,57 @@ CoverBackground {
         horizontalAlignment: Text.AlignHCenter
         lineHeight: 1.25
         text: "Confla"
-        visible: !cover.showNarrative
+        visible: !cover.hasTalks
+    }
+
+    /*
+     * Upcoming talks of the open conference
+     */
+
+    Column {
+        anchors.left: parent.left
+        anchors.leftMargin: Theme.paddingLarge
+        anchors.right: parent.right
+        anchors.rightMargin: Theme.paddingLarge
+        anchors.top: parent.top
+        anchors.topMargin: Theme.paddingLarge
+        spacing: Theme.paddingMedium
+        visible: cover.hasTalks
+
+        Label {
+            id: conferenceLabel
+            color: Theme.highlightColor
+            font.pixelSize: Theme.fontSizeSmall
+            maximumLineCount: 2
+            truncationMode: TruncationMode.Fade
+            width: parent.width
+            wrapMode: Text.Wrap
+        }
+
+        Repeater {
+            model: talksModel
+            delegate: Column {
+                width: parent.width
+
+                Label {
+                    color: Theme.secondaryHighlightColor
+                    font.pixelSize: Theme.fontSizeExtraSmall
+                    text: model.time + "  " + model.room
+                    truncationMode: TruncationMode.Fade
+                    width: parent.width
+                }
+
+                Label {
+                    color: Theme.primaryColor
+                    font.pixelSize: Theme.fontSizeExtraSmall
+                    maximumLineCount: 2
+                    text: model.title
+                    truncationMode: TruncationMode.Fade
+                    width: parent.width
+                    wrapMode: Text.Wrap
+                }
+            }
+        }
     }
 
 //    CoverActionList {
