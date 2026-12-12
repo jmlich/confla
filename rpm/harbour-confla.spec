@@ -40,11 +40,14 @@ Conference schedule application for Sailfish OS
 %if 0%{?_chum}
 Title: Confla
 Type: desktop-application
+DeveloperName: Jozef Mlich
 Categories:
  - Office
 Custom:
   Repo: https://github.com/jmlich/harbour-confla
 PackageIcon: https://raw.githubusercontent.com/jmlich/harbour-confla/master/icons/scalable/harbour-confla.svg
+DescriptionMD: https://raw.githubusercontent.com/jmlich/harbour-confla/master/rpm/description.md
+AIRating: B
 Screenshots:
  - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/01-conference-list.png
  - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/02-openalt-conference.png
@@ -58,6 +61,7 @@ Screenshots:
 Links:
   Homepage: https://github.com/jmlich/harbour-confla
   Bugtracker: https://github.com/jmlich/harbour-confla/issues
+  Donation: https://liberapay.com/jmlich
 %endif
 
 %prep
