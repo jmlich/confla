@@ -25,7 +25,7 @@ jobs:
 
     - name: Use dir instead of git tag in flatpak json
       run: |
-        jq 'walk(if type == "object" and .url == "https://github.com/jmlich/confla.git" then .type = "dir" | .path = "../../confla" | del(.url, .branch, .commit, .tag) else . end)' confla/.github/flatpak/io.github.jmlich.confla.json > confla/.github/flatpak/io.github.jmlich.confla-ci.json
+        jq 'walk(if type == "object" and .url == "https://github.com/jmlich/confla.git" then .type = "dir" | .path = "../.." | del(.url, .branch, .commit, .tag) else . end)' confla/.github/flatpak/io.github.jmlich.confla.json > confla/.github/flatpak/io.github.jmlich.confla-ci.json
 
     - name: Validate AppStream metadata
       run: appstreamcli validate --no-net --explain confla/io.github.jmlich.confla.metainfo.xml
