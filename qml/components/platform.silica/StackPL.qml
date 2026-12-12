@@ -65,7 +65,7 @@ QtObject {
     }
 
     function showRoot() {
-        ps.currentIndex = 0;
+        ps.pop(null);
     }
 
     function processCurrentItem() {
