@@ -45,6 +45,16 @@ Categories:
 Custom:
   Repo: https://github.com/jmlich/harbour-confla
 PackageIcon: https://raw.githubusercontent.com/jmlich/harbour-confla/master/icons/scalable/harbour-confla.svg
+Screenshots:
+ - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/01-conference-list.png
+ - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/02-openalt-conference.png
+ - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/03-openalt-schedule-grid.png
+ - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/04-openalt-favorites.png
+ - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/05-openalt-talk.png
+ - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/06-openalt-map.png
+ - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/07-openalt-floor-plan.png
+ - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/08-openalt-search.png
+ - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/09-openalt-cover.png
 Links:
   Homepage: https://github.com/jmlich/harbour-confla
   Bugtracker: https://github.com/jmlich/harbour-confla/issues
