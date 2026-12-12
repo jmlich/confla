@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.github.jmlich.harbour-confla</id>
+  <name>Confla</name>
+  <summary>Conference schedules from the Giggity menu</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <description>
+    <p>
+      Confla lists the conferences from the Giggity menu and shows their schedule, talks, speakers, favorites and
+      a map of the rooms. Schedules are cached, so the app also works offline.
+    </p>
+  </description>
+  <launchable type="desktop-id">harbour-confla.desktop</launchable>
+  <url type="homepage">https://github.com/jmlich/harbour-confla</url>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+  </content_rating>
+</component>

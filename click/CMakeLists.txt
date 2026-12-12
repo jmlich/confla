@@ -35,3 +35,5 @@ configure_file(manifest.json.in ${CMAKE_CURRENT_BINARY_DIR}/manifest.json)
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/manifest.json DESTINATION ${CMAKE_INSTALL_PREFIX})
 install(FILES ${PROJECT_NAME}.apparmor DESTINATION ${DATA_DIR})
 install(FILES ${DESKTOP_FILE_NAME} DESTINATION ${DATA_DIR})
+# The OpenStore reads the content rating only from usr/share/metainfo in the click
+install(FILES ${FULL_PROJECT_NAME}.metainfo.xml DESTINATION usr/share/metainfo)
