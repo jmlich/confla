@@ -1,0 +1,35 @@
+{
+    "app-id": "io.github.jmlich.confla",
+    "runtime": "org.kde.Platform",
+    "runtime-version": "6.11",
+    "sdk": "org.kde.Sdk",
+    "command": "harbour-confla",
+    "rename-icon": "harbour-confla",
+    "rename-desktop-file": "harbour-confla.desktop",
+    "finish-args": [
+        "--share=ipc",
+        "--share=network",
+        "--socket=fallback-x11",
+        "--socket=wayland",
+        "--device=dri",
+        "--system-talk-name=org.freedesktop.GeoClue2"
+    ],
+    "modules": [
+        {
+            "name": "harbour-confla",
+            "buildsystem": "cmake-ninja",
+            "config-opts": [
+                "-DFLAVOR=kirigami",
+                "-DGIT_VERSION=0.1.6"
+            ],
+            "sources": [
+                {
+                    "type": "git",
+                    "url": "https://github.com/jmlich/confla.git",
+                    "tag": "0.1.6",
+                    "commit": "cbd6668f24bb047ea27ad5ed19f2e167b12f1317"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+name: Flatpak Build
+
+on: [push, pull_request]
+
+jobs:
+  flatpak:
+    runs-on: ubuntu-24.04
+    continue-on-error: true
+
+    steps:
+    - uses: actions/checkout@v7
+      with:
+        path: confla
+
+    - name: Install Flatpak and flatpak-builder
+      run: |
+        sudo apt-get --quiet update --yes
+        sudo apt-get --quiet install --yes flatpak flatpak-builder appstream desktop-file-utils
+
+    - name: Add the Flathub repository
+      run: sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+
+    - name: Install KDE SDK and the Flathub linter
+      run: sudo flatpak install -y flathub org.kde.Platform//6.11 org.kde.Sdk//6.11 org.flatpak.Builder
+
+    - name: Use dir instead of git tag in flatpak json
+      run: |
+        jq 'walk(if type == "object" and .url == "https://github.com/jmlich/confla.git" then .type = "dir" | .path = "../../confla" | del(.url, .branch, .commit, .tag) else . end)' confla/.github/flatpak/io.github.jmlich.confla.json > confla/.github/flatpak/io.github.jmlich.confla-ci.json
+
+    - name: Validate AppStream metadata
+      run: appstreamcli validate --no-net --explain confla/io.github.jmlich.confla.metainfo.xml
+
+    - name: Validate the desktop file
+      run: desktop-file-validate confla/harbour-confla.desktop
+
+    - name: Build and package as Flatpak
+      run: |
+        cd confla/.github/flatpak
+        flatpak-builder --repo=${{ github.workspace }}/repo --verbose --force-clean --ccache ${{ github.workspace }}/_build io.github.jmlich.confla-ci.json
+
+    # The repo check also reports the screenshots, which only the Flathub build mirrors
+    - name: Run the Flathub linter
+      run: |
+        flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest confla/.github/flatpak/io.github.jmlich.confla.json
+        flatpak run --command=flatpak-builder-lint org.flatpak.Builder --exceptions repo repo || true
+
+    - name: Export Flatpak as single file bundle
+      run: flatpak build-bundle repo io.github.jmlich.confla.flatpak io.github.jmlich.confla
+
+    - name: Upload Flatpak
+      uses: actions/upload-artifact@v7
+      with:
+        name: flatpak
+        path: io.github.jmlich.confla.flatpak
