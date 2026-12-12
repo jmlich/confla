@@ -9,10 +9,17 @@ added from the public pretalx API. Schedules are cached, so the app also works o
 
 ## Screenshots
 
+### Kirigami
+
 <img src="screenshots/kirigami/01-conference-list.png" width="200" alt="conference list"> <img src="screenshots/kirigami/02-openalt-conference.png" width="200" alt="openalt conference"> <img src="screenshots/kirigami/03-openalt-schedule-grid.png" width="200" alt="openalt schedule grid"> <img src="screenshots/kirigami/04-openalt-favorites.png" width="200" alt="openalt favorites">
 <img src="screenshots/kirigami/05-openalt-talk.png" width="200" alt="openalt talk"> <img src="screenshots/kirigami/06-openalt-map.png" width="200" alt="openalt map"> <img src="screenshots/kirigami/07-openalt-floor-plan.png" width="200" alt="openalt floor plan"> <img src="screenshots/kirigami/08-openalt-search.png" width="200" alt="openalt search">
 
 The `ui_screenshots` test takes them on Kirigami; see `tests/screenshots.steps`.
+
+### Sailfish OS
+
+<img src="screenshots/sailfishos/01-conference-list.png" width="200" alt="conference list"> <img src="screenshots/sailfishos/02-openalt-conference.png" width="200" alt="openalt conference"> <img src="screenshots/sailfishos/03-openalt-schedule-grid.png" width="200" alt="openalt schedule grid"> <img src="screenshots/sailfishos/04-openalt-favorites.png" width="200" alt="openalt favorites">
+<img src="screenshots/sailfishos/05-openalt-talk.png" width="200" alt="openalt talk"> <img src="screenshots/sailfishos/06-openalt-map.png" width="200" alt="openalt map"> <img src="screenshots/sailfishos/07-openalt-floor-plan.png" width="200" alt="openalt floor plan"> <img src="screenshots/sailfishos/08-openalt-search.png" width="200" alt="openalt search"> <img src="screenshots/sailfishos/09-openalt-cover.png" width="200" alt="openalt cover">
 
 ## Build
 
