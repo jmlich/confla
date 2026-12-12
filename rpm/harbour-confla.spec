@@ -15,7 +15,7 @@ Version:    0.1.6
 Release:    1
 Group:      Qt/Qt
 License:    GPLv3
-URL:        https://github.com/jmlich/harbour-confla
+URL:        https://github.com/jmlich/confla
 Source0:    %{name}-%{version}.tar.bz2
 Requires:   sailfishsilica-qt5 >= 0.10.9
 Requires:   qt5-qtdeclarative-import-positioning
@@ -44,23 +44,23 @@ DeveloperName: Jozef Mlich
 Categories:
  - Office
 Custom:
-  Repo: https://github.com/jmlich/harbour-confla
-PackageIcon: https://raw.githubusercontent.com/jmlich/harbour-confla/master/icons/scalable/harbour-confla.svg
-DescriptionMD: https://raw.githubusercontent.com/jmlich/harbour-confla/master/rpm/description.md
+  Repo: https://github.com/jmlich/confla
+PackageIcon: https://raw.githubusercontent.com/jmlich/confla/master/icons/scalable/harbour-confla.svg
+DescriptionMD: https://raw.githubusercontent.com/jmlich/confla/master/rpm/description.md
 AIRating: B
 Screenshots:
- - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/01-conference-list.png
- - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/02-openalt-conference.png
- - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/03-openalt-schedule-grid.png
- - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/04-openalt-favorites.png
- - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/05-openalt-talk.png
- - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/06-openalt-map.png
- - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/07-openalt-floor-plan.png
- - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/08-openalt-search.png
- - https://github.com/jmlich/harbour-confla/raw/master/screenshots/sailfishos/09-openalt-cover.png
+ - https://github.com/jmlich/confla/raw/master/screenshots/sailfishos/01-conference-list.png
+ - https://github.com/jmlich/confla/raw/master/screenshots/sailfishos/02-openalt-conference.png
+ - https://github.com/jmlich/confla/raw/master/screenshots/sailfishos/03-openalt-schedule-grid.png
+ - https://github.com/jmlich/confla/raw/master/screenshots/sailfishos/04-openalt-favorites.png
+ - https://github.com/jmlich/confla/raw/master/screenshots/sailfishos/05-openalt-talk.png
+ - https://github.com/jmlich/confla/raw/master/screenshots/sailfishos/06-openalt-map.png
+ - https://github.com/jmlich/confla/raw/master/screenshots/sailfishos/07-openalt-floor-plan.png
+ - https://github.com/jmlich/confla/raw/master/screenshots/sailfishos/08-openalt-search.png
+ - https://github.com/jmlich/confla/raw/master/screenshots/sailfishos/09-openalt-cover.png
 Links:
-  Homepage: https://github.com/jmlich/harbour-confla
-  Bugtracker: https://github.com/jmlich/harbour-confla/issues
+  Homepage: https://github.com/jmlich/confla
+  Bugtracker: https://github.com/jmlich/confla/issues
   Donation: https://liberapay.com/jmlich
 %endif
 
