@@ -44,6 +44,7 @@ ApplicationWindowPL {
             onSaveFavorites: {
                 dataSource.setFavorites(dataSource.data["url"], favoritesModel);
             }
+            onFavoritesModelChanged: conferenceDetailPage.updateFavoriteEvents()
 
         }
 

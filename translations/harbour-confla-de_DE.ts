@@ -4,48 +4,54 @@
 <context>
     <name></name>
     <message id="conference-page-menu-search">
-        <location filename="../qml/ConferenceDetailPage.qml" line="18"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="19"/>
         <source>Search</source>
         <translation>Suchen</translation>
     </message>
     <message id="section-header-about">
-        <location filename="../qml/ConferenceDetailPage.qml" line="41"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="42"/>
         <source>About</source>
         <translation>Über</translation>
     </message>
     <message id="section-about-places">
-        <location filename="../qml/ConferenceDetailPage.qml" line="109"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="110"/>
         <source>Important Places</source>
         <translation>Wichtige Orte</translation>
     </message>
     <message id="section-header-links">
-        <location filename="../qml/ConferenceDetailPage.qml" line="127"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="128"/>
         <location filename="../qml/EventDetailPage.qml" line="289"/>
         <source>Links</source>
         <translation>Links</translation>
     </message>
     <message id="section-header-schedule">
-        <location filename="../qml/ConferenceDetailPage.qml" line="161"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="162"/>
         <source>Schedule</source>
         <translation>Programm</translation>
     </message>
     <message id="section-favorites">
-        <location filename="../qml/ConferenceDetailPage.qml" line="198"/>
+        <location filename="../qml/components/platform.silica/Cover.qml" line="139"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="199"/>
         <source>Favorites</source>
         <translation>Favoriten</translation>
     </message>
     <message id="section-search">
-        <location filename="../qml/ConferenceDetailPage.qml" line="222"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="223"/>
         <source>Search</source>
         <translation>Suchen</translation>
     </message>
+    <message id="section-header-upcoming-favorites">
+        <location filename="../qml/ConferenceDetailPage.qml" line="234"/>
+        <source>Upcoming favorites</source>
+        <translation>Kommende Favoriten</translation>
+    </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="233"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="255"/>
         <source>Upcoming talks</source>
         <translation>Nächste Vorträge</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="282"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="278"/>
         <source>News</source>
         <translation>Neuigkeiten</translation>
     </message>
@@ -66,7 +72,7 @@
         <translation>Vergangene Konferenzen anzeigen</translation>
     </message>
     <message id="conference-list-page-list-is-empty">
-        <location filename="../qml/ConferenceListPage.qml" line="37"/>
+        <location filename="../qml/ConferenceListPage.qml" line="38"/>
         <source>List of conferences is empty</source>
         <translation>Die Konferenzliste ist leer</translation>
     </message>
@@ -159,12 +165,12 @@
         <translation>Orte</translation>
     </message>
     <message id="map-place-talks">
-        <location filename="../qml/MapPage.qml" line="102"/>
+        <location filename="../qml/MapPage.qml" line="62"/>
         <source>Talks here</source>
         <translation>Vorträge hier</translation>
     </message>
     <message id="map-place-navigate">
-        <location filename="../qml/MapPage.qml" line="109"/>
+        <location filename="../qml/MapPage.qml" line="69"/>
         <source>Navigate</source>
         <translation>Navigieren</translation>
     </message>

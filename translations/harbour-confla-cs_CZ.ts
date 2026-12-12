@@ -21,49 +21,55 @@
         <translation>Zobrazit proběhlé konference</translation>
     </message>
     <message id="conference-page-menu-search">
-        <location filename="../qml/ConferenceDetailPage.qml" line="18"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="19"/>
         <source>Search</source>
         <translation>Hledat</translation>
     </message>
     <message id="section-header-about">
-        <location filename="../qml/ConferenceDetailPage.qml" line="41"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="42"/>
         <source>About</source>
         <translation>O konferenci</translation>
     </message>
     <message id="section-about-places">
-        <location filename="../qml/ConferenceDetailPage.qml" line="109"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="110"/>
         <source>Important Places</source>
         <oldsource>Places</oldsource>
         <translation>Důležitá místa</translation>
     </message>
     <message id="section-header-schedule">
-        <location filename="../qml/ConferenceDetailPage.qml" line="161"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="162"/>
         <source>Schedule</source>
         <translation>Program</translation>
     </message>
     <message id="section-favorites">
-        <location filename="../qml/ConferenceDetailPage.qml" line="198"/>
+        <location filename="../qml/components/platform.silica/Cover.qml" line="139"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="199"/>
         <source>Favorites</source>
         <translation>Oblíbené</translation>
     </message>
     <message id="section-header-links">
-        <location filename="../qml/ConferenceDetailPage.qml" line="127"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="128"/>
         <location filename="../qml/EventDetailPage.qml" line="289"/>
         <source>Links</source>
         <translation>Odkazy</translation>
     </message>
     <message id="section-search">
-        <location filename="../qml/ConferenceDetailPage.qml" line="222"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="223"/>
         <source>Search</source>
         <translation>Hledat</translation>
     </message>
+    <message id="section-header-upcoming-favorites">
+        <location filename="../qml/ConferenceDetailPage.qml" line="234"/>
+        <source>Upcoming favorites</source>
+        <translation>Nadcházející oblíbené</translation>
+    </message>
     <message id="section-header-upcoming-talks">
-        <location filename="../qml/ConferenceDetailPage.qml" line="233"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="255"/>
         <source>Upcoming talks</source>
         <translation>Nadcházející přednášky</translation>
     </message>
     <message id="section-header-news">
-        <location filename="../qml/ConferenceDetailPage.qml" line="282"/>
+        <location filename="../qml/ConferenceDetailPage.qml" line="278"/>
         <source>News</source>
         <translation>Novinky</translation>
     </message>
@@ -127,12 +133,12 @@
         <translation>Místa</translation>
     </message>
     <message id="map-place-talks">
-        <location filename="../qml/MapPage.qml" line="102"/>
+        <location filename="../qml/MapPage.qml" line="62"/>
         <source>Talks here</source>
         <translation>Přednášky zde</translation>
     </message>
     <message id="map-place-navigate">
-        <location filename="../qml/MapPage.qml" line="109"/>
+        <location filename="../qml/MapPage.qml" line="69"/>
         <source>Navigate</source>
         <translation>Navigovat</translation>
     </message>
@@ -212,7 +218,7 @@
         <translation>Webová stránka přednášky</translation>
     </message>
     <message id="conference-list-page-list-is-empty">
-        <location filename="../qml/ConferenceListPage.qml" line="37"/>
+        <location filename="../qml/ConferenceListPage.qml" line="38"/>
         <source>List of conferences is empty</source>
         <oldsource>List of conferences is not present in cache</oldsource>
         <translation>Seznam konferencí je prázdný</translation>

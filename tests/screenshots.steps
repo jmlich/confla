@@ -148,6 +148,11 @@ js conferenceListPage.openConference(conferenceListPage.conferenceAt(4).url)
 wait 3000
 shot 02-openalt-conference
 js (function() { if (conferenceDetailPage.upcomingCount === 0) throw new Error("no upcoming talks") })()
+js (function() { if (conferenceDetailPage.favoriteCount !== 3) throw new Error("upcoming favorites: " + conferenceDetailPage.favoriteCount) })()
+# the section follows a change of the favorites
+js (function() { var s = dataSource.data.sessions; for (var i = 0; i < s.length; i++) if (s[i].title === "Intro") schedulePage.removeFromFavorites(String(s[i].session_id)); })()
+js (function() { if (conferenceDetailPage.favoriteCount !== 2) throw new Error("upcoming favorites after a removal: " + conferenceDetailPage.favoriteCount) })()
+js (function() { var s = dataSource.data.sessions; for (var i = 0; i < s.length; i++) if (s[i].title === "Intro") schedulePage.addToFavorites(String(s[i].session_id)); })()
 js schedulePage.filter_favorites = true
 js schedulePage.updateFilter()
 js app.pages.push(schedulePage)
