@@ -86,10 +86,26 @@ PageEmptyPL {
         id: timeModel;
     }
 
+    // Silica has no toolbar: the title as a Silica PageHeader shows it
+    Text {
+        id: silicaHeader
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.rightMargin: styler.themeHorizontalPageMargin
+        height: styler.isSilica ? styler.themeItemSizeLarge : 0
+        visible: styler.isSilica === true
+        color: styler.themeHighlightColor
+        font.pixelSize: styler.themeFontSizeLarge
+        horizontalAlignment: Text.AlignRight
+        verticalAlignment: Text.AlignVCenter
+        text: page.title
+    }
+
     FlickablePL {
         id: gridView
         visible: !listView.visible;
         anchors.fill: parent;
+        anchors.topMargin: silicaHeader.height
         clip: true;
         contentWidth: slot_width * rooms_count + header_width;
         contentHeight: slot_height * (slot_count + 1);
@@ -295,6 +311,7 @@ PageEmptyPL {
         clip: true;
         model: filteredEventModel
         anchors.fill: parent
+        anchors.topMargin: silicaHeader.height
         spacing: styler.themePaddingSmall
 
         Component.onCompleted: {
