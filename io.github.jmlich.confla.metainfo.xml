@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.jmlich.confla</id>
+  <name>Confla</name>
+  <summary>Browse conference schedules</summary>
+  <developer id="io.github.jmlich">
+    <name>Jozef Mlich</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <description>
+    <p>
+      Confla lists the conferences from the Giggity menu and shows their talks, speakers and rooms. Mark talks as
+      favorites, search the program, open the feedback form of a talk and find a room on the map.
+    </p>
+    <p>
+      Schedules are cached, so the app also works offline.
+    </p>
+  </description>
+  <launchable type="desktop-id">harbour-confla.desktop</launchable>
+  <url type="homepage">https://github.com/jmlich/confla</url>
+  <url type="bugtracker">https://github.com/jmlich/confla/issues</url>
+  <url type="vcs-browser">https://github.com/jmlich/confla</url>
+  <url type="donation">https://liberapay.com/jmlich</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#9cc3ee</color>
+    <color type="primary" scheme_preference="dark">#084585</color>
+  </branding>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Conference list</caption>
+      <image>https://raw.githubusercontent.com/jmlich/confla/0.1.6/screenshots/kirigami/01-conference-list.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Schedule grid</caption>
+      <image>https://raw.githubusercontent.com/jmlich/confla/0.1.6/screenshots/kirigami/03-openalt-schedule-grid.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Talk details</caption>
+      <image>https://raw.githubusercontent.com/jmlich/confla/0.1.6/screenshots/kirigami/05-openalt-talk.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Map of the rooms</caption>
+      <image>https://raw.githubusercontent.com/jmlich/confla/0.1.6/screenshots/kirigami/06-openalt-map.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="0.1.6" date="2026-12-12">
+      <description>
+        <p>On Sailfish OS, the cover shows the next talks and the schedule shows its title.</p>
+      </description>
+    </release>
+    <release version="0.1.5" date="2026-12-11">
+      <description>
+        <p>
+          The Kirigami version uses Qt 6. New search page, iCalendar schedules, the current time in the schedule,
+          zoom in the schedule grid, indoor navigation to rooms with c3nav, and German and French translations.
+        </p>
+      </description>
+    </release>
+    <release version="0.1.4" date="2026-11-06">
+      <description>
+        <p>Confla checks for schedule updates.</p>
+      </description>
+    </release>
+  </releases>
+</component>

@@ -165,8 +165,10 @@ install(FILES "icons/86x86/harbour-confla.png"
 install(FILES "icons/scalable/harbour-confla.svg"
     DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/icons/hicolor/scalable/apps")
 
-#install(FILES "harbour-confla.appdata.xml"
-#    DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/metainfo")
+if(FLAVOR STREQUAL "kirigami")
+    install(FILES "io.github.jmlich.confla.metainfo.xml"
+        DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/metainfo")
+endif()
 
 # Off by default, so that the packages do not need the Qt Test modules.
 option(BUILD_TESTING "Build the tests" OFF)
