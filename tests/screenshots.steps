@@ -140,6 +140,8 @@ js (function(titles) { var s = dataSource.data.sessions; for (var i = 0; i < s.l
 js dataSource.download_pretalx_speakers("https://talks.openalt.cz/api/events/openalt-2026/speakers/", dataSource.data.url)
 wait 5000
 js (function() { if (schedulePage.favoritesModel.length !== 3) throw new Error("favorites: " + schedulePage.favoritesModel.length) })()
+# the next favorites for the cover, in the order of the schedule
+js (function() { var f = dataSource.upcomingFavorites(schedulePage.favoritesModel, 1794040800, 2); var t = f.map(function(s) { return s.title }).join(); if (t !== "Intro,Jak funguje Unicode") throw new Error("upcoming favorites: " + t) })()
 # the conference page on the first morning: favorites and upcoming talks
 js schedulePage.fixedTime = 1794040800
 js conferenceListPage.openConference(conferenceListPage.conferenceAt(4).url)

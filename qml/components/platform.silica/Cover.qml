@@ -31,7 +31,7 @@ CoverBackground {
     property int fixedTime: 0
     readonly property bool hasTalks: talksModel.count > 0
 
-    // the next talks of the open conference
+    // the next favorites of the open conference, or its next talks when no favorite is ahead
     function updateTalks() {
         talksModel.clear();
         var d = dataSource.data;
@@ -39,15 +39,22 @@ CoverBackground {
             return;
         }
         var now = (fixedTime > 0) ? fixedTime : Math.floor(new Date().getTime() / 1000);
-        for (var i = 0; i < d.sessions.length && talksModel.count < 3; i++) {
-            var s = d.sessions[i];
-            if (parseInt(s.event_start, 10) > now) {
-                talksModel.append({
-                    "time": F.format_time(s.event_start),
-                    "room": (s.room_short !== undefined) ? s.room_short : "",
-                    "title": s.title
-                });
+        var talks = dataSource.upcomingFavorites(dataSource.getFavorites(d.url), now, 3);
+        favoritesLabel.visible = (talks.length > 0);
+        if (talks.length === 0) {
+            for (var i = 0; i < d.sessions.length && talks.length < 3; i++) {
+                if (parseInt(d.sessions[i].event_start, 10) > now) {
+                    talks.push(d.sessions[i]);
+                }
             }
+        }
+        for (var i = 0; i < talks.length; i++) {
+            var s = talks[i];
+            talksModel.append({
+                "time": F.format_time(s.event_start),
+                "room": (s.room_short !== undefined) ? s.room_short : "",
+                "title": s.title
+            });
         }
         conferenceLabel.text = (d.title !== undefined) ? d.title : "";
     }
@@ -123,6 +130,16 @@ CoverBackground {
             truncationMode: TruncationMode.Fade
             width: parent.width
             wrapMode: Text.Wrap
+        }
+
+        Label {
+            id: favoritesLabel
+            color: Theme.secondaryHighlightColor
+            font.pixelSize: Theme.fontSizeExtraSmall
+            text: qsTrId("section-favorites")
+            truncationMode: TruncationMode.Fade
+            visible: false
+            width: parent.width
         }
 
         Repeater {

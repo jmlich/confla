@@ -870,6 +870,21 @@ Item {
         configSet(url+"/favorites", JSON.stringify(_fav));
     }
 
+    // the favorites of the open conference that start after now, at most count of them
+    function upcomingFavorites(favorites, now, count) {
+        var result = [];
+        if (data === undefined || data.sessions === undefined) {
+            return result;
+        }
+        for (var i = 0; i < data.sessions.length && result.length < count; i++) {
+            var s = data.sessions[i];
+            if (parseInt(s.event_start, 10) > now && favorites.indexOf(String(s.session_id)) !== -1) {
+                result.push(s);
+            }
+        }
+        return result;
+    }
+
     function updateUIConference(conf_data) {
         // console.log(JSON.stringify(conf_data, null, 2))
         conferenceDetailPage.name = conf_data['title'];
